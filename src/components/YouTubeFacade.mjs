@@ -1,7 +1,10 @@
 import { escapeHtml, withBase } from '../lib/paths.mjs';
+import { getEpisodeFallbackThumbnail, getEpisodeThumbnail } from '../lib/data.mjs';
 
 export function renderYouTubeFacade({ episode, site, t }) {
-  const poster = withBase(episode.thumbnail);
+  const poster = withBase(getEpisodeThumbnail(episode));
+  const fallback = withBase(getEpisodeFallbackThumbnail(episode));
+
   return `
 <div
   class="yt-facade"
@@ -11,7 +14,9 @@ export function renderYouTubeFacade({ episode, site, t }) {
 >
   <img
     class="yt-facade-poster"
-    src="${poster}"
+    src="${escapeHtml(poster)}"
+    data-yt-fallback="${escapeHtml(fallback)}"
+    onerror="this.onerror=null;this.src='${escapeHtml(fallback)}';"
     alt="${escapeHtml(episode.title.en)}"
     width="1280"
     height="720"

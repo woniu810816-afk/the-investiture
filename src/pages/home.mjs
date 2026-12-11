@@ -1,5 +1,6 @@
 import { createTranslator } from '../lib/i18n.mjs';
 import { escapeHtml, withBase } from '../lib/paths.mjs';
+import { getEpisodeFallbackThumbnail, getEpisodeThumbnail } from '../lib/data.mjs';
 import { buildWebSiteJsonLd } from '../lib/seo.mjs';
 import { renderBaseLayout } from '../layouts/BaseLayout.mjs';
 import { renderEpisodeCard } from '../components/EpisodeCard.mjs';
@@ -7,10 +8,18 @@ import { renderCharacterCard } from '../components/CharacterCard.mjs';
 
 export function renderHomePage({ site, episodes, characters }) {
   const t = createTranslator();
-  const featured = episodes.find((ep) => ep.featured) || episodes[0];
-  const singleEpisodes = episodes.filter((ep) => ep.id !== featured?.id);
+  const featured =
+    episodes.find((ep) => ep.youtubeId === 'nryn04btklE') ||
+    episodes.find((ep) => ep.featured) ||
+    episodes[0];
+  const arcCompilations = episodes.filter(
+    (ep) => ep.type === 'compilation' && ep.id !== featured?.id
+  );
+  const singleEpisodes = episodes.filter((ep) => ep.type === 'episode');
 
   const featuredHref = withBase(`/episodes/${featured.slug}/`);
+  const featuredThumb = withBase(getEpisodeThumbnail(featured));
+  const featuredFallback = withBase(getEpisodeFallbackThumbnail(featured));
   const previewClips = (featured.clips || []).slice(0, 4);
 
   const contentHtml = `
@@ -57,7 +66,15 @@ export function renderHomePage({ site, episodes, characters }) {
 
     <article class="feature-slab">
       <a class="feature-media" href="${featuredHref}" aria-label="${escapeHtml(featured.title.en)}">
-        <img src="${withBase(featured.thumbnail)}" alt="${escapeHtml(featured.title.en)}" width="1280" height="720" loading="lazy" />
+        <img
+          src="${escapeHtml(featuredThumb)}"
+          data-yt-fallback="${escapeHtml(featuredFallback)}"
+          onerror="this.onerror=null;this.src='${escapeHtml(featuredFallback)}';"
+          alt="${escapeHtml(featured.title.en)}"
+          width="1280"
+          height="720"
+          loading="lazy"
+        />
         <span class="media-code">${escapeHtml(featured.code)}</span>
         <span class="media-duration">${escapeHtml(featured.durationDisplay)}</span>
       </a>
@@ -92,6 +109,15 @@ export function renderHomePage({ site, episodes, characters }) {
         </div>
       </div>
     </article>
+
+    ${
+      arcCompilations.length > 0
+        ? `
+    <div class="arcs-grid">
+      ${arcCompilations.map((episode) => renderEpisodeCard({ episode, site, t })).join('')}
+    </div>`
+        : ''
+    }
   </div>
 </section>
 

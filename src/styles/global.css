@@ -604,6 +604,13 @@ main {
 }
 
 /* Grids & Cards */
+.arcs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
 .episodes-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -691,8 +698,8 @@ main {
 /* Characters Pantheon Grid */
 .characters-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1.35rem;
 }
 
 .character-card {
@@ -1278,6 +1285,7 @@ main {
     width: 100%;
   }
 
+  .arcs-grid,
   .episodes-grid,
   .characters-grid,
   .dossier-meta-grid {

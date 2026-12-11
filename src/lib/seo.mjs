@@ -1,4 +1,5 @@
 import { absoluteUrl } from './paths.mjs';
+import { getEpisodeFallbackThumbnail, getEpisodeThumbnail } from './data.mjs';
 
 export function buildWebSiteJsonLd(site) {
   return {
@@ -36,7 +37,10 @@ export function buildBreadcrumbJsonLd(items) {
  */
 export function buildVideoObjectJsonLd(episode, site, pagePath) {
   const pageUrl = absoluteUrl(pagePath);
-  const thumbnailUrl = absoluteUrl(episode.thumbnail);
+  const primaryThumb = absoluteUrl(getEpisodeThumbnail(episode));
+  const fallbackThumb = absoluteUrl(getEpisodeFallbackThumbnail(episode));
+  const thumbnailUrls =
+    primaryThumb === fallbackThumb ? [primaryThumb] : [primaryThumb, fallbackThumb];
   const clips = Array.isArray(episode.clips) ? episode.clips : [];
 
   const videoObject = {
@@ -44,7 +48,7 @@ export function buildVideoObjectJsonLd(episode, site, pagePath) {
     '@type': 'VideoObject',
     name: episode.title.en,
     description: episode.summary.en,
-    thumbnailUrl: [thumbnailUrl],
+    thumbnailUrl: thumbnailUrls,
     uploadDate: episode.uploadDate,
     duration: episode.durationISO,
     contentUrl: `https://www.youtube.com/watch?v=${episode.youtubeId}`,
