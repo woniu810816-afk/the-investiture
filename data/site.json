@@ -22,19 +22,19 @@
       "zhHans": "《新封神 The Investiture》官方网站 — 中国商周神话影集与神将百科"
     },
     "homeDescription": {
-      "en": "Explore The Investiture (@TheInvestiture8), an obsidian-and-bronze cinematic retelling of the Shang-Zhou Investiture of the Gods. Watch the 56-minute feature compilation, episode guides, and divine pantheon dossiers.",
-      "zhHant": "探索中國商周神話影集《新封神 The Investiture》（@TheInvestiture8）官方網站。收錄 56 分鐘史詩合集、分集章節導覽與哪吒、楊戩、雷震子、西伯侯姬昌等神將圖鑑。",
-      "zhHans": "探索中国商周神话影集《新封神 The Investiture》（@TheInvestiture8）官方网站。收录 56 分钟史诗合集、分集章节导览与哪吒、杨戬、雷震子、西伯侯姬昌等神将图鉴。"
+      "en": "Explore The Investiture (@TheInvestiture8), an obsidian-and-bronze cinematic retelling of Chinese Shang-Zhou mythology. Watch the Season 1 Complete Movie (EP01–EP12), Nezha & Jiang Ziya arc compilations, EP01–EP14, and the official pantheon wiki.",
+      "zhHant": "探索中國商周神話影集《新封神 The Investiture》（@TheInvestiture8）官方網站。完整收錄第一季電影合集（EP01–EP12）、哪吒覺醒篇與姜子牙完整篇合集、EP01–EP14 分集與核心神將圖鑑。",
+      "zhHans": "探索中国商周神话影集《新封神 The Investiture》（@TheInvestiture8）官方网站。完整收录第一季电影合集（EP01–EP12）、哪吒觉醒篇与姜子牙完整篇合集、EP01–EP14 分集与核心神将图鉴。"
     },
     "episodesTitle": {
-      "en": "Episodes & Compilation — The Investiture (新封神)",
-      "zhHant": "劇集與合集導覽 — 《新封神 The Investiture》",
-      "zhHans": "剧集与合集导览 — 《新封神 The Investiture》"
+      "en": "Episodes & Season 1 Compilations — The Investiture (新封神)",
+      "zhHant": "劇集與史詩合集導覽 — 《新封神 The Investiture》",
+      "zhHans": "剧集与史诗合集导览 — 《新封神 The Investiture》"
     },
     "episodesDescription": {
-      "en": "Watch every chapter of The Investiture including the 56-minute full compilation and individual Shang-Zhou mythology episodes with interactive key-moment timestamps.",
-      "zhHant": "瀏覽《新封神》全部劇集與 56 分鐘完整合集，含章節時間軸跳轉與商周神話深度背景解讀。",
-      "zhHans": "浏览《新封神》全部剧集与 56 分钟完整合集，含章节时间轴跳转与商周神话深度背景解读。"
+      "en": "Watch all 17 official videos of The Investiture: Season 1 Complete Movie (EP01–EP12), Nezha's Awakening Arc, Jiang Ziya Complete Arc, and Episodes 01 through 14 with interactive chapters.",
+      "zhHant": "瀏覽《新封神》全部 17 部官方影片：第一季完整電影合集、哪吒覺醒篇、姜子牙完整篇及 EP01–EP14 分集導覽與章節時間軸。",
+      "zhHans": "浏览《新封神》全部 17 部官方视频：第一季完整电影合集、哪吒觉醒篇、姜子牙完整篇及 EP01–EP14 分集导览与章节时间轴。"
     },
     "charactersTitle": {
       "en": "Pantheon & Character Compendium — The Investiture (新封神)",
@@ -42,9 +42,9 @@
       "zhHans": "神将图鉴与人物百科 — 《新封神 The Investiture》"
     },
     "charactersDescription": {
-      "en": "Discover the gods, mortals, and sacred artifacts of The Investiture: Nezha, Yang Jian, Leizhenzi, and Ji Chang, Count of the West.",
-      "zhHant": "查閱《新封神》神將與商周人物檔案：哪吒、楊戩、雷震子、西伯侯姬昌之法寶、神話考據與出場劇集。",
-      "zhHans": "查阅《新封神》神将与商周人物档案：哪吒、杨戬、雷震子、西伯侯姬昌之法宝、神话考据与出场剧集。"
+      "en": "Discover the gods, strategists, and sacred relics of The Investiture: Nezha, Jiang Ziya, Ji Chang (Count of the West), Yang Jian, and Leizhenzi.",
+      "zhHant": "查閱《新封神》神將與商周人物檔案：哪吒、姜子牙、西伯侯姬昌、楊戩、雷震子之法寶、神話考據與出場劇集。",
+      "zhHans": "查阅《新封神》神将与商周人物档案：哪吒、姜子牙、西伯侯姬昌、杨戬、雷震子之法宝、神话考据与出场剧集。"
     }
   },
   "ui": {

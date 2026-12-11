@@ -1,308 +1,1091 @@
 [
   {
-    "id": "compilation-56min",
-    "slug": "compilation-56min",
+    "id": "season-1-complete-movie",
+    "slug": "season-1-complete-movie",
     "episodeNumber": 0,
-    "code": "FEATURE · 56 MIN",
+    "code": "SEASON 1 · MOVIE",
     "type": "compilation",
     "featured": true,
-    "youtubeId": "dQw4w9WgXcQ",
-    "isPlaceholderVideo": true,
-    "durationISO": "PT56M12S",
-    "durationDisplay": "56:12",
-    "uploadDate": "2026-01-15T12:00:00+00:00",
-    "thumbnail": "/images/hero-shang-zhou.jpg",
-    "characterIds": ["ji-chang", "nezha", "leizhenzi", "yang-jian"],
+    "youtubeId": "nryn04btklE",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT56M00S",
+    "durationDisplay": "56:00",
+    "uploadDate": "2026-03-01T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/nryn04btklE/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/nryn04btklE/hqdefault.jpg",
+    "characterIds": ["nezha", "jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
     "title": {
-      "en": "The Investiture: 56-Minute Shang-Zhou Mythology Compilation (Act I)",
-      "zhHant": "《新封神》56 分鐘完整史詩合集（第一幕：天命傾覆）",
-      "zhHans": "《新封神》56 分钟完整史诗合集（第一幕：天命倾覆）"
+      "en": "THE INVESTITURE Season 1 | Complete Chinese Mythology Epic Movie (EP01-EP12)",
+      "zhHant": "《新封神》第一季完整電影合集（EP01–EP12）：商周神話史詩",
+      "zhHans": "《新封神》第一季完整电影合集（EP01–EP12）：商周神话史诗"
     },
     "subtitle": {
-      "en": "From the Omen at Zhaoge to the Awakening of West Qi’s Vanguard",
-      "zhHant": "自朝歌女媧宮失德起，至西岐諸將覺醒的完整商周神話序章",
-      "zhHans": "自朝歌女娲宫失德起，至西岐诸将觉醒的完整商周神话序章"
+      "en": "From the Fall of Chentang Pass to the Flying Bear Prophecy — The Complete Season 1 Feature Compilation",
+      "zhHant": "自陳塘關哪吒削骨重生，至姜子牙磻溪直鉤、姬昌拉車八百零八步的第一季完整合集",
+      "zhHans": "自陈塘关哪吒削骨重生，至姜子牙磻溪直钩、姬昌拉车八百零八步的第一季完整合集"
     },
     "summary": {
-      "en": "Experience the uninterrupted 56-minute opening saga of The Investiture—uniting Episodes 01 through 03 in a single dark bronze-age cinematic feature.",
-      "zhHant": "一口氣沉浸觀看《新封神》56 分鐘序章合集，完整串聯 EP01 至 EP03 的商周神話電影敘事。",
-      "zhHans": "一口气沉浸观看《新封神》56 分钟序章合集，完整串联 EP01 至 EP03 的商周神话电影叙事。"
+      "en": "Watch the uninterrupted Season 1 epic movie of The Investiture (EP01–EP12), uniting Nezha's tragic lotus rebirth at Chentang Pass with Jiang Ziya's descent from Kunlun, the palace demon crisis in Chaoge, and King Wen's 808-step oath.",
+      "zhHant": "一口氣沉浸觀看《新封神》第一季完整電影合集（EP01–EP12）：完整呈現哪吒陳塘關覺醒重生、姜子牙崑崙下山照妖、水遁西岐與飛熊入夢的商周封神序幕。",
+      "zhHans": "一口气沉浸观看《新封神》第一季完整电影合集（EP01–EP12）：完整呈现哪吒陈塘关觉醒重生、姜子牙昆仑下山照妖、水遁西岐与飞熊入梦的商周封神序幕。"
     },
     "synopsis": {
-      "en": "This 56-minute feature compilation brings together the opening arc of The Investiture (新封神). Opening beneath the storm-lit bronze cauldrons of Zhaoge, the Last King of Shang desecrates the temple of Nuwa, severing the ancestral Mandate of Heaven.\n\nAcross the eastern coast of Chentang Pass and the mist-veiled valleys of West Qi, ancient prophecies stir. Ji Chang reads the fractured yarrow omens of the I Ching; Nezha challenges the Dragon Court of the Eastern Sea and returns to life in a lotus vessel; Leizhenzi unfurls his bronze thunder-wings at Swallow Mountain; and Yang Jian descends from Jade Spring Mountain to answer the coming war.",
-      "zhHant": "本 56 分鐘史詩合集完整收錄《新封神》開篇三部曲。序幕自朝歌玄黑祭壇拉開——殷商末代帝王於女媧宮題詩褻瀆聖靈，青銅鼎裂，人神天命自此崩壞。\n\n自東海陳塘關至西岐岐山，亂世群星相繼甦醒：西伯侯姬昌於羑里演繹八卦窺見天機；少年哪吒鬧海自刎、蓮花重塑金身；雷震子於燕山破雷而生、雙翼護主；楊戩自玉泉山金霞洞出世，靜候封神殺劫全面降臨。",
-      "zhHans": "本 56 分钟史诗合集完整收录《新封神》开篇三部曲。序幕自朝歌玄黑祭坛拉开——殷商末代帝王于女娲宫题诗亵渎圣灵，青铜鼎裂，人神天命自此崩坏。\n\n自东海陈塘关至西岐岐山，乱世群星相继苏醒：西伯侯姬昌于羑里演绎八卦窥见天机；少年哪吒闹海自刎、莲花重塑金身；雷震子于燕山破雷而生、双翼护主；杨戬自玉泉山金霞洞出世，静候封神杀劫全面降临。"
+      "en": "Experience the entire opening season of The Investiture (新封神) in a single uninterrupted dark bronze-age cinematic feature spanning Episodes 01 through 12.\n\nAct I chronicles the tragedy and awakening of Nezha: from the storm over Chentang Pass and Heaven's ruthless demand on Commander Li Jing, to a son tearing his own flesh to repay Heaven and rising anew inside a sacred lotus body. Act II turns toward Mount Kunlun and the rotting Shang capital of Chaoge, where seventy-two-year-old Jiang Ziya descends after forty years of cultivation, exposes the palace demon with Daoist True Fire, escapes the Deer Terrace trap, and casts a barbless straight hook at Panxi Stream until Ji Chang pulls his cart for 808 steps to inaugurate eight centuries of Zhou destiny.",
+      "zhHant": "本片為《新封神 The Investiture》第一季（EP01–EP12）完整電影版合集，以玄黑青銅電影美學無縫串聯兩大核心篇章。\n\n上半篇聚焦陳塘關少年哪吒：四海龍威壓境、父命與天條撕裂親情，哪吒削骨還父並於香火盡毀後借蓮花重鑄金身；下半篇轉入崑崙山與殷商朝歌：姜子牙修道四十載奉命下山，以三昧真火照破朝歌妖魅、水遁脫離鹿臺殺局，最終於磻溪直鉤垂釣，迎來西伯侯姬昌拉車八百零八步的千古盟約。",
+      "zhHans": "本片为《新封神 The Investiture》第一季（EP01–EP12）完整电影版合集，以玄黑青铜电影美学无缝串联两大核心篇章。\n\n上半篇聚焦陈塘关少年哪吒：四海龙威压境、父命与天条撕裂亲情，哪吒削骨还父并于香火尽毁后借莲花重铸金身；下半篇转入昆仑山与殷商朝歌：姜子牙修道四十载奉命下山，以三昧真火照破朝歌妖魅、水遁脱离鹿台杀局，最终于磻溪直钩垂钓，迎来西伯侯姬昌拉车八百零八步的千古盟约。"
     },
     "loreNote": {
-      "en": "Replace `youtubeId` in data/episodes.json with your real 11-character YouTube video ID and set `isPlaceholderVideo` to false to enable direct playback of your @TheInvestiture8 compilation.",
-      "zhHant": "提示：本集目前為結構化占位範例，只需於 data/episodes.json 替換為真實的 YouTube 影片 ID（並將 isPlaceholderVideo 改為 false），即可直接嵌入正式影片與 Google 影片結構化資料。",
-      "zhHans": "提示：本集目前为结构化占位示例，只需在 data/episodes.json 替换为真实的 YouTube 视频 ID（并将 isPlaceholderVideo 改为 false），即可直接嵌入正式视频与 Google 视频结构化数据。"
+      "en": "Season 1 adapts the foundational opening chapters of Ming-era epic Fengshen Yanyi (Investiture of the Gods) through an austere late-Shang / early-Zhou bronze ritual aesthetic.",
+      "zhHant": "第一季合集完整涵蓋《封神演義》開篇最具代表性的「哪吒出世」與「太公出山」兩大傳奇，是新觀眾入坑《新封神》的最佳首選入口。",
+      "zhHans": "第一季合集完整涵盖《封神演义》开篇最具代表性的「哪吒出世」与「太公出山」两大传奇，是新观众入坑《新封神》的最佳首选入口。"
     },
     "clips": [
       {
         "startOffset": 0,
-        "endOffset": 720,
+        "endOffset": 900,
         "timecode": "00:00",
         "name": {
-          "en": "Prologue: The Cracked Bronze Ding of Zhaoge",
-          "zhHant": "序章：朝歌青銅鼎裂與天命動搖",
-          "zhHans": "序章：朝歌青铜鼎裂与天命动摇"
+          "en": "Act I (EP01–EP03): The Fall of Chentang Pass & The Ultimate Sacrifice",
+          "zhHant": "第一幕（EP01–EP03）：陳塘關風雲與削骨還父",
+          "zhHans": "第一幕（EP01–EP03）：陈塘关风云与削骨还父"
         }
       },
       {
-        "startOffset": 720,
-        "endOffset": 1560,
-        "timecode": "12:00",
+        "startOffset": 900,
+        "endOffset": 1680,
+        "timecode": "15:00",
         "name": {
-          "en": "Ji Chang’s Divination & The Seven Years in Youli",
-          "zhHant": "西伯侯姬昌占卜與羑里七年演易",
-          "zhHans": "西伯侯姬昌占卜与羑里七年演易"
+          "en": "Act II (EP04–EP06): The Lotus Body & The Shattered Incense Shrine",
+          "zhHant": "第二幕（EP04–EP06）：蓮花重塑金身與焚廟決裂",
+          "zhHans": "第二幕（EP04–EP06）：莲花重塑金身与焚庙决裂"
         }
       },
       {
-        "startOffset": 1560,
-        "endOffset": 2490,
-        "timecode": "26:00",
+        "startOffset": 1680,
+        "endOffset": 2520,
+        "timecode": "28:00",
         "name": {
-          "en": "Nezha at Chentang Pass: Dragon Bane & Lotus Rebirth",
-          "zhHant": "陳塘關哪吒：東海龍劫與蓮花重塑",
-          "zhHans": "陈塘关哪吒：东海龙劫与莲花重塑"
+          "en": "Act III (EP07–EP10): Jiang Ziya Descends, Daoist True Fire & Escape from Chaoge",
+          "zhHant": "第三幕（EP07–EP10）：姜子牙下山、真火現形與水遁西岐",
+          "zhHans": "第三幕（EP07–EP10）：姜子牙下山、真火现形与水遁西岐"
         }
       },
       {
-        "startOffset": 2490,
-        "endOffset": 3060,
-        "timecode": "41:30",
+        "startOffset": 2520,
+        "endOffset": 3360,
+        "timecode": "42:00",
         "name": {
-          "en": "Leizhenzi & The Thunder Ambush at Swallow Mountain",
-          "zhHant": "雷震子覺醒：燕山雷雨截殺救父",
-          "zhHans": "雷震子觉醒：燕山雷雨截杀救父"
+          "en": "Act IV (EP11–EP12): The Straight Hook at Panxi & 808 Steps of Fate",
+          "zhHant": "第四幕（EP11–EP12）：磻溪直鉤垂釣與拉車八百零八步",
+          "zhHans": "第四幕（EP11–EP12）：磻溪直钩垂钓与拉车八百零八步"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nezhas-awakening-arc",
+    "slug": "nezhas-awakening-arc",
+    "episodeNumber": 0,
+    "code": "ARC · EP01–EP06",
+    "type": "compilation",
+    "featured": false,
+    "youtubeId": "Jqq2IRPAZ6w",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT28M00S",
+    "durationDisplay": "28:00",
+    "uploadDate": "2026-02-10T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/Jqq2IRPAZ6w/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/Jqq2IRPAZ6w/hqdefault.jpg",
+    "characterIds": ["nezha"],
+    "title": {
+      "en": "THE INVESTITURE | NEZHA'S AWAKENING Complete Arc (EP01-EP06)",
+      "zhHant": "《新封神》哪吒覺醒篇完整合集（EP01–EP06）",
+      "zhHans": "《新封神》哪吒觉醒篇完整合集（EP01–EP06）"
+    },
+    "subtitle": {
+      "en": "The Complete Six-Episode Tragedy and Lotus Rebirth of the Spirit Pearl",
+      "zhHant": "自陳塘關驚變、削骨還父到蓮花化身重生的六集完整合集",
+      "zhHans": "自陈塘关惊变、削骨还父到莲花化身重生的六集完整合集"
+    },
+    "summary": {
+      "en": "Follow Nezha's complete six-episode awakening arc (EP01–EP06)—from the siege of Chentang Pass and filial sacrifice to his father's rejection at the incense temple and rebirth in an immortal lotus body.",
+      "zhHant": "完整收錄 EP01 至 EP06 哪吒覺醒全篇章：見證靈珠子如何衝破龍威逼宮與父權壓迫，於毀滅與香火灰燼中鍛造不滅蓮身。",
+      "zhHans": "完整收录 EP01 至 EP06 哪吒觉醒全篇章：见证灵珠子如何冲破龙威逼宫与父权压迫，于毁灭与香火灰烬中锻造不灭莲身。"
+    },
+    "synopsis": {
+      "en": "Nezha's Awakening unites Episodes 01 through 06 into a cohesive mythic drama centered on Chentang Pass. Born as the celestial Spirit Pearl yet trapped inside strict bronze-age filial law, young Nezha confronts the wrath of the Eastern Sea Dragon Kings.\n\nWhen Heaven commands Commander Li Jing to break his own son, Nezha chooses the ultimate sacrifice—tearing flesh and bone to spare the garrison. Even after his grieving mother builds him a secret incense temple, Li Jing smashes the idol in fear, severing the final bond of blood and clearing the path for Taiyi Zhenren to forge Nezha's immortal lotus body.",
+      "zhHant": "「哪吒覺醒篇」將 EP01–EP06 凝練為一部情感濃度極高的獨立篇章。身負靈珠天命的少年哪吒，因東海之變將陳塘關捲入四海龍王的滅頂怒濤。\n\n面對天命與父親李靖的雙重逼迫，哪吒以最決絕的削肉剔骨償還生恩；而當翠屏山香火被親父震碎，凡俗血緣徹底斷絕，太乙真人遂以金光洞蓮花重鑄其不朽戰神之軀。",
+      "zhHans": "「哪吒觉醒篇」将 EP01–EP06 凝练为一部情感浓度极高的独立篇章。身负灵珠天命的少年哪吒，因东海之变将陈塘关卷入四海龙王的灭顶怒涛。\n\n面对天命与父亲李靖的双重逼迫，哪吒以最决绝的削肉剔骨偿还生恩；而当翠屏山香火被亲父震碎，凡俗血缘彻底断绝，太乙真人遂以金光洞莲花重铸其不朽战神之躯。"
+    },
+    "loreNote": {
+      "en": "The conflict between Li Jing and Nezha embodies one of the most enduring tensions in Chinese mythology: absolute filial piety (xiao) colliding with individual righteous defiance.",
+      "zhHant": "李靖與哪吒的決裂是中國古典神話中最具悲劇深度的母題之一，象徵「血緣忠孝」與「個體反抗」的劇烈碰撞。",
+      "zhHans": "李靖与哪吒的决裂是中国古典神话中最具悲剧深度的母题之一，象征「血缘忠孝」与「个体反抗」的剧烈碰撞。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 840,
+        "timecode": "00:00",
+        "name": {
+          "en": "EP01–EP03: Chentang Pass Under Siege & The Ultimate Sacrifice",
+          "zhHant": "EP01–EP03：陳塘關傾覆與削骨還父",
+          "zhHans": "EP01–EP03：陈塘关倾覆与削骨还父"
         }
       },
       {
-        "startOffset": 3060,
-        "endOffset": 3372,
-        "timecode": "51:00",
+        "startOffset": 840,
+        "endOffset": 1680,
+        "timecode": "14:00",
         "name": {
-          "en": "Epilogue: Yang Jian’s Third Eye Opens on Kunlun",
-          "zhHant": "終章預告：楊戩天眼初開，大戰將起",
-          "zhHans": "终章预告：杨戬天眼初开，大战将起"
+          "en": "EP04–EP06: The Lotus Returns, The Lotus Body & The Broken Incense",
+          "zhHant": "EP04–EP06：蓮花歸來、蓮身重鑄與香火決裂",
+          "zhHans": "EP04–EP06：莲花归来、莲身重铸与香火决裂"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jiang-ziya-complete-arc",
+    "slug": "jiang-ziya-complete-arc",
+    "episodeNumber": 0,
+    "code": "ARC · EP07–EP12",
+    "type": "compilation",
+    "featured": false,
+    "youtubeId": "kTD1pDHviU8",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT28M00S",
+    "durationDisplay": "28:00",
+    "uploadDate": "2026-02-26T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/kTD1pDHviU8/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/kTD1pDHviU8/hqdefault.jpg",
+    "characterIds": ["jiang-ziya", "ji-chang"],
+    "title": {
+      "en": "JIANG ZIYA COMPLETE ARC | Defying the Demon Queen & Commanding 800 Years of Fate | The Investiture",
+      "zhHant": "《新封神》姜子牙完整篇合集（EP07–EP12）：抗衡妖后與定鼎大周八百年",
+      "zhHans": "《新封神》姜子牙完整篇合集（EP07–EP12）：抗衡妖后与定鼎大周八百年"
+    },
+    "subtitle": {
+      "en": "Forty Years on Kunlun, Daoist True Fire in Chaoge, Water Escape to West Qi & 808 Steps",
+      "zhHant": "崑崙四十載下山、朝歌真火照妖、水遁西岐與磻溪直鉤垂釣的完整傳奇",
+      "zhHans": "昆仑四十载下山、朝歌真火照妖、水遁西岐与磻溪直钩垂钓的完整传奇"
+    },
+    "summary": {
+      "en": "Watch Jiang Ziya's complete six-episode arc (EP07–EP12) as he descends from Mount Kunlun, exposes the palace demon with Daoist True Fire, escapes Daji's Deer Terrace trap, and meets King Wen at Panxi Stream.",
+      "zhHant": "完整收錄 EP07 至 EP12 姜子牙篇章：從崑崙下山入朝歌、真火現形震懾妖后、水遁西岐直鉤隱星，直到姬昌拉車八百零八步拜相。",
+      "zhHans": "完整收录 EP07 至 EP12 姜子牙篇章：从昆仑下山入朝歌、真火现形震慑妖后、水遁西岐直钩隐星，直到姬昌拉车八百零八步拜相。"
+    },
+    "synopsis": {
+      "en": "Uniting Episodes 07 through 12, the Jiang Ziya Complete Arc traces how a seventy-two-year-old Kunlun disciple turns the fate of an empire without swinging a sword. Descending into the decadent Shang capital of Chaoge, Jiang Ziya exposes an infiltrating palace demon with Daoist True Fire, drawing the deadly enmity of Queen Daji.\n\nRefusing to oversee the blood-soaked Deer Terrace, he escapes by water-diversion to West Qi and veils his astral fate beside Panxi Stream with a straight hook—until Ji Chang answers the Flying Bear Prophecy by pulling his cart for 808 steps.",
+      "zhHant": "「姜子牙完整篇」串聯 EP07–EP12 六集故事，刻畫七十二歲老道如何在暗流洶湧的晚商亂世中以靜制動、改寫天命。初下崑崙便以道門三昧真火燒現朝歌宮中妖孽，與妖后妲己正面交鋒。\n\n面對鹿臺殺局，他棄官水遁西岐、於磻溪離水三寸直鉤隱星；最終西伯侯姬昌應飛熊之夢親輓座車八百零八步，大周八百年國運由此開啟。",
+      "zhHans": "「姜子牙完整篇」串联 EP07–EP12 六集故事，刻画七十二岁老道如何在暗流汹涌的晚商乱世中以静制动、改写天命。初下昆仑便以道门三昧真火烧现朝歌宫中妖孽，与妖后妲己正面交锋。\n\n面对鹿台杀局，他弃官水遁西岐、于磻溪离水三寸直钩隐星；最终西伯侯姬昌应飞熊之梦亲挽座车八百零八步，大周八百年国运由此开启。"
+    },
+    "loreNote": {
+      "en": "Jiang Ziya's straight-hook idiom (Jiang Taigong diaoyu — 'the willing take the bait') remains one of the most famous strategic metaphors in East Asian political philosophy.",
+      "zhHant": "「姜太公釣魚，願者上鉤」不僅是家喻戶曉的典故，更體現了商周之際「靜待天時、以德合道」的頂層謀略。",
+      "zhHans": "「姜太公钓鱼，愿者上钩」不仅是家喻户晓的典故，更体现了商周之际「静待天时、以德合道」的顶层谋略。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 840,
+        "timecode": "00:00",
+        "name": {
+          "en": "EP07–EP09: Descent from Kunlun & Daoist True Fire in Chaoge",
+          "zhHant": "EP07–EP09：崑崙下山、妖現朝歌與真火現形",
+          "zhHans": "EP07–EP09：昆仑下山、妖现朝歌与真火现形"
+        }
+      },
+      {
+        "startOffset": 840,
+        "endOffset": 1680,
+        "timecode": "14:00",
+        "name": {
+          "en": "EP10–EP12: Water Escape to West Qi, The Straight Hook & 808 Steps",
+          "zhHant": "EP10–EP12：水遁西岐、磻溪垂釣與飛熊入夢",
+          "zhHans": "EP10–EP12：水遁西岐、磻溪垂钓与飞熊入梦"
         }
       }
     ]
   },
   {
     "id": "ep01",
-    "slug": "ep01-omen-of-zhaoge",
+    "slug": "ep01-the-fall-of-chen-tang-pass",
     "episodeNumber": 1,
     "code": "EP 01",
     "type": "episode",
     "featured": false,
-    "youtubeId": "dQw4w9WgXcQ",
-    "isPlaceholderVideo": true,
-    "durationISO": "PT18M40S",
-    "durationDisplay": "18:40",
-    "uploadDate": "2025-12-20T12:00:00+00:00",
-    "thumbnail": "/images/ep01-zhao-ge.jpg",
-    "characterIds": ["ji-chang"],
+    "youtubeId": "Y_4dhEHovOU",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M45S",
+    "durationDisplay": "04:45",
+    "uploadDate": "2026-01-10T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/Y_4dhEHovOU/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/Y_4dhEHovOU/hqdefault.jpg",
+    "characterIds": ["nezha"],
     "title": {
-      "en": "EP 01: Omen of Zhaoge — The Mandate Breaks",
-      "zhHant": "EP 01：朝歌凶兆 — 商周天命既傾",
-      "zhHans": "EP 01：朝歌凶兆 — 商周天命既倾"
+      "en": "THE INVESTITURE EP01: The Fall of Chen Tang Pass",
+      "zhHant": "《新封神》EP01：陳塘關傾覆（The Fall of Chen Tang Pass）",
+      "zhHans": "《新封神》EP01：陈塘关倾覆（The Fall of Chen Tang Pass）"
     },
     "subtitle": {
-      "en": "Cinnabar flames rise above the Shang altar as Ji Chang reads the darkening hexagrams.",
-      "zhHant": "朱砂祭火燃於朝歌高台，西伯侯姬昌於千里之外卜得傾覆之卦。",
-      "zhHans": "朱砂祭火燃于朝歌高台，西伯侯姬昌于千里之外卜得倾覆之卦。"
+      "en": "Storm clouds gather over the coastal fortress as Nezha's clash with the Eastern Sea ignites an unstoppable calamity.",
+      "zhHant": "黑雲壓境東海要塞，少年哪吒引動龍宮震怒，陳塘關危在旦夕。",
+      "zhHans": "黑云压境东海要塞，少年哪吒引动龙宫震怒，陈塘关危在旦夕。"
     },
     "summary": {
-      "en": "In the twilight of the Shang Empire, sacrilege at the Temple of Nuwa unleashes a cosmic sentence. Ji Chang, Count of the West, embarks on a perilous summons to Zhaoge.",
-      "zhHant": "殷商末世，女媧宮褻神引動天罰。西伯侯姬昌明知此行七載凶險，仍毅然赴召朝歌，為西岐留存火種。",
-      "zhHans": "殷商末世，女娲宫亵神引动天罚。西伯侯姬昌明知此行七载凶险，仍毅然赴召朝歌，为西岐留存火种。"
+      "en": "In Episode 01 of The Investiture, the coastal bastion of Chentang Pass faces annihilation as the Dragon Court rises from the obsidian waves in retaliation against young Nezha.",
+      "zhHant": "《新封神》第一集拉開序幕：東海龍宮因哪吒之事興師問罪，狂濤黑雲吞噬陳塘關，商周封神第一場血劫正式降臨。",
+      "zhHans": "《新封神》第一集拉开序幕：东海龙宫因哪吒之事兴师问罪，狂涛黑云吞噬陈塘关，商周封神第一场血劫正式降临。"
     },
     "synopsis": {
-      "en": "Under leaden autumn clouds over Zhaoge, the bronze tripods of the Shang royal house groan without wind. During the grand vernal sacrifice, King Zhou inscribes an arrogant verse upon the shrine of the creator goddess Nuwa—an act that seals the dynasty’s doom in the courts of Heaven.\n\nFar to the west, Ji Chang casts his yarrow stalks beside an obsidian brazier. The hexagram reveals seven years of captivity in Youli, yet also foretells a storm-born child who will one day shatter the chains of Shang.",
-      "zhHant": "秋雲低垂朝歌城，殷商宗廟青銅重鼎無風自鳴。帝辛於春祭大典題詩褻瀆女媧聖像，自此引動女媧招妖幡動，大商六百年氣數急轉直下。\n\n千里之外的西岐宗堂，西伯侯姬昌焚香揲蓍，卦象明示七年羑里囚劫，卻亦暗藏雷雨之子破局而出的生機。",
-      "zhHans": "秋云低垂朝歌城，殷商宗庙青铜重鼎无风自鸣。帝辛于春祭大典题诗亵渎女娲圣像，自此引动女娲招妖幡动，大商六百年气数急转直下。\n\n千里之外的西岐宗堂，西伯侯姬昌焚香揲蓍，卦象明示七年羑里囚劫，却亦暗藏雷雨之子破局而出的生机。"
+      "en": "Opening along the storm-lashed bronze walls of Chentang Pass, Episode 01 sets the dark, restrained tone of The Investiture. What begins as the restless awakening of the Spirit Pearl escalates into an existential confrontation with the Eastern Sea Dragon Court.\n\nAs black tides surge against the city gates and thunder shakes the garrison towers, Commander Li Jing realizes that no mortal army can withstand the wrath of the Four Seas.",
+      "zhHant": "《新封神》首集於風雨飄搖的陳塘關青銅城垣拉開大幕。靈珠子轉世的少年哪吒鋒芒初露，卻意外點燃與東海龍族的生死大仇。\n\n怒濤拍碎城防、黑雲遮蔽天日，總兵李靖望向海天之間的森然龍威，意識到這場劫數已非凡間軍陣所能抵擋。",
+      "zhHans": "《新封神》首集于风雨飘摇的陈塘关青铜城垣拉开大幕。灵珠子转世的少年哪吒锋芒初露，却意外点燃与东海龙族的生死大仇。\n\n怒涛拍碎城防、黑云遮蔽天日，总兵李靖望向海天之间的森然龙威，意识到这场劫数已非凡间军阵所能抵挡。"
     },
     "loreNote": {
-      "en": "Historically, late Shang kings conducted intensive scapulimancy (oracle-bone divination) using tortoise plastrons and ox scapulae to consult Di (the High Lord) on war, harvest, and dynastic legitimacy.",
-      "zhHant": "商代王室極度重視甲骨貞卜，凡祭祀、征伐皆以龜甲牛骨問詢上帝旨意；劇中以青銅禮器與占卜儀式重現晚商肅穆氛圍。",
-      "zhHans": "商代王室极度重视甲骨贞卜，凡祭祀、征伐皆以龟甲牛骨问询上帝旨意；剧中以青铜礼器与占卜仪式重现晚商肃穆氛围。"
+      "en": "Chentang Pass represents a late-Shang eastern frontier garrison standing between human civilization and the untamed primordial waters of the Eastern Sea.",
+      "zhHant": "陳塘關在封神敘事中象徵晚商東海邊防重鎮，亦是人間秩序與東海龍族神權正面衝撞的第一線。",
+      "zhHans": "陈塘关在封神叙事中象征晚商东海边防重镇，亦是人间秩序与东海龙族神权正面冲撞的第一线。"
     },
     "clips": [
       {
         "startOffset": 0,
-        "endOffset": 340,
+        "endOffset": 140,
         "timecode": "00:00",
         "name": {
-          "en": "The Midnight Sacrifice at Zhaoge",
-          "zhHant": "朝歌子夜祭壇與青銅鼎異象",
-          "zhHans": "朝歌子夜祭坛与青铜鼎异象"
+          "en": "Storm Over the Bronze Walls of Chentang Pass",
+          "zhHant": "黑雲壓境：陳塘關青銅要塞",
+          "zhHans": "黑云压境：陈塘关青铜要塞"
         }
       },
       {
-        "startOffset": 340,
-        "endOffset": 760,
-        "timecode": "05:40",
+        "startOffset": 140,
+        "endOffset": 285,
+        "timecode": "02:20",
         "name": {
-          "en": "The Heretical Inscription in Nuwa’s Temple",
-          "zhHant": "女媧宮題詩：人神盟約碎裂",
-          "zhHans": "女娲宫题诗：人神盟约碎裂"
-        }
-      },
-      {
-        "startOffset": 760,
-        "endOffset": 1120,
-        "timecode": "12:40",
-        "name": {
-          "en": "Ji Chang Casts the Hexagram of Seven Years",
-          "zhHant": "姬昌揲蓍占卜：七載羑里劫數",
-          "zhHans": "姬昌揲蓍占卜：七载羑里劫数"
+          "en": "Wrath of the Eastern Sea Dragon Court",
+          "zhHant": "東海龍威逼宮，滅城危機降臨",
+          "zhHans": "东海龙威逼宫，灭城危机降临"
         }
       }
     ]
   },
   {
     "id": "ep02",
-    "slug": "ep02-lotus-reborn-at-chentang",
+    "slug": "ep02-heaven-commands-a-father-to-break-his-son",
     "episodeNumber": 2,
     "code": "EP 02",
     "type": "episode",
     "featured": false,
-    "youtubeId": "dQw4w9WgXcQ",
-    "isPlaceholderVideo": true,
-    "durationISO": "PT19M15S",
-    "durationDisplay": "19:15",
-    "uploadDate": "2026-01-02T12:00:00+00:00",
-    "thumbnail": "/images/ep02-eastern-sea.jpg",
+    "youtubeId": "iZVEcHUx48Y",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M40S",
+    "durationDisplay": "04:40",
+    "uploadDate": "2026-01-14T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/iZVEcHUx48Y/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/iZVEcHUx48Y/hqdefault.jpg",
     "characterIds": ["nezha"],
     "title": {
-      "en": "EP 02: Lotus Reborn at Chentang Pass",
-      "zhHant": "EP 02：陳塘關蓮花重生 — 哪吒鬧海",
-      "zhHans": "EP 02：陈塘关莲花重生 — 哪吒闹海"
+      "en": "Heaven Commands a Father to Break His Son | The Investiture EP02",
+      "zhHant": "《新封神》EP02：天命逼父折子（Heaven Commands a Father to Break His Son）",
+      "zhHans": "《新封神》EP02：天命逼父折子（Heaven Commands a Father to Break His Son）"
     },
     "subtitle": {
-      "en": "Blood repaid to flesh, bone repaid to father—the Spirit Pearl rises beyond mortality.",
-      "zhHant": "削肉還母、剔骨還父，靈珠子褪去凡胎重鑄不滅蓮身。",
-      "zhHans": "削肉还母、剔骨还父，灵珠子褪去凡胎重铸不灭莲身。"
+      "en": "Caught between the Four Dragon Kings and Heaven's decree, Li Jing turns his sword toward his own flesh and blood.",
+      "zhHant": "四海龍王壓城與天條問罪並至，李靖被迫在滿城黎民與親生血脈之間做出殘酷抉擇。",
+      "zhHans": "四海龙王压城与天条问罪并至，李靖被迫在满城黎民与亲生血脉之间做出残酷抉择。"
     },
     "summary": {
-      "en": "Along the storm-lashed cliffs of Chentang Pass, young Nezha clashes with the Dragon Kings of the Four Seas, choosing sacrificial death before ascending in a sacred lotus body.",
-      "zhHant": "怒濤拍岸的陳塘關前，少年哪吒因東海龍族逼宮自刎謝罪，最終得太乙真人以蓮花重塑法身，成為闡教先鋒。",
-      "zhHans": "怒涛拍岸的陈塘关前，少年哪吒因东海龙族逼宫自刎谢罪，最终得太乙真人以莲花重塑法身，成为阐教先锋。"
+      "en": "In Episode 02, the Four Dragon Kings encircle Chentang Pass under Heaven's mandate, forcing Commander Li Jing into a brutal confrontation with his rebellious son Nezha.",
+      "zhHant": "第二集深入刻畫李靖與哪吒的父子撕裂：面對天庭威壓與四海圍城，身為父親的李靖舉起問罪之劍，將哪吒推向絕路。",
+      "zhHans": "第二集深入刻画李靖与哪吒的父子撕裂：面对天庭威压与四海围城，身为父亲的李靖举起问罪之剑，将哪吒推向绝路。"
     },
     "synopsis": {
-      "en": "Born from a sphere of crimson light after thirty-six months in the womb, Nezha bears the restless fire of the Spirit Pearl. When a confrontation at the mouth of Nine-Bend River ends with the death of Dragon Prince Ao Bing, the Four Dragon Kings encircle Chentang Pass in a deluge.\n\nRefusing to let the garrison drown for his defiance, Nezha severs his mortal debts with bronze steel—only to be reforged by Immortal Taiyi from sacred lotus petals and jade stalks, free from the chains of mortal blood and ready to lead the Zhou vanguard.",
-      "zhHant": "懷胎三十六月、化作紅光降世的靈珠子轉世哪吒，生而帶著桀驁神火。九灣河口一戰斬落東海三太子敖丙後，四海龍王傾怒濤壓境陳塘關。\n\n為免滿城百姓蒙難，哪吒決絕割捨凡身恩怨；太乙真人遂以金光洞蓮花荷葉重塑其靈軀，令其脫離凡胎羈絆，成為伐紂急先鋒。",
-      "zhHans": "怀胎三十六月、化作红光降世的灵珠子转世哪吒，生而带着桀骜神火。九湾河口一战斩落东海三太子敖丙后，四海龙王倾怒涛压境陈塘关。\n\n为免满城百姓蒙难，哪吒决绝割舍凡身恩怨；太乙真人遂以金光洞莲花荷叶重塑其灵躯，令其脱离凡胎羁绊，成为伐纣急先锋。"
+      "en": "With the waters rising to drown every civilian inside Chentang Pass, the Four Dragon Kings deliver an unforgiving decree: surrender Nezha's life or watch the fortress sink into the abyss.\n\nBound by duty as a Shang commander and terrified of Heaven's judgment, Li Jing confronts his son in the rain-soaked courtyard. Their clash lays bare an irreconcilable fracture between obedience to tyrannical order and defiant innocence.",
+      "zhHant": "四海怒水高懸陳塘關上空，龍王下達最後通牒：若不交出哪吒償命，便傾四海之水淹沒全城百姓。\n\n身負守土之責的李靖在暴雨庭院中與哪吒正面決裂。一方是懾於神權與天條的威嚴父親，一方是不肯向強權低頭的少年靈珠，父子恩義於此刻徹底崩碎。",
+      "zhHans": "四海怒水高悬陈塘关上空，龙王下达最后通牒：若不交出哪吒偿命，便倾四海之水淹没全城百姓。\n\n身负守土之责的李靖在暴雨庭院中与哪吒正面决裂。一方是慑于神权与天条的威严父亲，一方是不肯向强权低头的少年灵珠，父子恩义于此刻彻底崩碎。"
     },
     "loreNote": {
-      "en": "In The Investiture of the Gods (Fengshen Yanyi), Nezha’s lotus body makes him immune to soul-snatching curses—a crucial tactical edge against Shang dynasty sorcerers during the Western Expedition.",
-      "zhHant": "在《封神演義》體系中，哪吒的蓮花化身無魂無魄，令其天生免疫諸多攝魂咒術，是日後周軍破陣的關鍵奇兵。",
-      "zhHans": "在《封神演义》体系中，哪吒的莲花化身无魂无魄，令其天生免疫诸多摄魂咒术，是日后周军破阵的关键奇兵。"
+      "en": "This episode highlights the stark patriarchal hierarchy of Shang-Zhou military aristocracy, turning a mythic duel into an intimate family tragedy.",
+      "zhHant": "本集著重描寫商周宗法禮制下沉重的父權結構，令神話衝突昇華為極具張力的人性悲劇。",
+      "zhHans": "本集着重描写商周宗法礼制下沉重的父权结构，令神话冲突升华为极具张力的人性悲剧。"
     },
     "clips": [
       {
         "startOffset": 0,
-        "endOffset": 390,
+        "endOffset": 140,
         "timecode": "00:00",
         "name": {
-          "en": "The Armillary Sash Stirs the Eastern Sea",
-          "zhHant": "混天綾動搖東海水晶宮",
-          "zhHans": "混天绫动摇东海水晶宫"
+          "en": "The Ultimatum of the Four Dragon Kings",
+          "zhHant": "四海龍王圍城下達死劫通牒",
+          "zhHans": "四海龙王围城下达死劫通牒"
         }
       },
       {
-        "startOffset": 390,
-        "endOffset": 780,
-        "timecode": "06:30",
+        "startOffset": 140,
+        "endOffset": 280,
+        "timecode": "02:20",
         "name": {
-          "en": "Siege of the Four Dragon Kings at Chentang Pass",
-          "zhHant": "四海龍王壓境陳塘關與自刎還骨",
-          "zhHans": "四海龙王压境陈塘关与自刎还骨"
-        }
-      },
-      {
-        "startOffset": 780,
-        "endOffset": 1155,
-        "timecode": "13:00",
-        "name": {
-          "en": "Lotus Rebirth & Awakening of the Fire-Tipped Spear",
-          "zhHant": "蓮花重塑金身與火尖槍出世",
-          "zhHans": "莲花重塑金身与火尖枪出世"
+          "en": "Father Against Son in the Courtyard Storm",
+          "zhHant": "暴雨庭院：李靖舉劍問罪哪吒",
+          "zhHans": "暴雨庭院：李靖举剑问罪哪吒"
         }
       }
     ]
   },
   {
     "id": "ep03",
-    "slug": "ep03-thunder-over-west-qi",
+    "slug": "ep03-the-ultimate-sacrifice",
     "episodeNumber": 3,
     "code": "EP 03",
     "type": "episode",
     "featured": false,
-    "youtubeId": "dQw4w9WgXcQ",
-    "isPlaceholderVideo": true,
-    "durationISO": "PT18M17S",
-    "durationDisplay": "18:17",
-    "uploadDate": "2026-01-12T12:00:00+00:00",
-    "thumbnail": "/images/ep03-thunder-valley.jpg",
-    "characterIds": ["ji-chang", "leizhenzi", "yang-jian"],
+    "youtubeId": "4kFMe2aZJA0",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M50S",
+    "durationDisplay": "04:50",
+    "uploadDate": "2026-01-18T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/4kFMe2aZJA0/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/4kFMe2aZJA0/hqdefault.jpg",
+    "characterIds": ["nezha"],
     "title": {
-      "en": "EP 03: Thunder Over West Qi — Wings of the Storm",
-      "zhHant": "EP 03：西岐驚雷 — 雙翼破陣與玉泉來客",
-      "zhHans": "EP 03：西岐惊雷 — 双翼破阵与玉泉来客"
+      "en": "The Ultimate Sacrifice: A Son Tears His Flesh to Repay Heaven | The Investiture EP03",
+      "zhHant": "《新封神》EP03：削肉還母、剔骨還父（The Ultimate Sacrifice）",
+      "zhHans": "《新封神》EP03：削肉还母、剔骨还父（The Ultimate Sacrifice）"
     },
     "subtitle": {
-      "en": "At the Five Passes, Leizhenzi shatters the Shang pursuit while Yang Jian watches from the mist.",
-      "zhHant": "五關追兵合圍之際，雷震子振翅破敵救父，楊戩自雲霧深處現身觀局。",
-      "zhHans": "五关追兵合围之际，雷震子振翅破敌救父，杨戬自云雾深处现身观局。"
+      "en": "To save Chentang Pass without surrendering his spirit, Nezha repays his mortal body in bronze and blood.",
+      "zhHant": "為救陳塘關萬千生靈而不折傲骨，哪吒以青銅利刃自斷凡胎血肉，償還生養之恩。",
+      "zhHans": "为救陈塘关万千生灵而不折傲骨，哪吒以青铜利刃自断凡胎血肉，偿还生养之恩。"
     },
     "summary": {
-      "en": "Escaping seven years of imprisonment in Youli, Ji Chang is cornered by Shang chariots at the mountain passes—until his adopted son Leizhenzi descends from the storm clouds and Yang Jian enters the fray.",
-      "zhHant": "熬過七年羑里囚禁的姬昌衝出朝歌，卻於險關遭商軍鐵騎截殺；危急之際，雷震子攜風雷雙翼破雲而降，楊戩亦自玉泉山赴約入局。",
-      "zhHans": "熬过七年羑里囚禁的姬昌冲出朝歌，却于险关遭商军铁骑截杀；危急之际，雷震子携风雷双翼破云而降，杨戬亦自玉泉山赴约入局。"
+      "en": "In Episode 03, Nezha makes the most iconic sacrifice in Chinese mythology—returning flesh to his mother and bone to his father before the stunned Dragon Kings to spare Chentang Pass.",
+      "zhHant": "第三集重現中國神話史上最震撼人心的悲壯一幕：哪吒於城頭面向四海龍王與雙親，親手削肉剔骨，換取陳塘關退水平安。",
+      "zhHans": "第三集重现中国神话史上最震撼人心的悲壮一幕：哪吒于城头面向四海龙王与双亲，亲手削肉剔骨，换取陈塘关退水平安。"
     },
     "synopsis": {
-      "en": "After enduring seven harrowing years in Youli, Ji Chang flees westward toward his homeland of Qi. Realizing too late that the sage lord threatens the throne, Shang chariots thunder down the narrow mountain corridor of the Five Passes to intercept him.\n\nJust as bronze halberds close in around the lone carriage, lightning cleaves the gorge. Leizhenzi—transformed by the twin celestial apricots of Yunzhongzi—plummets through the monsoon rain, shattering the vanguard with his bronze thunder-mace. Above the ridge, a solemn figure bearing a three-pointed glaive watches in silence: Yang Jian has descended from Kunlun.",
-      "zhHant": "歷經七年羑里苦厄，西伯侯姬昌終於脫離朝歌樊籠、疾馳返鄉。商軍精銳戰車緊追至五關險道，青銅長戈步步緊逼。\n\n千鈞一髮之際，雷霆撕裂暴雨山谷——受雲中子賜仙杏而化生風雷雙翼的雷震子凌空而降，一棍震碎商軍先鋒。而高崖雲霧之上，手持三尖兩刃刀的玉泉山弟子楊戩靜靜凝視戰局，封神大幕自此全面開啟。",
-      "zhHans": "历经七年羑里苦厄，西伯侯姬昌终于脱离朝歌樊笼、疾驰返乡。商军精锐战车紧追至五关险道，青铜长戈步步紧逼。\n\n千钧一发之际，雷霆撕裂暴雨山谷——受云中子赐仙杏而化生风雷双翼的雷震子凌空而降，一棍震碎商军先锋。而高崖云雾之上，手持三尖两刃刀的玉泉山弟子杨戬静静凝视战局，封神大幕自此全面开启。"
+      "en": "Refusing to let his family or the innocent people of Chentang Pass perish for his defiance, Nezha steps forward alone beneath the lowering dragon storm. In a devastating act of absolute autonomy, he takes up a bronze blade to sever every debt of mortal birth—returning his flesh to Lady Yin and his bones to Li Jing.\n\nThe storm recedes in stunned silence, leaving only a wandering spirit adrift between life, death, and Kunlun's distant call.",
+      "zhHant": "不願令母親與滿城百姓因己蒙難，少年哪吒孤身立於狂風驟雨的城頭。面對冷眼旁觀的四海龍王與震驚失語的雙親，他手執青銅劍，以最慘烈而純粹的決絕割捨凡身——削肉還母、剔骨還父，從此兩不相欠。\n\n怒濤退去，陳塘關重歸死寂，唯餘一縷不滅孤魂在暗夜迷霧中飄蕩。",
+      "zhHans": "不愿令母亲与满城百姓因己蒙难，少年哪吒孤身立于狂风骤雨的城头。面对冷眼旁观的四海龙王与震惊失语的双亲，他手执青铜剑，以最惨烈而纯粹的决绝割舍凡身——削肉还母、剔骨还父，从此两不相欠。\n\n怒涛退去，陈塘关重归死寂，唯余一缕不灭孤魂在暗夜迷雾中飘荡。"
     },
     "loreNote": {
-      "en": "The chariot silhouette and bronze ge-halberds featured in this episode draw directly from Late Shang Yin Ruins (Yinxu) archaeological discoveries at Anyang.",
-      "zhHant": "本集呈現的雙馬戰車與青銅戈形制，參考自安陽殷墟晚商車馬坑出土文物，力求在神話奇觀中保有商周青銅時代的歷史厚重感。",
-      "zhHans": "本集呈现的双马战车与青铜戈形制，参考自安阳殷墟晚商车马坑出土文物，力求在神话奇观中保有商周青铜时代的历史厚重感。"
+      "en": "Nezha's self-dismemberment (xiguhuanfu) is celebrated across Chinese literary history as a radical severing of biological debt so the hero may be reborn free of mortal chains.",
+      "zhHant": "「削肉還母、剔骨還父」是《封神演義》最具哲學震撼力的情節，標誌著哪吒以毀滅舊我為代價，掙脫世俗宿命的桎梏。",
+      "zhHans": "「削肉还母、剔骨还父」是最具哲学震撼力的经典情节，标志着哪吒以毁灭旧我为代价，挣脱世俗宿命的桎梏。"
     },
     "clips": [
       {
         "startOffset": 0,
-        "endOffset": 360,
+        "endOffset": 145,
         "timecode": "00:00",
         "name": {
-          "en": "Flight from Youli Through the Rain-Swept Gorge",
-          "zhHant": "脫逃羑里：暴雨險關中的孤車",
-          "zhHans": "脱逃羑里：暴雨险关中的孤车"
+          "en": "Nezha Steps Alone Before the Four Seas",
+          "zhHant": "少年孤身踏上城頭直面龍王",
+          "zhHans": "少年孤身踏上城头直面龙王"
         }
       },
       {
-        "startOffset": 360,
-        "endOffset": 810,
-        "timecode": "06:00",
+        "startOffset": 145,
+        "endOffset": 290,
+        "timecode": "02:25",
         "name": {
-          "en": "Descent of Leizhenzi: Wind and Thunder Wings",
-          "zhHant": "雷震子破雲降臨：風雷雙翼救父",
-          "zhHans": "雷震子破云降临：风雷双翼救父"
+          "en": "Flesh to Mother, Bone to Father",
+          "zhHant": "削肉還母、剔骨還父的悲壯決絕",
+          "zhHans": "削肉还母、剔骨还父的悲壮决绝"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep04",
+    "slug": "ep04-the-lotus-returns",
+    "episodeNumber": 4,
+    "code": "EP 04",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "zGgfKqy8r-Q",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M35S",
+    "durationDisplay": "04:35",
+    "uploadDate": "2026-01-22T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/zGgfKqy8r-Q/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/zGgfKqy8r-Q/hqdefault.jpg",
+    "characterIds": ["nezha"],
+    "title": {
+      "en": "THE INVESTITURE - EP04: THE LOTUS RETURNS",
+      "zhHant": "《新封神》EP04：蓮影歸來（THE LOTUS RETURNS）",
+      "zhHans": "《新封神》EP04：莲影归来（THE LOTUS RETURNS）"
+    },
+    "subtitle": {
+      "en": "A homeless spirit pleads in his mother's dreams, seeking three years of incense upon Mount Cuiping.",
+      "zhHant": "孤魂無依托夢慈母，於翠屏山立祠受香火，靜待重返人間之機。",
+      "zhHans": "孤魂无依托梦慈母，于翠屏山立祠受香火，静待重返人间之机。"
+    },
+    "summary": {
+      "en": "In Episode 04, Nezha's wandering spirit appears in Lady Yin's dreams, begging for a quiet shrine on Mount Cuiping where three years of incense can restore his form.",
+      "zhHant": "第四集講述哪吒自刎之後的幽冥漂泊：無處棲身的魂魄入母夢求助，殷夫人暗中於翠屏山立廟供奉，靈光初聚。",
+      "zhHans": "第四集讲述哪吒自刎之后的幽冥漂泊：无处栖身的魂魄入母梦求助，殷夫人暗中于翠屏山立庙供奉，灵光初聚。"
+    },
+    "synopsis": {
+      "en": "Cut off from both the mortal world and the underworld, Nezha's unanchored spirit drifts through cold wind and mist until his master Taiyi Zhenren points him toward a fragile path back to life.\n\nAppearing in Lady Yin's midnight dreams, Nezha pleads for a hidden temple atop Mount Cuiping. Moved by grief and maternal love, Lady Yin defies her husband in secret—raising an incense shrine where mortals soon witness miraculous answers to their prayers.",
+      "zhHant": "既無凡軀可依、又不為幽冥所納，哪吒的殘魂在寒風中孤苦飄零，幸得師尊太乙真人指點一線生機。\n\n子夜時分，哪吒泣血托夢母親殷夫人，懇求於翠屏山建行宮立金身，受人間三年香火以重聚元神。殷夫人瞞過李靖暗中修廟，香煙嫋嫋之間，神蹟悄然顯現。",
+      "zhHans": "既无凡躯可依、又不为幽冥所纳，哪吒的残魂在寒风中孤苦飘零，幸得师尊太乙真人指点一线生机。\n\n子夜时分，哪吒泣血托梦母亲殷夫人，恳求于翠屏山建行宫立金身，受人间三年香火以重聚元神。殷夫人瞒过李靖暗中修庙，香烟袅袅之间，神迹悄然显现。"
+    },
+    "loreNote": {
+      "en": "Incense offerings (xianghuo) in Daoist folk cosmology serve as a conduit gathering collective mortal reverence into spiritual substance.",
+      "zhHant": "在傳統神道觀念中，「香火」承載眾生願力，可溫養真靈、凝結神格，亦為下一集李靖焚廟埋下悲劇伏筆。",
+      "zhHans": "在传统神道观念中，「香火」承载众生愿力，可温养真灵、凝结神格，亦为下一集李靖焚庙埋下悲剧伏笔。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 135,
+        "timecode": "00:00",
+        "name": {
+          "en": "The Wandering Spirit in Lady Yin's Dream",
+          "zhHant": "孤魂托夢：殷夫人的悲慟與抉擇",
+          "zhHans": "孤魂托梦：殷夫人的悲恸与抉择"
         }
       },
       {
-        "startOffset": 810,
-        "endOffset": 1097,
-        "timecode": "13:30",
+        "startOffset": 135,
+        "endOffset": 275,
+        "timecode": "02:15",
         "name": {
-          "en": "Arrival of Yang Jian & The Oath of West Qi",
-          "zhHant": "楊戩現身西岐與伐紂之誓",
-          "zhHans": "杨戬现身西岐与伐纣之誓"
+          "en": "The Secret Shrine on Mount Cuiping",
+          "zhHant": "翠屏山立祠：香火初燃、蓮光乍現",
+          "zhHans": "翠屏山立祠：香火初燃、莲光乍现"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep05",
+    "slug": "ep05-the-lotus-body",
+    "episodeNumber": 5,
+    "code": "EP 05",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "_XjCo2vJAx4",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M45S",
+    "durationDisplay": "04:45",
+    "uploadDate": "2026-01-26T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/_XjCo2vJAx4/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/_XjCo2vJAx4/hqdefault.jpg",
+    "characterIds": ["nezha"],
+    "title": {
+      "en": "THE INVESTITURE | EP05: THE LOTUS BODY",
+      "zhHant": "《新封神》EP05：蓮花化身（THE LOTUS BODY）",
+      "zhHans": "《新封神》EP05：莲花化身（THE LOTUS BODY）"
+    },
+    "subtitle": {
+      "en": "From sacred pond petals and immortal fire, Taiyi Zhenren forges a vessel beyond mortal blood and death.",
+      "zhHant": "金光洞五蓮池畔，太乙真人以兩枝蓮花、三片荷葉重鑄不朽神軀。",
+      "zhHans": "金光洞五莲池畔，太乙真人以两枝莲花、三片荷叶重铸不朽神躯。"
+    },
+    "summary": {
+      "en": "In Episode 05, Immortal Taiyi Zhenren gathers sacred lotus blossoms and jade stalks inside Golden Light Cavern to forge Nezha's legendary immortal Lotus Body.",
+      "zhHant": "第五集見證哪吒脫胎換骨的關鍵時刻：太乙真人於乾元山金光洞施展無上仙法，以蓮花荷葉凝聚金丹真火，重塑蓮花化身。",
+      "zhHans": "第五集见证哪吒脱胎换骨的关键时刻：太乙真人于乾元山金光洞施展无上仙法，以莲花荷叶凝聚金丹真火，重塑莲花化身。"
+    },
+    "synopsis": {
+      "en": "Inside the mist-veiled sanctuary of Golden Light Cavern on Mount Qianyuan, Taiyi Zhenren prepares an alchemy unseen since the dawn of the world. Plucking two sacred lotus flowers and three emerald leaves from the Five-Lotus Pond, he weaves limbs, ribs, and breath around a golden elixir core.\n\nWhen Nezha's spirit strikes the blossoms in a burst of cinnabar light, the youth opens his eyes anew—neither mortal flesh nor ghost, but an immortal lotus warrior armed with the Fire-Tipped Spear and Wind-Fire Wheels.",
+      "zhHant": "乾元山金光洞雲霧深處，太乙真人於五蓮池摘取兩枝仙蓮、三片青荷，按人身三百骨節排布，復以金丹真火運化玄功。\n\n一聲清喝之下，哪吒真靈躍入蓮心，朱砂火光沖天而起——昔日受凡胎所困的少年徹底涅槃，化身踏風火輪、執火尖槍的不滅蓮身戰神。",
+      "zhHans": "乾元山金光洞云雾深处，太乙真人于五莲池摘取两枝仙莲、三片青荷，按人身三百骨节排布，复以金丹真火运化玄功。\n\n一声清喝之下，哪吒真灵跃入莲心，朱砂火光冲天而起——昔日受凡胎所困的少年彻底涅槃，化身踏风火轮、执火尖枪的不灭莲身战神。"
+    },
+    "loreNote": {
+      "en": "Because the Lotus Body possesses no conventional mortal soul-tether, Nezha becomes uniquely impervious to soul-stealing spells in later Zhou-Shang battles.",
+      "zhHant": "蓮花化身乃草木仙靈所鑄，無凡俗魂魄破綻，令哪吒在後續封神大戰中成為專克左道邪術的王牌先鋒。",
+      "zhHans": "莲花化身乃草木仙灵所铸，无凡俗魂魄破绽，令哪吒在后续封神大战中成为专克左道邪术的王牌先锋。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Alchemy of the Five-Lotus Pond",
+          "zhHant": "金光洞五蓮池：太乙真人佈蓮造身",
+          "zhHans": "金光洞五莲池：太乙真人布莲造身"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 285,
+        "timecode": "02:20",
+        "name": {
+          "en": "Awakening of the Immortal Lotus Warrior",
+          "zhHant": "蓮火涅槃：哪吒重獲新生與神兵",
+          "zhHans": "莲火涅槃：哪吒重获新生与神兵"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep06",
+    "slug": "ep06-the-incense-a-fathers-rejection",
+    "episodeNumber": 6,
+    "code": "EP 06",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "DQCB0-k00T8",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M40S",
+    "durationDisplay": "04:40",
+    "uploadDate": "2026-01-30T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/DQCB0-k00T8/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/DQCB0-k00T8/hqdefault.jpg",
+    "characterIds": ["nezha"],
+    "title": {
+      "en": "THE INCENSE | A Father's Rejection",
+      "zhHant": "《新封神》EP06：香火焚滅與父愛決裂（THE INCENSE | A Father's Rejection）",
+      "zhHans": "《新封神》EP06：香火焚灭与父爱决裂（THE INCENSE | A Father's Rejection）"
+    },
+    "subtitle": {
+      "en": "When Li Jing shatters the Cuiping shrine in cold fury, the last thread between father and son turns to ash.",
+      "zhHant": "翠屏山行宮在李靖鞭火之下化為灰燼，最後一絲父子羈絆徹底焚斷，哪吒覺醒篇迎來終章。",
+      "zhHans": "翠屏山行宫在李靖鞭火之下化为灰烬，最后一丝父子羁绊彻底焚断，哪吒觉醒篇迎来终章。"
+    },
+    "summary": {
+      "en": "In Episode 06, the finale of Nezha's Awakening Arc, Li Jing discovers the thriving incense temple on Mount Cuiping and burns it to the ground—triggering a final, irrevocable reckoning.",
+      "zhHant": "第六集為「哪吒覺醒篇」壓軸終章：李靖率兵發現香火鼎盛的哪吒行宮，怒鞭金身、縱火焚廟，徹底點燃蓮花哪吒與生父的終極對決。",
+      "zhHans": "第六集为「哪吒觉醒篇」压轴终章：李靖率兵发现香火鼎盛的哪吒行宫，怒鞭金身、纵火焚庙，彻底点燃莲花哪吒与生父的终极对决。"
+    },
+    "synopsis": {
+      "en": "Word of the miraculous shrine on Mount Cuiping reaches Commander Li Jing during a military march. Enraged that his dead son receives offerings like a god—and haunted by fear of imperial retribution—Li Jing storms the temple, whips the clay statue into dust, and sets the sanctuary ablaze.\n\nAs glowing embers scatter into the obsidian sky, Nezha confronts the ashes of his last hope for reconciliation, closing the Chentang Pass chapter forever as larger forces stir upon Mount Kunlun.",
+      "zhHant": "行軍途中的李靖驚聞翠屏山哪吒行宮香客絡繹不絕。既懼朝歌怪罪、又怒孽子死後竟受人間供奉，李靖揮鞭砸碎泥塑金身，更下令縱火將行宮焚成廢墟。\n\n漫天灰燼之中，哪吒最後一縷渴望父愛的念想徹底熄滅；陳塘關恩怨落幕，命運的目光自此轉向雲海之上的崑崙山。",
+      "zhHans": "行军途中的李靖惊闻翠屏山哪吒行宫香客络绎不绝。既惧朝歌怪罪、又怒孽子死后竟受人间供奉，李靖挥鞭砸碎泥塑金身，更下令纵火将行宫焚成废墟。\n\n漫天灰烬之中，哪吒最后一缕渴望父爱的念想彻底熄灭；陈塘关恩怨落幕，命运的目光自此转向云海之上的昆仑山。"
+    },
+    "loreNote": {
+      "en": "This episode concludes Act I (Nezha's Awakening) and bridges directly into Episode 07, where Jiang Ziya descends from Kunlun to begin the main Shang-Zhou conflict.",
+      "zhHant": "本集為「哪吒覺醒篇」收官之作，在悲憤與灰燼中銜接 EP07 姜子牙崑崙下山的主線大幕。",
+      "zhHans": "本集为「哪吒觉醒篇」收官之作，在悲愤与灰烬中衔接 EP07 姜子牙昆仑下山的主线大幕。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Li Jing Destroys the Cuiping Incense Shrine",
+          "zhHant": "李靖怒毀翠屏山金身與焚燒香火",
+          "zhHans": "李靖怒毁翠屏山金身与焚烧香火"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 280,
+        "timecode": "02:20",
+        "name": {
+          "en": "Ashes of Blood, Dawn of the Lotus Vanguard",
+          "zhHant": "血親恩斷，哪吒覺醒篇落幕",
+          "zhHans": "血亲恩断，哪吒觉醒篇落幕"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep07",
+    "slug": "ep07-the-descent-forty-years-on-kunlun",
+    "episodeNumber": 7,
+    "code": "EP 07",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "NhJAUDKMHqg",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M45S",
+    "durationDisplay": "04:45",
+    "uploadDate": "2026-02-03T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/NhJAUDKMHqg/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/NhJAUDKMHqg/hqdefault.jpg",
+    "characterIds": ["jiang-ziya", "yang-jian"],
+    "title": {
+      "en": "The Investiture EP07: THE DESCENT | Forty Years on Kunlun",
+      "zhHant": "《新封神》EP07：崑崙下山 — 修道四十載（THE DESCENT | Forty Years on Kunlun）",
+      "zhHans": "《新封神》EP07：昆仑下山 — 修道四十载（THE DESCENT | Forty Years on Kunlun）"
+    },
+    "subtitle": {
+      "en": "After forty years in the clouds of Jade Void Palace, seventy-two-year-old Jiang Ziya is summoned down to seal the fate of Shang and Zhou.",
+      "zhHant": "玉虛宮修道四十載，七十二歲的姜子牙奉元始天尊法旨踏下崑崙雪峰，開啟封神大局。",
+      "zhHans": "玉虚宫修道四十载，七十二岁的姜子牙奉元始天尊法旨踏下昆仑雪峰，开启封神大局。"
+    },
+    "summary": {
+      "en": "Episode 07 opens the Jiang Ziya Arc: after forty years of quiet cultivation on Mount Kunlun, Yuanshi Tianzun sends aging Jiang Ziya into the mortal turmoil of the late Shang Empire.",
+      "zhHant": "第七集開啟「姜子牙篇」宏大序幕：在崑崙山靜修四十年的姜子牙被告知仙緣淺薄卻身負人間宰相與封神重任，背負天命獨步下山。",
+      "zhHans": "第七集开启「姜子牙篇」宏大序幕：在昆仑山静修四十年的姜子牙被告知仙缘浅薄却身负人间宰相与封神重任，背负天命独步下山。"
+    },
+    "synopsis": {
+      "en": "High above the mortal realm amid the obsidian peaks of Mount Kunlun, seventy-two-year-old Jiang Ziya has spent forty patient years tending the hearths of Jade Void Palace. Yet his master Yuanshi Tianzun delivers a solemn decree: his destiny lies not in immortal detachment, but in the blood and bronze of the falling Shang Dynasty.\n\nEntrusted with the looming Mandate of the Investiture—while fellow Kunlun lineages watch from the mist—Jiang Ziya steps down from the mountain toward Zhaoge.",
+      "zhHant": "雲霧繚繞的崑崙山玉虛宮中，姜子牙已白髮蒼蒼、潛心問道四十載。元始天尊召其至殿前明言：成湯氣數已盡，大周將興，而子牙生來無仙骨，卻是代天執掌封神殺劫的唯一人選。\n\n告別同門仙友，七十二歲老道步下冰冷雪階，踏入暗流湧動的晚商人間，從此捲動天地風雲。",
+      "zhHans": "云雾缭绕的昆仑山玉虚宫中，姜子牙已白发苍苍、潜心问道四十载。元始天尊召其至殿前明言：成汤气数已尽，大周将兴，而子牙生来无仙骨，却是代天执掌封神杀劫的唯一人选。\n\n告别同门仙友，七十二岁老道步下冰冷雪阶，踏入暗流涌动的晚商人间，从此卷动天地风云。"
+    },
+    "loreNote": {
+      "en": "Mount Kunlun serves in Chinese mythology as the axis mundi connecting Heaven and Earth—the sacred seat of the Chanjiao (Elucidation Sect) immortals.",
+      "zhHant": "崑崙山在先秦與道教神話中乃天地中樞、萬山之祖，亦是闡教玉虛宮號令封神諸將的最高殿堂。",
+      "zhHans": "昆仑山在先秦与道教神话中乃天地中枢、万山之祖，亦是阐教玉虚宫号令封神诸将的最高殿堂。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Forty Years in Jade Void Palace",
+          "zhHant": "玉虛宮四十載問道與天尊法旨",
+          "zhHans": "玉虚宫四十载问道与天尊法旨"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 285,
+        "timecode": "02:20",
+        "name": {
+          "en": "Jiang Ziya Steps Down into the Mortal Storm",
+          "zhHant": "古稀之年踏下崑崙，奔赴朝歌亂世",
+          "zhHans": "古稀之年踏下昆仑，奔赴朝歌乱世"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep08",
+    "slug": "ep08-untouched-by-fire",
+    "episodeNumber": 8,
+    "code": "EP 08",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "eZ9ycbeHTsg",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M40S",
+    "durationDisplay": "04:40",
+    "uploadDate": "2026-02-07T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/eZ9ycbeHTsg/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/eZ9ycbeHTsg/hqdefault.jpg",
+    "characterIds": ["jiang-ziya"],
+    "title": {
+      "en": "UNTOUCHED BY FIRE | A Demon Infiltrates the Royal Palace | 封神演义:妖现朝歌 EP08",
+      "zhHant": "《新封神》EP08：妖現朝歌 — 浴火不侵（UNTOUCHED BY FIRE）",
+      "zhHans": "《新封神》EP08：妖现朝歌 — 浴火不侵（UNTOUCHED BY FIRE）"
+    },
+    "subtitle": {
+      "en": "In the streets and royal courts of Zhaoge, Jiang Ziya senses a cold demonic aura masquerading in human silk.",
+      "zhHant": "朝歌繁華之下妖氣森然，算命老道姜子牙一眼識破潛入王宮的千年妖魅。",
+      "zhHans": "朝歌繁华之下妖气森然，算命老道姜子牙一眼识破潜入王宫的千年妖魅。"
+    },
+    "summary": {
+      "en": "In Episode 08, Jiang Ziya opens a modest divination stall in Zhaoge—only to lock eyes with a jade-pipa demoness infiltrating the Shang palace untouched by mortal fire.",
+      "zhHant": "第八集《妖現朝歌》：初入朝歌設攤占卜的姜子牙名震南門，卻意外撞破偽裝成美婦、意圖潛入王宮的玉石琵琶精。",
+      "zhHans": "第八集《妖现朝歌》：初入朝歌设摊占卜的姜子牙名震南门，却意外撞破伪装成美妇、意图潜入王宫的玉石琵琶精。"
+    },
+    "synopsis": {
+      "en": "Arriving in the decadent Shang capital of Zhaoge, Jiang Ziya sets up a humble fortune-telling stall at the Southern Gate. His uncanny foresight draws crowds—and soon attracts an enigmatic noblewoman wrapped in silk and shadow.\n\nTaking her wrist to read her pulse, Jiang Ziya detects no mortal heartbeat, only the frigid essence of a millennium-old demoness bound for the royal palace. Ordinary flames cannot scar her; a Daoist confrontation inside Zhaoge becomes inevitable.",
+      "zhHant": "甫至朝歌南門，姜子牙以神準卜卦聞名市井，卻在某日迎來一位珠翠滿身、神態魅惑的神秘女子問卜。\n\n把脈剎那，姜子牙察覺其脈象陰寒絕非生人，赫然是與妲己同源、潛伏朝歌的千年玉石琵琶精。凡火難傷其分毫，一場道門與妖邪的正面交鋒瞬間引爆。",
+      "zhHans": "甫至朝歌南门，姜子牙以神准卜卦闻名市井，却在某日迎来一位珠翠满身、神态魅惑的神秘女子问卜。\n\n把脉刹那，姜子牙察觉其脉象阴寒绝非生人，赫然是与妲己同源、潜伏朝歌的千年玉石琵琶精。凡火难伤其分毫，一场道门与妖邪的正面交锋瞬间引爆。"
+    },
+    "loreNote": {
+      "en": "The Jade Pipa Demoness is one of the Three Demons of Xuanyuan Tomb alongside Nine-Tailed Fox Daji—foreshadowing how deeply supernatural corruption has gripped Zhaoge.",
+      "zhHant": "玉石琵琶精乃軒轅墳三妖之一，與蘇妲己情同姊妹；其現身朝歌標誌著神魔暗戰正式滲透殷商王權核心。",
+      "zhHans": "玉石琵琶精乃轩辕坟三妖之一，与苏妲己情同姊妹；其现身朝歌标志着神魔暗战正式渗透殷商王权核心。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "The Diviner of Zhaoge's Southern Gate",
+          "zhHant": "朝歌南門神卜：妖氣暗湧",
+          "zhHans": "朝歌南门神卜：妖气暗涌"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 280,
+        "timecode": "02:20",
+        "name": {
+          "en": "Untouched by Mortal Fire — The Demon Exposed",
+          "zhHant": "把脈識妖：凡火難傷的玉石琵琶精",
+          "zhHans": "把脉识妖：凡火难伤的玉石琵琶精"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep09",
+    "slug": "ep09-the-true-form-daoist-true-fire",
+    "episodeNumber": 9,
+    "code": "EP 09",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "gHEanmm_tEU",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M45S",
+    "durationDisplay": "04:45",
+    "uploadDate": "2026-02-12T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/gHEanmm_tEU/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/gHEanmm_tEU/hqdefault.jpg",
+    "characterIds": ["jiang-ziya"],
+    "title": {
+      "en": "The Investiture EP09: THE TRUE FORM | Daoist True Fire | 封神演义:真火现形",
+      "zhHant": "《新封神》EP09：真火現形 — 道門三昧真火（THE TRUE FORM | Daoist True Fire）",
+      "zhHans": "《新封神》EP09：真火现形 — 道门三昧真火（THE TRUE FORM | Daoist True Fire）"
+    },
+    "subtitle": {
+      "en": "Before the terrified eyes of King Zhou and Queen Daji, Kunlun's Samadhi True Fire strips away the demon's illusion.",
+      "zhHant": "午門高臺之上，姜子牙引動崑崙三昧真火，當著紂王與妲己之面燒出妖孽玉石琵琶原形。",
+      "zhHans": "午门高台之上，姜子牙引动昆仑三昧真火，当着纣王与妲己之面烧出妖孽玉石琵琶原形。"
+    },
+    "summary": {
+      "en": "In Episode 09, hauled before the royal court to prove his claim, Jiang Ziya ignites Daoist True Fire—burning away the palace infiltrator's human disguise to reveal the Jade Pipa relic before a furious Daji.",
+      "zhHant": "第九集《真火現形》：面對王室審訊與柴火不燃的質疑，姜子牙以崑崙道法催動三昧真火，燒現琵琶精原形，同時徹底惹怒摘星樓上的妖后妲己。",
+      "zhHans": "第九集《真火现形》：面对王室审讯与柴火不燃的质疑，姜子牙以昆仑道法催动三昧真火，烧现琵琶精原形，同时彻底惹怒摘星楼上的妖后妲己。"
+    },
+    "synopsis": {
+      "en": "Summoned before King Zhou and Queen Daji to answer for striking a 'mortal woman,' Jiang Ziya stakes his life upon a public ordeal by fire. Ordinary wood refuses to consume the enchanted body—until Jiang Ziya seals the thunder-palm and calls down Kunlun's Samadhi True Fire.\n\nBeneath searing amber flames, the human mask collapses into a cracked jade pipa. King Zhou awards Jiang Ziya an office in awe, while Daji swears silent vengeance from the shadows of the royal pavilion.",
+      "zhHant": "因擊打「民婦」被押赴午門對質，姜子牙立下軍令狀：以火驗妖。凡俗柴薪燃盡卻無損分毫之際，姜子牙結玉虛雷訣、口吐崑崙三昧真火。\n\n烈焰騰空，美人幻相寸寸碎裂，露出一面晶瑩詭異的玉石琵琶。紂王震驚之餘封官賜爵，而高臺之上的妲己眼中殺機畢露，誓要置姜子牙於死地。",
+      "zhHans": "因击打「民妇」被押赴午门对质，姜子牙立下军令状：以火验妖。凡俗柴薪燃尽却无损分毫之际，姜子牙结玉虚雷诀、口吐昆仑三昧真火。\n\n烈焰腾空，美人幻相寸寸碎裂，露出一面晶莹诡异的玉石琵琶。纣王震惊之余封官赐爵，而高台之上的妲己眼中杀机毕露，誓要置姜子牙于死地。"
+    },
+    "loreNote": {
+      "en": "Samadhi True Fire (Sanmei Zhenhuo) in Daoist internal alchemy represents purified spiritual fire capable of piercing demonic illusions untouched by physical elements.",
+      "zhHant": "道家「三昧真火」源自內丹修持，乃破妄照妖之神火；此戰亦是姜子牙與妲己兩大陣營在朝歌的首次正面交鋒。",
+      "zhHans": "道家「三昧真火」源自内丹修持，乃破妄照妖之神火；此战亦是姜子牙与妲己两大阵营在朝歌的首次正面交锋。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Ordeal Before King Zhou and Daji",
+          "zhHant": "午門對質：柴火試妖與妖后冷眼",
+          "zhHans": "午门对质：柴火试妖与妖后冷眼"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 285,
+        "timecode": "02:20",
+        "name": {
+          "en": "Samadhi True Fire Reveals the Jade Pipa",
+          "zhHant": "三昧真火焚盡幻相，玉石琵琶現形",
+          "zhHans": "三昧真火焚尽幻相，玉石琵琶现形"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep10",
+    "slug": "ep10-escape-from-chaoge",
+    "episodeNumber": 10,
+    "code": "EP 10",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "h1ymyE_cWCc",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M40S",
+    "durationDisplay": "04:40",
+    "uploadDate": "2026-02-16T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/h1ymyE_cWCc/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/h1ymyE_cWCc/hqdefault.jpg",
+    "characterIds": ["jiang-ziya", "ji-chang", "leizhenzi"],
+    "title": {
+      "en": "ESCAPE FROM CHAOGE | The Deer Terrace Trap | 封神演义:水遁西岐 EP10",
+      "zhHant": "《新封神》EP10：水遁西岐 — 鹿臺殺局（ESCAPE FROM CHAOGE | The Deer Terrace Trap）",
+      "zhHans": "《新封神》EP10：水遁西岐 — 鹿台杀局（ESCAPE FROM CHAOGE | The Deer Terrace Trap）"
+    },
+    "subtitle": {
+      "en": "Daji springs the blood-soaked Deer Terrace trap—forcing Jiang Ziya to vanish through the river toward West Qi.",
+      "zhHant": "妲己設下鹿臺死局意圖借刀殺人，姜子牙看破暴政無可救藥，藉水遁之術投奔西岐。",
+      "zhHans": "妲己设下鹿台死局意图借刀杀人，姜子牙看破暴政无可救药，借水遁之术投奔西岐。"
+    },
+    "summary": {
+      "en": "In Episode 10, Queen Daji orders Jiang Ziya to construct the monumental Deer Terrace as a lethal trap. Refusing to bleed the empire's commoners, Jiang Ziya leaps into the river using Daoist water-escape and heads west to Qi.",
+      "zhHant": "第十集《水遁西岐》：妲己設計命姜子牙監造勞民傷財的鹿臺，欲藉機處死老道；姜子牙當庭直諫無果，施展道門水遁之術脫離朝歌，遠赴仁主西岐。",
+      "zhHans": "第十集《水遁西岐》：妲己设计命姜子牙监造劳民伤财的鹿台，欲借机处死老道；姜子牙当庭直谏无果，施展道门水遁之术脱离朝歌，远赴仁主西岐。"
+    },
+    "synopsis": {
+      "en": "Seeking revenge for the slain Jade Pipa demon, Daji convinces King Zhou to assign Jiang Ziya the impossible task of building the towering Deer Terrace (Lutai)—a monument meant to bankrupt the realm and furnish a pretext for his execution.\n\nSeeing that Shang's Mandate of Heaven is beyond redemption, Jiang Ziya denounces the tyrant's folly, plunges into the dark waters of the royal moat via Kunlun water-arts, and sets out westward toward the righteous lands of West Qi.",
+      "zhHant": "為報玉石琵琶精之仇，妲己慫恿紂王命姜子牙監造耗盡民脂民膏的摘星鹿臺，無論成敗皆要取其性命。\n\n眼見朝歌忠良蒙難、殷商氣數徹底耗盡，姜子牙棄官辭印，縱身躍入護城河藉崑崙水遁神通脫險，決意西行投奔西伯侯姬昌所在的西岐。",
+      "zhHans": "为报玉石琵琶精之仇，妲己怂恿纣王命姜子牙监造耗尽民脂民膏的摘星鹿台，无论成败皆要取其性命。\n\n眼见朝歌忠良蒙难、殷商气数彻底耗尽，姜子牙弃官辞印，纵身跃入护城河借昆仑水遁神通脱险，决意西行投奔西伯侯姬昌所在的西岐。"
+    },
+    "loreNote": {
+      "en": "The Deer Terrace (Lutai) is historically recorded in ancient Chinese chronicles as the lavish palace-treasury where the last Shang king perished when Zhou forces took Zhaoge.",
+      "zhHant": "「鹿臺」於《史記》等古籍中確有記載，乃商紂聚斂天下財貨之高臺，最終亦成為殷商覆滅的歷史見證。",
+      "zhHans": "「鹿台」于《史记》等古籍中确有记载，乃商纣聚敛天下财货之高台，最终亦成为殷商覆灭的历史见证。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Daji's Lethal Decree: The Deer Terrace Trap",
+          "zhHant": "妲己設局：監造鹿臺的死罪陷阱",
+          "zhHans": "妲己设局：监造鹿台的死罪陷阱"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 280,
+        "timecode": "02:20",
+        "name": {
+          "en": "Water Escape Through the River Toward West Qi",
+          "zhHant": "棄官水遁，訣別朝歌奔赴西岐",
+          "zhHans": "弃官水遁，诀别朝歌奔赴西岐"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep11",
+    "slug": "ep11-the-straight-hook-veiling-the-stars",
+    "episodeNumber": 11,
+    "code": "EP 11",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "qZlilppAbDA",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT04M45S",
+    "durationDisplay": "04:45",
+    "uploadDate": "2026-02-20T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/qZlilppAbDA/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/qZlilppAbDA/hqdefault.jpg",
+    "characterIds": ["jiang-ziya", "ji-chang"],
+    "title": {
+      "en": "The Investiture EP11: THE STRAIGHT HOOK | Veiling the Stars 封神演义:磻溪垂钓",
+      "zhHant": "《新封神》EP11：磻溪垂釣 — 直鉤隱星（THE STRAIGHT HOOK | Veiling the Stars）",
+      "zhHans": "《新封神》EP11：磻溪垂钓 — 直钩隐星（THE STRAIGHT HOOK | Veiling the Stars）"
+    },
+    "subtitle": {
+      "en": "Three inches above the silver current of Panxi, Jiang Ziya fishes with an unbent needle—veiling his destiny from Heaven and waiting for a true king.",
+      "zhHant": "磻溪寒水之畔，老翁離水三寸以無餌直鉤垂釣，遮蔽星象天機，靜候明主來訪。",
+      "zhHans": "磻溪寒水之畔，老翁离水三寸以无饵直钩垂钓，遮蔽星象天机，静候明主来访。"
+    },
+    "summary": {
+      "en": "In Episode 11, exiled in the quiet valleys of West Qi, Jiang Ziya casts a straight, barbless hook three inches above Panxi Stream—fishing not for river carp, but for the sovereign fated to overthrow Shang.",
+      "zhHant": "第十一集《磻溪垂釣》：抵達西岐的姜子牙隱居磻溪，以直鉤垂釣、離水三寸的奇異之舉引來樵夫武吉驚異，實則暗中隱星待時，等待西伯侯姬昌的腳步。",
+      "zhHans": "第十一集《磻溪垂钓》：抵达西岐的姜子牙隐居磻溪，以直钩垂钓、离水三寸的奇异之举引来樵夫武吉惊异，实则暗中隐星待时，等待西伯侯姬昌的脚步。"
+    },
+    "synopsis": {
+      "en": "Far from the blood-stained towers of Zhaoge, the waters of Panxi Stream run clear beneath mist-draped pines. Here, eighty-year-old Jiang Ziya sits motionless upon a bronze-dark boulder, dangling a straight iron needle with neither barb nor bait three inches above the surface.\n\nMocked by passersby who cannot fathom his stillness, he subtly alters the stars to spare the humble woodcutter Wu Ji—sending ripples straight to the divination chamber of Ji Chang in West Qi.",
+      "zhHant": "遠離朝歌血腥權謀，西岐磻溪煙雨空濛。白髮姜子牙獨坐青石之上，手持直鐵針、無餌無鉤，懸於水面三寸靜釣歲月。\n\n世人皆笑老翁癡愚，唯有智者知其「寧在直中取，不向曲中求」。一念掩星救下樵夫武吉之舉，終將隱士的蹤跡傳入西伯侯姬昌耳中。",
+      "zhHans": "远离朝歌血腥权谋，西岐磻溪烟雨空蒙。白发姜子牙独坐青石之上，手持直铁针、无饵无钩，悬于水面三寸静钓岁月。\n\n世人皆笑老翁痴愚，唯有智者知其「宁在直中取，不向曲中求」。一念掩星救下樵夫武吉之举，终将隐士的踪迹传入西伯侯姬昌耳中。"
+    },
+    "loreNote": {
+      "en": "Panxi (modern-day Baoji, Shaanxi) remains a revered historical landmark commemorating the meeting between King Wen of Zhou and Jiang Ziya.",
+      "zhHant": "「磻溪釣魚臺」位於今陝西寶雞，三千年來始終被視為中華歷史上「聖君遇賢相」的象徵地標。",
+      "zhHans": "「磻溪钓鱼台」位于今陕西宝鸡，三千年来始终被视为中华历史上「圣君遇贤相」的象征地标。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 140,
+        "timecode": "00:00",
+        "name": {
+          "en": "Fishing Three Inches Above Panxi Stream",
+          "zhHant": "離水三寸：磻溪畔的無餌直鉤",
+          "zhHans": "离水三寸：磻溪畔的无饵直钩"
+        }
+      },
+      {
+        "startOffset": 140,
+        "endOffset": 285,
+        "timecode": "02:20",
+        "name": {
+          "en": "Veiling the Stars — Ripples Reach West Qi",
+          "zhHant": "掩星改命：聖賢之名震動西岐",
+          "zhHans": "掩星改命：圣贤之名震动西岐"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep12",
+    "slug": "ep12-the-flying-bear-prophecy-808-steps",
+    "episodeNumber": 12,
+    "code": "EP 12",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "vJYFfdH8rgg",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT05M00S",
+    "durationDisplay": "05:00",
+    "uploadDate": "2026-02-24T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/vJYFfdH8rgg/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/vJYFfdH8rgg/hqdefault.jpg",
+    "characterIds": ["ji-chang", "jiang-ziya"],
+    "title": {
+      "en": "WHY A KING PULLED A BEGGAR'S CART FOR 808 STEPS | The Flying Bear Prophecy | The Investiture (EP12)",
+      "zhHant": "《新封神》EP12：飛熊入夢 — 西伯侯親拉座車八百零八步（The Flying Bear Prophecy）",
+      "zhHans": "《新封神》EP12：飞熊入梦 — 西伯侯亲拉座车八百零八步（The Flying Bear Prophecy）"
+    },
+    "subtitle": {
+      "en": "Guided by the dream of a winged bear, Ji Chang humbles himself before an aging fisherman—and buys 808 years for the House of Zhou.",
+      "zhHant": "飛熊生翼之夢降臨西岐，西伯侯姬昌親赴磻溪為姜子牙拉車八百零八步，定下大周八百年國祚。",
+      "zhHans": "飞熊生翼之梦降临西岐，西伯侯姬昌亲赴磻溪为姜子牙拉车八百零八步，定下大周八百年国祚。"
+    },
+    "summary": {
+      "en": "In Episode 12, the Season 1 finale, Ji Chang dreams of a winged bear and journeys to Panxi Stream—personally pulling Jiang Ziya's wooden cart for 808 steps to seal eight centuries of Zhou sovereignty.",
+      "zhHant": "第十二集為第一季壓軸高潮：姬昌夜夢飛熊，戒奢沐浴親訪磻溪，以諸侯之尊親挽姜子牙座車前行八百零八步，換取大周八百年基業。",
+      "zhHans": "第十二集为第一季压轴高潮：姬昌夜梦飞熊，戒奢沐浴亲访磻溪，以诸侯之尊亲挽姜子牙座车前行八百零八步，换取大周八百年基业。"
+    },
+    "synopsis": {
+      "en": "Haunted by a midnight vision of a winged bear soaring toward his tent, Ji Chang casts his yarrow hexagrams and learns that Heaven has sent a grand strategist to West Qi. Leaving royal pomp behind, the aging Count of the West walks barefoot along Panxi Stream to invite Jiang Ziya.\n\nIn an unforgettable test of humility and endurance, Ji Chang grasps the shafts of the sage's cart and pulls it step by agonizing step until he collapses at 808 paces—prophetically sealing the 808-year reign of the Zhou Dynasty as Jiang Ziya ascends as Prime Minister.",
+      "zhHant": "西伯侯姬昌夜夢飛熊入帳，揲蓍占卜得知西岐當得大賢輔佐。姬昌齋戒沐浴、摒棄儀仗，親赴磻溪禮聘白髮姜子牙出山。\n\n面對天命考驗，年邁的姬昌親執車轅拉著姜子牙前行，一步一叩、汗透玄袍，力竭止於八百零八步——姜子牙嘆息應數：大周國祚恰合八百零八載，封神大幕至此全面升起。",
+      "zhHans": "西伯侯姬昌夜梦飞熊入帐，揲蓍占卜得知西岐当得大贤辅佐。姬昌斋戒沐浴、摒弃仪仗，亲赴磻溪礼聘白发姜子牙出山。\n\n面对天命考验，年迈的姬昌亲执车辕拉着姜子牙前行，一步一叩、汗透玄袍，力竭止于八百零八步——姜子牙叹息应数：大周国祚恰合八百零八载，封神大幕至此全面升起。"
+    },
+    "loreNote": {
+      "en": "The Zhou Dynasty historically endured from roughly 1046 BCE to 256 BCE—nearly 800 years, the longest dynasty in Chinese history, mythologized through Ji Chang's 808 steps.",
+      "zhHant": "歷史上西周與東周合計近八百年，是中國歷史上國祚最長的王朝，「文王拉車八百零八步」正為其披上莊嚴的天命色彩。",
+      "zhHans": "历史上西周与东周合计近八百年，是中国历史上国祚最长的王朝，「文王拉车八百零八步」正为其披上庄严的天命色彩。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 150,
+        "timecode": "00:00",
+        "name": {
+          "en": "The Flying Bear Prophecy in West Qi",
+          "zhHant": "飛熊入夢：姬昌占卦尋訪天命聖賢",
+          "zhHans": "飞熊入梦：姬昌占卦寻访天命圣贤"
+        }
+      },
+      {
+        "startOffset": 150,
+        "endOffset": 300,
+        "timecode": "02:30",
+        "name": {
+          "en": "808 Steps — Sealing Eight Centuries of Zhou",
+          "zhHant": "親拉座車八百零八步：大周八百年啟幕",
+          "zhHans": "亲拉座车八百零八步：大周八百年启幕"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep13",
+    "slug": "ep13-unleashing-the-eight-trigrams",
+    "episodeNumber": 13,
+    "code": "EP 13",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "XWa5Ga0Q0p0",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT05M05S",
+    "durationDisplay": "05:05",
+    "uploadDate": "2026-03-08T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/XWa5Ga0Q0p0/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/XWa5Ga0Q0p0/hqdefault.jpg",
+    "characterIds": ["jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
+    "title": {
+      "en": "UNLEASHING THE EIGHT TRIGRAMS | Jiang Ziya Commands Heaven's Array as the Reborn Demon Strikes",
+      "zhHant": "《新封神》EP13：八卦天陣 — 妖孽捲土重來，姜子牙執陣破敵（UNLEASHING THE EIGHT TRIGRAMS）",
+      "zhHans": "《新封神》EP13：八卦天阵 — 妖孽卷土重来，姜子牙执阵破敌（UNLEASHING THE EIGHT TRIGRAMS）"
+    },
+    "subtitle": {
+      "en": "A reborn demonic threat descends upon West Qi—and Prime Minister Jiang Ziya answers by activating Heaven's Eight Trigrams Array.",
+      "zhHant": "復生妖邪夜襲西岐，執掌大周兵符的姜子牙祭出先天八卦天陣，正邪大戰全面升級。",
+      "zhHans": "复生妖邪夜袭西岐，执掌大周兵符的姜子牙祭出先天八卦天阵，正邪大战全面升级。"
+    },
+    "summary": {
+      "en": "In Episode 13, as a reborn demon strikes the rising realm of West Qi, newly appointed Prime Minister Jiang Ziya unleashes Heaven's Eight Trigrams Array to shield the House of Zhou.",
+      "zhHant": "第十三集開啟全新戰局：妖孽復生直撲西岐，拜相後的姜子牙不再隱忍，展開融合《周易》八卦與玉虛道法的天地奇陣迎敵。",
+      "zhHans": "第十三集开启全新战局：妖孽复生直扑西岐，拜相后的姜子牙不再隐忍，展开融合《周易》八卦与玉虚道法的天地奇阵迎敌。"
+    },
+    "synopsis": {
+      "en": "With Jiang Ziya installed as Prime Minister of West Qi, Zhaoge's shadow forces waste no time striking back. A reborn demonic adversary breaches the western frontier beneath blood-dark skies, intent on extinguishing Zhou before its armies can march.\n\nStanding calm at the center of the bronze ritual altar, Jiang Ziya commands Heaven's Eight Trigrams Array—turning cosmic geometry, thunder, and ancient Zhou divination into an unbreakable bastion as West Qi's champions rally.",
+      "zhHant": "姜子牙正式受封西岐丞相之際，朝歌暗中蓄養的復生妖邪搶先發難，黑霧捲地直逼西岐邊城，意圖將大周新政扼殺於搖籃。\n\n面對排山倒海的妖氣，姜子牙神色沉靜立於青銅祭臺中央，以《周易》八卦為骨、玉虛秘法為引，催動八卦天陣鎖天鎮地，正式打響商周神魔正面會戰。",
+      "zhHans": "姜子牙正式受封西岐丞相之际，朝歌暗中蓄养的复生妖邪抢先发难，黑雾卷地直逼西岐边城，意图将大周新政扼杀于摇篮。\n\n面对排山倒海的妖气，姜子牙神色沉静立于青铜祭台中央，以《周易》八卦为骨、玉虚秘法为引，催动八卦天阵锁天镇地，正式打响商周神魔正面会战。"
+    },
+    "loreNote": {
+      "en": "The Eight Trigrams (Bagua) form the cosmological core of the I Ching perfected by Ji Chang, here forged into a defensive ritual-military formation by Jiang Ziya.",
+      "zhHant": "八卦陣法源自伏羲先天卦象與姬昌《周易》演繹，在本集中具象化為商周玄黑青銅風格的宏大天地法陣。",
+      "zhHans": "八卦阵法源自伏羲先天卦象与姬昌《周易》演绎，在本集中具象化为商周玄黑青铜风格的宏大天地法阵。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 150,
+        "timecode": "00:00",
+        "name": {
+          "en": "The Reborn Demon Strikes West Qi",
+          "zhHant": "妖邪復生夜襲，西岐戒備森嚴",
+          "zhHans": "妖邪复生夜袭，西岐戒备森严"
+        }
+      },
+      {
+        "startOffset": 150,
+        "endOffset": 305,
+        "timecode": "02:30",
+        "name": {
+          "en": "Jiang Ziya Unleashes Heaven's Eight Trigrams Array",
+          "zhHant": "姜子牙催動八卦天陣鎮壓妖勢",
+          "zhHans": "姜子牙催动八卦天阵镇压妖势"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep14",
+    "slug": "ep14-unleashing-the-lotus-vanguard",
+    "episodeNumber": 14,
+    "code": "EP 14",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "ZMNbZthgdLs",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT05M10S",
+    "durationDisplay": "05:10",
+    "uploadDate": "2026-03-15T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/ZMNbZthgdLs/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/ZMNbZthgdLs/hqdefault.jpg",
+    "characterIds": ["nezha", "jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
+    "title": {
+      "en": "UNLEASHING THE LOTUS VANGUARD | Nezha Descends as Shen Gongbao Joins Daji | The Investiture (EP14)",
+      "zhHant": "《新封神》EP14：蓮花先鋒降世 — 哪吒下山，申公豹聯手妲己（UNLEASHING THE LOTUS VANGUARD）",
+      "zhHans": "《新封神》EP14：莲花先锋降世 — 哪吒下山，申公豹联手妲己（UNLEASHING THE LOTUS VANGUARD）"
+    },
+    "subtitle": {
+      "en": "As Shen Gongbao seals an unholy alliance with Daji in Zhaoge, the lotus-reborn Nezha descends to join Jiang Ziya's Zhou vanguard.",
+      "zhHant": "申公豹倒戈朝歌與妲己結盟，蓮花重生的哪吒奉師命踏火降臨西岐，封神大戰全面爆發。",
+      "zhHans": "申公豹倒戈朝歌与妲己结盟，莲花重生的哪吒奉师命踏火降临西岐，封神大战全面爆发。"
+    },
+    "summary": {
+      "en": "In Episode 14, the two parallel arcs collide: rogue Kunlun disciple Shen Gongbao allies with Queen Daji in Zhaoge, while lotus-reborn Nezha descends on blazing Wind-Fire Wheels to lead Jiang Ziya's vanguard.",
+      "zhHant": "第十四集迎來兩大主線史詩交匯：心生嫉恨的申公豹投向朝歌與妲己結盟，而脫胎換骨的蓮花哪吒駕馭風火輪降臨西岐，成為姜子牙麾下第一先鋒。",
+      "zhHans": "第十四集迎来两大主线史诗交汇：心生嫉恨的申公豹投向朝歌与妲己结盟，而脱胎换骨的莲花哪吒驾驭风火轮降临西岐，成为姜子牙麾下第一先锋。"
+    },
+    "synopsis": {
+      "en": "At last, the two foundational threads of The Investiture converge. Driven by bitter resentment over Jiang Ziya's mandate, renegade Kunlun immortal Shen Gongbao enters Zhaoge and strikes a dark pact with Queen Daji—promising to turn immortals of the Four Seas and Jie Sect against West Qi.\n\nAnswering the rising tempest, blazing cinnabar light splits the clouds over Qi: Nezha, reforged in his immortal Lotus Body, descends upon the Wind-Fire Wheels with Fire-Tipped Spear in hand—taking his place as the unstoppable vanguard of Zhou.",
+      "zhHant": "歷經十三集鋪陳，《新封神》兩大傳奇主線終於在 EP14 全面合流。不甘元始天尊將封神榜交付姜子牙的申公豹背離崑崙，潛入朝歌與妖后妲己結成暗盟，誓要廣邀截教強敵傾覆西岐。\n\n山雨欲來之際，一道赤紅流火撕裂西岐蒼穹——蓮花重生的哪吒腳踏風火輪、手提火尖槍降臨姜子牙帳前，商周封神大戰的真正高潮自此點燃。",
+      "zhHans": "历经十三集铺陈，《新封神》两大传奇主线终于在 EP14 全面合流。不甘元始天尊将封神榜交付姜子牙的申公豹背离昆仑，潜入朝歌与妖后妲己结成暗盟，誓要广邀截教强敌倾覆西岐。\n\n山雨欲来之际，一道赤红流火撕裂西岐苍穹——莲花重生的哪吒脚踏风火轮、手提火尖枪降临姜子牙帐前，商周封神大战的真正高潮自此点燃。"
+    },
+    "loreNote": {
+      "en": "Shen Gongbao's defection transforms a dynastic rebellion into an all-out cosmic war between Daoist factions, making Nezha's arrival at West Qi the turning point of the saga.",
+      "zhHant": "申公豹的叛出標誌著戰事從「商周人間征伐」升級為「闡截仙神大戰」，哪吒歸位西岐則正式湊齊周軍核心先鋒陣容。",
+      "zhHans": "申公豹的叛出标志着战事从「商周人间征伐」升级为「阐截仙神大战」，哪吒归位西岐则正式凑齐周军核心先锋阵容。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 155,
+        "timecode": "00:00",
+        "name": {
+          "en": "Shen Gongbao Forges a Dark Pact with Daji",
+          "zhHant": "申公豹背離崑崙，入朝歌與妲己結盟",
+          "zhHans": "申公豹背离昆仑，入朝歌与妲己结盟"
+        }
+      },
+      {
+        "startOffset": 155,
+        "endOffset": 310,
+        "timecode": "02:35",
+        "name": {
+          "en": "The Lotus Vanguard Descends on West Qi",
+          "zhHant": "蓮花先鋒降世：哪吒踏火歸位西岐",
+          "zhHans": "莲花先锋降世：哪吒踏火归位西岐"
         }
       }
     ]

@@ -1,6 +1,6 @@
 import { createTranslator } from '../lib/i18n.mjs';
 import { escapeHtml, withBase } from '../lib/paths.mjs';
-import { formatReleaseDate, getEpisodeCharacters } from '../lib/data.mjs';
+import { formatReleaseDate, getEpisodeCharacters, getEpisodeThumbnail } from '../lib/data.mjs';
 import { buildBreadcrumbJsonLd, buildVideoObjectJsonLd } from '../lib/seo.mjs';
 import { renderBaseLayout } from '../layouts/BaseLayout.mjs';
 import { renderYouTubeFacade } from '../components/YouTubeFacade.mjs';
@@ -134,7 +134,7 @@ ${
     titleObj: pageTitleObj,
     description: episode.summary.en,
     canonicalPath: pagePath,
-    ogImage: episode.thumbnail,
+    ogImage: getEpisodeThumbnail(episode),
     ogType: 'video.other',
     activeNav: 'episodes',
     jsonLdList: [

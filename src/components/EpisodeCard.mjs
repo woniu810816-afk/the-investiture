@@ -1,15 +1,28 @@
 import { escapeHtml, withBase } from '../lib/paths.mjs';
-import { formatReleaseDate } from '../lib/data.mjs';
+import {
+  formatReleaseDate,
+  getEpisodeFallbackThumbnail,
+  getEpisodeThumbnail,
+} from '../lib/data.mjs';
 
 export function renderEpisodeCard({ episode, site, t, filterAttr = false }) {
   const href = withBase(`/episodes/${episode.slug}/`);
-  const thumb = withBase(episode.thumbnail);
+  const thumb = withBase(getEpisodeThumbnail(episode));
+  const fallback = withBase(getEpisodeFallbackThumbnail(episode));
   const filterMarkup = filterAttr ? ` data-filter-item="${escapeHtml(episode.type)}"` : '';
 
   return `
 <article class="episode-card"${filterMarkup}>
   <a class="episode-thumb" href="${href}" aria-label="${escapeHtml(episode.title.en)}">
-    <img src="${thumb}" alt="${escapeHtml(episode.title.en)}" loading="lazy" width="640" height="360" />
+    <img
+      src="${escapeHtml(thumb)}"
+      data-yt-fallback="${escapeHtml(fallback)}"
+      onerror="this.onerror=null;this.src='${escapeHtml(fallback)}';"
+      alt="${escapeHtml(episode.title.en)}"
+      loading="lazy"
+      width="640"
+      height="360"
+    />
     <span class="media-code">${escapeHtml(episode.code)}</span>
     <span class="media-duration">${escapeHtml(episode.durationDisplay)}</span>
   </a>

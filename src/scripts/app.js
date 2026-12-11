@@ -161,6 +161,30 @@
     });
   }
 
+  function setupYouTubeThumbFallbacks() {
+    document.querySelectorAll('img[data-yt-fallback]').forEach((img) => {
+      const fallback = img.getAttribute('data-yt-fallback');
+      if (!fallback) return;
+
+      const verify = () => {
+        if (img.dataset.fallbackApplied === 'true') return;
+        // YouTube returns a 120x90 grey image when maxresdefault.jpg does not exist
+        if (img.naturalWidth > 0 && img.naturalWidth <= 120) {
+          img.dataset.fallbackApplied = 'true';
+          img.src = fallback;
+        }
+      };
+
+      img.addEventListener('error', () => {
+        if (img.dataset.fallbackApplied === 'true') return;
+        img.dataset.fallbackApplied = 'true';
+        img.src = fallback;
+      });
+      img.addEventListener('load', verify);
+      if (img.complete) verify();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const dict = loadDictionary();
     const initialLang = getInitialLang();
@@ -175,6 +199,7 @@
       });
     });
 
+    setupYouTubeThumbFallbacks();
     setupYouTubeFacade();
     setupFilters();
     setupMobileMenu();

@@ -20,6 +20,23 @@ export function loadSiteData() {
   return { site, episodes, characters };
 }
 
+export function getEpisodeThumbnail(episode) {
+  if (episode.youtubeId) {
+    return `https://i.ytimg.com/vi/${episode.youtubeId}/maxresdefault.jpg`;
+  }
+  return episode.thumbnail || '/images/hero-shang-zhou.jpg';
+}
+
+export function getEpisodeFallbackThumbnail(episode) {
+  if (episode.thumbnailFallback) {
+    return episode.thumbnailFallback;
+  }
+  if (episode.youtubeId) {
+    return `https://i.ytimg.com/vi/${episode.youtubeId}/hqdefault.jpg`;
+  }
+  return '/images/hero-shang-zhou.jpg';
+}
+
 export function getCharacterEpisodes(characterId, episodes) {
   return episodes.filter(
     (ep) => Array.isArray(ep.characterIds) && ep.characterIds.includes(characterId)
