@@ -1,0 +1,322 @@
+[
+  {
+    "id": "nezha",
+    "slug": "nezha",
+    "order": 1,
+    "sealChar": "吒",
+    "factionKey": "chanjiao",
+    "faction": {
+      "en": "Kunlun Chanjiao · Vanguard of Zhou",
+      "zhHant": "崑崙闡教 · 西岐先鋒",
+      "zhHans": "昆仑阐教 · 西岐先锋"
+    },
+    "name": {
+      "en": "Nezha",
+      "zhHant": "哪吒",
+      "zhHans": "哪吒"
+    },
+    "epithet": {
+      "en": "The Lotus-Reborn Vanguard · Incarnation of the Spirit Pearl",
+      "zhHant": "蓮花化身先鋒 · 靈珠子轉世",
+      "zhHans": "莲花化身先锋 · 灵珠子转世"
+    },
+    "era": {
+      "en": "Chentang Pass / Western Expedition",
+      "zhHant": "陳塘關 / 伐紂先鋒",
+      "zhHans": "陈塘关 / 伐纣先锋"
+    },
+    "portrait": "/images/char-nezha.jpg",
+    "summary": {
+      "en": "Reborn from sacred lotus petals after defying the Four Dragon Kings, Nezha wields blazing bronze relics as the fearless vanguard of the Zhou campaign.",
+      "zhHant": "自陳塘關削骨還父後得蓮花重塑金身，手持火尖槍與混天綾，為大周伐紂最銳不可當的少年先鋒。",
+      "zhHans": "自陈塘关削骨还父后得莲花重塑金身，手持火尖枪与混天绫，为大周伐纣最锐不可当的少年先锋。"
+    },
+    "biography": {
+      "en": "Born to Commander Li Jing of Chentang Pass as the mortal vessel of the celestial Spirit Pearl, Nezha enters the world already bound to the coming Shang-Zhou war. His fierce clash with the Dragon Court of the Eastern Sea forces a tragic rupture between filial obligation and cosmic destiny.\n\nReforged by his master Taiyi Zhenren from lotus blossoms and emerald stalks, Nezha transcends mortal flesh and blood. Immune to soul-binding sorcery and fueled by unyielding defiance, he rides the Wind-Fire Wheels at the tip of Jiang Ziya’s spear.",
+      "zhHant": "陳塘關總兵李靖三子，乃崑崙靈珠子奉玉虛法旨下凡轉世。年少氣盛大鬧東海、斬殺龍子敖丙，面對四海龍王水淹陳塘關之脅，決然自刎償還血肉之恩。\n\n後經師尊太乙真人以金光洞蓮花荷葉重塑真身，成就無魂無魄之不滅法軀。從此腳踏風火輪、身披混天綾，屢破商軍左道妖術，成為姜子牙麾下第一先鋒。",
+      "zhHans": "陈塘关总兵李靖三子，乃昆仑灵珠子奉玉虚法旨下凡转世。年少气盛大闹东海、斩杀龙子敖丙，面对四海龙王水淹陈塘关之胁，决然自刎偿还血肉之恩。\n\n后经师尊太乙真人以金光洞莲花荷叶重塑真身，成就无魂无魄之不灭法躯。从此脚踏风火轮、身披混天绫，屡破商军左道妖术，成为姜子牙麾下第一先锋。"
+    },
+    "mythicNote": {
+      "en": "In The Investiture, Nezha’s visual silhouette grounds classic Ming-era iconography in oxidized Shang-Zhou bronze lamellar armor and austere cinnabar silk.",
+      "zhHant": "《新封神》在視覺設計上摒棄浮華仙俠裝飾，改以晚商氧化青銅札甲配以暗朱砂紅混天綾，突出其冷峻而熾烈的少年戰神氣質。",
+      "zhHans": "《新封神》在视觉设计上摒弃浮华仙侠装饰，改以晚商氧化青铜札甲配以暗朱砂红混天绫，突出其冷峻而炽烈的少年战神气质。"
+    },
+    "quote": {
+      "en": "“Flesh and bone I returned to the sea; what burns within this lotus belongs to Heaven’s war.”",
+      "zhHant": "「血肉已還東海，此刻蓮火中所焚者，唯封神之戰。」",
+      "zhHans": "「血肉已还东海，此刻莲火中所焚者，唯封神之战。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Universe Ring (Qiankun Quan)",
+          "zhHant": "乾坤圈",
+          "zhHans": "乾坤圈"
+        },
+        "desc": {
+          "en": "A forged bronze-gold celestial ring capable of crushing armor and shattering defensive wards.",
+          "zhHant": "金光洞鎮洞之寶，玄金古銅鑄就，無堅不摧。",
+          "zhHans": "金光洞镇洞之宝，玄金古铜铸就，无坚不摧。"
+        }
+      },
+      {
+        "name": {
+          "en": "Red Armillary Sash (Huntian Ling)",
+          "zhHant": "混天綾",
+          "zhHans": "混天绫"
+        },
+        "desc": {
+          "en": "A crimson ritual ribbon that stirs ocean tides and binds supernatural foes.",
+          "zhHant": "暗朱砂神綾，翻江倒海，可縛仙神妖邪。",
+          "zhHans": "暗朱砂神绫，翻江倒海，可缚仙神妖邪。"
+        }
+      },
+      {
+        "name": {
+          "en": "Fire-Tipped Spear & Wind-Fire Wheels",
+          "zhHant": "火尖槍與風火輪",
+          "zhHans": "火尖枪与风火轮"
+        },
+        "desc": {
+          "en": "Paired war relics granting tempestuous speed across battlefields and skies.",
+          "zhHant": "太乙真人親授戰器，踏風掣火，瞬息千里。",
+          "zhHans": "太乙真人亲授战器，踏风掣火，瞬息千里。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yang-jian",
+    "slug": "yang-jian",
+    "order": 2,
+    "sealChar": "戩",
+    "factionKey": "chanjiao",
+    "faction": {
+      "en": "Kunlun Chanjiao · Jade Spring Mountain",
+      "zhHant": "崑崙闡教 · 玉泉山金霞洞",
+      "zhHans": "昆仑阐教 · 玉泉山金霞洞"
+    },
+    "name": {
+      "en": "Yang Jian",
+      "zhHant": "楊戩",
+      "zhHans": "杨戬"
+    },
+    "epithet": {
+      "en": "The Three-Eyed Marshal · Master of Eighty-Nine Arcane Arts",
+      "zhHant": "清源妙道真君 · 八九玄功傳人",
+      "zhHans": "清源妙道真君 · 八九玄功传人"
+    },
+    "era": {
+      "en": "Jade Spring Mountain / West Qi",
+      "zhHant": "玉泉山 / 西岐主戰大將",
+      "zhHans": "玉泉山 / 西岐主战大将"
+    },
+    "portrait": "/images/char-yang-jian.jpg",
+    "summary": {
+      "en": "Disciple of Yuding Zhenren, Yang Jian combines cold strategic composure with seventy-two transformations and a truth-piercing third eye.",
+      "zhHant": "玉鼎真人門下首席弟子，身懷八九玄功與破妄天眼，沉著冷峻，屢於絕境逆轉戰局。",
+      "zhHans": "玉鼎真人门下首席弟子，身怀八九玄功与破妄天眼，沉着冷峻，屡于绝境逆转战局。"
+    },
+    "biography": {
+      "en": "Trained in austere solitude at Golden Cloud Cavern on Jade Spring Mountain, Yang Jian is the sharpest mind and most resilient warrior among the third-generation disciples of Kunlun. Where other champions rely on overwhelming force, Yang Jian observes, adapts, and dismantles every trap laid by the Shang court.\n\nProtected by the Eighty-Nine Arcane Art—rendering his body impervious to blade, poison, and plague—he serves as West Qi’s indispensable tactician, scout, and duel-master against the most formidable immortals of the enemy ranks.",
+      "zhHant": "師承玉泉山金霞洞玉鼎真人，乃闡教三代弟子中智勇雙全之翹楚。相較於血氣衝鋒，楊戩更善於冷靜洞察敵情，以智計破除瘟毒、幻陣與奇門法寶。\n\n其所修《八九玄功》賦予七十二變與金剛不壞之軀，無論深入敵營探糧、獨戰魔家四將或擒拿梅山七怪，皆以極致克制之姿定鼎乾坤。",
+      "zhHans": "师承玉泉山金霞洞玉鼎真人，乃阐教三代弟子中智勇双全之翘楚。相较于血气冲锋，杨戬更善于冷静洞察敌情，以智计破除瘟毒、幻阵与奇门法宝。\n\n其所修《八九玄功》赋予七十二变与金刚不坏之躯，无论深入敌营探粮、独战魔家四将或擒拿梅山七怪，皆以极致克制之姿定鼎乾坤。"
+    },
+    "mythicNote": {
+      "en": "Unlike many fallen heroes whose spirits are bound to the Investiture Roll, Yang Jian achieves ‘ascension in the flesh’ (Roushen Chengsheng), retaining his autonomy beyond the war.",
+      "zhHant": "在封神體系中，楊戩是極少數未經身死上榜、而是「肉身成聖」的超然神將，亦成為後世二郎神信仰的重要源流之一。",
+      "zhHans": "在封神体系中，杨戬是极少数未经身死上榜、而是「肉身成圣」的超然神将，亦成为后世二郎神信仰的重要源流之一。"
+    },
+    "quote": {
+      "en": "“Illusions fracture before a still mind. Look once—and the battlefield belongs to us.”",
+      "zhHant": "「心靜則妄破；天眼所照處，萬陣皆有隙。」",
+      "zhHans": "「心静则妄破；天眼所照处，万阵皆有隙。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Three-Pointed Double-Edged Glaive",
+          "zhHant": "三尖兩刃刀",
+          "zhHans": "三尖两刃刀"
+        },
+        "desc": {
+          "en": "A monumental taotie-engraved bronze polearm built for sweeping duels against titans and deities.",
+          "zhHant": "刻有饕餮青銅紋的長柄重兵，兼具刺擊與劈斬威勢。",
+          "zhHans": "刻有饕餮青铜纹的长柄重兵，兼具刺击与劈斩威势。"
+        }
+      },
+      {
+        "name": {
+          "en": "The Celestial Eye & Eighty-Nine Arcane Art",
+          "zhHant": "天眼與八九玄功",
+          "zhHans": "天眼与八九玄功"
+        },
+        "desc": {
+          "en": "Pierces illusions and enables seventy-two shape-shifting forms in combat and espionage.",
+          "zhHant": "可照破幽冥幻術，並化生七十二變以應萬敵。",
+          "zhHans": "可照破幽冥幻术，并化生七十二变以应万敌。"
+        }
+      },
+      {
+        "name": {
+          "en": "Celestial Hound (Xiaotian Quan)",
+          "zhHant": "哮天犬",
+          "zhHans": "哮天犬"
+        },
+        "desc": {
+          "en": "A swift spirit-hound unleashed in decisive moments to disrupt enemy sorcerers.",
+          "zhHant": "神速靈犬，每於強敵施法破綻之際一擊制勝。",
+          "zhHans": "神速灵犬，每于强敌施法破绽之际一击制胜。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "leizhenzi",
+    "slug": "leizhenzi",
+    "order": 3,
+    "sealChar": "雷",
+    "factionKey": "zhou",
+    "faction": {
+      "en": "House of Zhou · Disciple of Yunzhongzi",
+      "zhHant": "西岐大周 · 雲中子門下",
+      "zhHans": "西岐大周 · 云中子门下"
+    },
+    "name": {
+      "en": "Leizhenzi",
+      "zhHant": "雷震子",
+      "zhHans": "雷震子"
+    },
+    "epithet": {
+      "en": "The Winged Thunder General · Hundredth Son of Ji Chang",
+      "zhHant": "風雷雙翼將軍 · 西伯侯百子",
+      "zhHans": "风雷双翼将军 · 西伯侯百子"
+    },
+    "era": {
+      "en": "Swallow Mountain / Five Passes",
+      "zhHant": "燕山雷澤 / 臨潼五關",
+      "zhHans": "燕山雷泽 / 临潼五关"
+    },
+    "portrait": "/images/char-leizhenzi.jpg",
+    "summary": {
+      "en": "Discovered amid a violent thunderstorm at Swallow Mountain and adopted by Ji Chang, Leizhenzi awakens bronze wind-and-thunder wings to rescue his father from Shang pursuit.",
+      "zhHant": "誕生於燕山驚雷之下、為姬昌收作百子，食終南山仙杏化生風雷雙翼，於臨潼關破圍救父。",
+      "zhHans": "诞生于燕山惊雷之下、为姬昌收作百子，食终南山仙杏化生风雷双翼，于临潼关破围救父。"
+    },
+    "biography": {
+      "en": "Found as an infant beneath an ancient tomb during a sudden tempest on Swallow Mountain, Leizhenzi was adopted by Ji Chang as his hundredth son before being taken to Zhongnan Mountain by the sage Yunzhongzi for seven years of hidden cultivation.\n\nWhen Ji Chang escapes captivity in Youli and faces annihilation by Shang troops at the Five Passes, Leizhenzi consumes two mystical apricots that transform his form into a fierce thunder-winged sentinel. Striking from storm clouds with his bronze golden-mace, he cleaves a path back to West Qi and stands ever after as the aerial guardian of the Zhou banner.",
+      "zhHant": "姬昌赴朝歌途中避雨燕山，驚雷過後於古墓旁得一棄嬰，遂收為第一百子，旋即託付終南山煉氣士雲中子撫養七年。\n\n七載後姬昌逃離羑里、遭殷破敗與雷開追兵圍困於五關險道。雷震子奉師命下山救父，誤食仙杏而化作青面獠牙、背生風雷雙翼之奇相，手持黃金棍凌空擊退商軍，從此以雷霆之勢護衛大周。",
+      "zhHans": "姬昌赴朝歌途中避雨燕山，惊雷过后于古墓旁得一弃婴，遂收为第一百子，旋即托付终南山炼气士云中子抚养七年。\n\n七载后姬昌逃离羑里、遭殷破败与雷开追兵围困于五关险道。雷震子奉师命下山救父，误食仙杏而化作青面獠牙、背生风雷双翼之奇相，手持黄金棍凌空击退商军，从此以雷霆之势护卫大周。"
+    },
+    "mythicNote": {
+      "en": "Leizhenzi’s fierce visage echoes archaic Shang bronze taotie masks—a protective monstrous grandeur meant to ward off chaos rather than signify evil.",
+      "zhHant": "雷震子的猙獰威相呼應商周青銅器上的饕餮與雷紋圖騰——在先秦美學中，此類威猛之相象徵溝通天地、震懾邪祟的神聖力量。",
+      "zhHans": "雷震子的狰狞威相呼应商周青铜器上的饕餮与雷纹图腾——在先秦美学中，此类威猛之相象征沟通天地、震慑邪祟的神圣力量。"
+    },
+    "quote": {
+      "en": "“Let the storm reshape my face if it must—so long as these wings bear my father home.”",
+      "zhHant": "「縱令雷火改易形貌，唯願此雙翼護父安歸西岐。」",
+      "zhHans": "「纵令雷火改易形貌，唯愿此双翼护父安归西岐。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Wings of Wind and Thunder",
+          "zhHant": "風雷雙翼",
+          "zhHans": "风雷双翼"
+        },
+        "desc": {
+          "en": "Forged by celestial transformation: the left wing summons gales, the right calls down thunderbolts.",
+          "zhHant": "左脅生風、右脅起雷，可於黑雲暴雨中疾掠突襲。",
+          "zhHans": "左胁生风、右胁起雷，可于黑云暴雨中疾掠突袭。"
+        }
+      },
+      {
+        "name": {
+          "en": "Bronze Thunder Mace (Huangjin Gun)",
+          "zhHant": "黃金棍",
+          "zhHans": "黄金棍"
+        },
+        "desc": {
+          "en": "A heavy fluted bronze war-mace bestowed by Yunzhongzi to crush chariot formations.",
+          "zhHant": "雲中子所賜重器，力沉勢猛，專破商軍車陣。",
+          "zhHans": "云中子所赐重器，力沉势猛，专破商军车阵。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ji-chang",
+    "slug": "ji-chang",
+    "order": 4,
+    "sealChar": "昌",
+    "factionKey": "zhou",
+    "faction": {
+      "en": "House of Zhou · Count of the West",
+      "zhHant": "西岐大周 · 西伯侯",
+      "zhHans": "西岐大周 · 西伯侯"
+    },
+    "name": {
+      "en": "Ji Chang",
+      "zhHant": "西伯侯姬昌",
+      "zhHans": "西伯侯姬昌"
+    },
+    "epithet": {
+      "en": "Count of the West · Architect of the Sixty-Four Hexagrams",
+      "zhHant": "西伯侯 · 演易聖主（周文王）",
+      "zhHans": "西伯侯 · 演易圣主（周文王）"
+    },
+    "era": {
+      "en": "West Qi / Youli Captivity",
+      "zhHant": "西岐 / 羑里演易",
+      "zhHans": "西岐 / 羑里演易"
+    },
+    "portrait": "/images/char-ji-chang.jpg",
+    "summary": {
+      "en": "Ruler of West Qi and master of divination, Ji Chang endures seven years of imprisonment in Youli, laying the moral and prophetic foundations of the Zhou Dynasty.",
+      "zhHant": "仁德治岐、精通先天八卦，於羑里忍辱七載推演《周易》六十四卦，奠定大周禮樂天命基石。",
+      "zhHans": "仁德治岐、精通先天八卦，于羑里忍辱七载推演《周易》六十四卦，奠定大周礼乐天命基石。"
+    },
+    "biography": {
+      "en": "As Count of the West (Xibo), Ji Chang governs the western frontier of Qi with restraint, justice, and ritual harmony—drawing displaced scholars and noble houses away from the cruelty of Zhaoge. Summoned to the Shang capital, he foresees seven years of confinement yet goes willingly to spare his people from immediate war.\n\nWithin the stone walls of Youli, enduring unbearable personal tragedy, Ji Chang expands the eight trigrams into the sixty-four hexagrams of the I Ching. Upon returning to West Qi, he seeks out the sage Jiang Ziya beside the Wei River, setting into motion the historical and mythic rise of Zhou.",
+      "zhHant": "身為大商四大諸侯之一的西伯侯，姬昌於西岐施行仁政、畫地為牢，深得天下民心。雖藉易數早知赴朝歌必有七載災厄，仍為免生靈塗炭而慨然入都。\n\n囚居羑里期間，姬昌忍受長子伯邑考遇害之慟，潛心將伏羲八卦推演為六十四卦《周易》。脫險歸岐後，終訪得渭水垂釣的姜子牙，開啟商周鼎革之局。",
+      "zhHans": "身为大商四大诸侯之一的西伯侯，姬昌于西岐施行仁政、画地为牢，深得天下民心。虽借易数早知赴朝歌必有七载灾厄，仍为免生灵涂炭而慨然入都。\n\n囚居羑里期间，姬昌忍受长子伯邑考遇害之恸，潜心将伏羲八卦推演为六十四卦《周易》。脱险归岐后，终访得渭水垂钓的姜子牙，开启商周鼎革之局。"
+    },
+    "mythicNote": {
+      "en": "Historically honored posthumously as King Wen of Zhou (Zhou Wenwang), Ji Chang bridges historical Bronze-Age statecraft and the supernatural cosmology of The Investiture.",
+      "zhHant": "歷史上姬昌被追尊為「周文王」，是商周交替從「鬼神威權」走向「以德配天」人文禮制轉折的核心象徵。",
+      "zhHans": "历史上姬昌被追尊为「周文王」，是商周交替从「鬼神威权」走向「以德配天」人文礼制转折的核心象征。"
+    },
+    "quote": {
+      "en": "“Heaven does not grant the Mandate forever; it abides only where virtue endures the dark.”",
+      "zhHant": "「天命靡常，唯德是輔；暗夜愈深，愈當守禮以待晨光。」",
+      "zhHans": "「天命靡常，唯德是辅；暗夜愈深，愈当守礼以待晨光。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Yarrow Stalks & The Sixty-Four Hexagrams",
+          "zhHant": "大衍蓍草與《周易》六十四卦",
+          "zhHans": "大衍蓍草与《周易》六十四卦"
+        },
+        "desc": {
+          "en": "Instruments of solemn divination revealing the hidden turning points of empires and men.",
+          "zhHant": "以五十蓍草推演陰陽消長，洞悉王朝興衰之數。",
+          "zhHans": "以五十蓍草推演阴阳消长，洞悉王朝兴衰之数。"
+        }
+      },
+      {
+        "name": {
+          "en": "Ceremonial Bronze Ding of West Qi",
+          "zhHant": "西岐禮鼎與玄圭",
+          "zhHans": "西岐礼鼎与玄圭"
+        },
+        "desc": {
+          "en": "Ancestral ritual vessels symbolizing legitimate stewardship of the western realms.",
+          "zhHant": "象徵西岐宗廟法統與「以德配天」之禮器重寶。",
+          "zhHans": "象征西岐宗庙法统与「以德配天」之礼器重宝。"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,317 @@
+{
+  "siteUrl": "https://woniu810816-afk.github.io",
+  "basePath": "/the-investiture/",
+  "youtubeChannelUrl": "https://www.youtube.com/@TheInvestiture8",
+  "youtubeHandle": "@TheInvestiture8",
+  "ga4MeasurementId": "",
+  "defaultOgImage": "/images/hero-shang-zhou.jpg",
+  "brand": {
+    "en": "The Investiture",
+    "zhHant": "新封神",
+    "zhHans": "新封神"
+  },
+  "brandSubtitle": {
+    "en": "Shang-Zhou Mythic Chronicle",
+    "zhHant": "商周神話影集與百科",
+    "zhHans": "商周神话影集与百科"
+  },
+  "seo": {
+    "homeTitle": {
+      "en": "The Investiture (新封神) — Shang-Zhou Chinese Mythology Video Series & Wiki",
+      "zhHant": "《新封神 The Investiture》官方網站 — 中國商周神話影集與神將百科",
+      "zhHans": "《新封神 The Investiture》官方网站 — 中国商周神话影集与神将百科"
+    },
+    "homeDescription": {
+      "en": "Explore The Investiture (@TheInvestiture8), an obsidian-and-bronze cinematic retelling of the Shang-Zhou Investiture of the Gods. Watch the 56-minute feature compilation, episode guides, and divine pantheon dossiers.",
+      "zhHant": "探索中國商周神話影集《新封神 The Investiture》（@TheInvestiture8）官方網站。收錄 56 分鐘史詩合集、分集章節導覽與哪吒、楊戩、雷震子、西伯侯姬昌等神將圖鑑。",
+      "zhHans": "探索中国商周神话影集《新封神 The Investiture》（@TheInvestiture8）官方网站。收录 56 分钟史诗合集、分集章节导览与哪吒、杨戬、雷震子、西伯侯姬昌等神将图鉴。"
+    },
+    "episodesTitle": {
+      "en": "Episodes & Compilation — The Investiture (新封神)",
+      "zhHant": "劇集與合集導覽 — 《新封神 The Investiture》",
+      "zhHans": "剧集与合集导览 — 《新封神 The Investiture》"
+    },
+    "episodesDescription": {
+      "en": "Watch every chapter of The Investiture including the 56-minute full compilation and individual Shang-Zhou mythology episodes with interactive key-moment timestamps.",
+      "zhHant": "瀏覽《新封神》全部劇集與 56 分鐘完整合集，含章節時間軸跳轉與商周神話深度背景解讀。",
+      "zhHans": "浏览《新封神》全部剧集与 56 分钟完整合集，含章节时间轴跳转与商周神话深度背景解读。"
+    },
+    "charactersTitle": {
+      "en": "Pantheon & Character Compendium — The Investiture (新封神)",
+      "zhHant": "神將圖鑑與人物百科 — 《新封神 The Investiture》",
+      "zhHans": "神将图鉴与人物百科 — 《新封神 The Investiture》"
+    },
+    "charactersDescription": {
+      "en": "Discover the gods, mortals, and sacred artifacts of The Investiture: Nezha, Yang Jian, Leizhenzi, and Ji Chang, Count of the West.",
+      "zhHant": "查閱《新封神》神將與商周人物檔案：哪吒、楊戩、雷震子、西伯侯姬昌之法寶、神話考據與出場劇集。",
+      "zhHans": "查阅《新封神》神将与商周人物档案：哪吒、杨戬、雷震子、西伯侯姬昌之法宝、神话考据与出场剧集。"
+    }
+  },
+  "ui": {
+    "navHome": {
+      "en": "Chronicle",
+      "zhHant": "首頁",
+      "zhHans": "首页"
+    },
+    "navEpisodes": {
+      "en": "Episodes",
+      "zhHant": "劇集",
+      "zhHans": "剧集"
+    },
+    "navCharacters": {
+      "en": "Pantheon",
+      "zhHant": "神將圖鑑",
+      "zhHans": "神将图鉴"
+    },
+    "navSubscribe": {
+      "en": "YouTube",
+      "zhHant": "YouTube 頻道",
+      "zhHans": "YouTube 频道"
+    },
+    "heroEyebrow": {
+      "en": "SHANG–ZHOU DYNASTY MYTHOLOGY · @THEINVESTITURE8",
+      "zhHant": "商周青銅神話史詩 · @THEINVESTITURE8",
+      "zhHans": "商周青铜神话史诗 · @THEINVESTITURE8"
+    },
+    "heroTitle": {
+      "en": "The Investiture",
+      "zhHant": "新封神",
+      "zhHans": "新封神"
+    },
+    "heroSubtitle": {
+      "en": "When the Bronze Mandate Fractures, Gods Walk Among Mortals.",
+      "zhHant": "青銅天命既傾，諸神降世封神。",
+      "zhHans": "青铜天命既倾，诸神降世封神。"
+    },
+    "heroLead": {
+      "en": "A dark, bronze-age cinematic retelling of China’s foundational mythic war between the falling Shang Empire and the rising House of Zhou. Explore full episodes, key-moment breakdowns, and the official pantheon encyclopedia.",
+      "zhHant": "以克制深邃的商周青銅與玄黑電影美學，重塑中國古典神話《封神演義》的商周鼎革史詩。在此觀看完整劇集、檢索章節時間軸並查閱神將百科。",
+      "zhHans": "以克制深邃的商周青铜与玄黑电影美学，重塑中国古典神话《封神演义》的商周鼎革史诗。在此观看完整剧集、检索章节时间轴并查阅神将百科。"
+    },
+    "ctaWatchFeature": {
+      "en": "Watch 56-Min Compilation",
+      "zhHant": "觀看 56 分鐘史詩合集",
+      "zhHans": "观看 56 分钟史诗合集"
+    },
+    "ctaBrowsePantheon": {
+      "en": "Explore the Pantheon",
+      "zhHant": "探索神將圖鑑",
+      "zhHans": "探索神将图鉴"
+    },
+    "sectionFeatureLabel": {
+      "en": "FEATURE PRESENTATION",
+      "zhHant": "鎮館史詩合集",
+      "zhHans": "镇馆史诗合集"
+    },
+    "sectionFeatureHeading": {
+      "en": "The 56-Minute Full Compilation",
+      "zhHant": "56 分鐘完整史詩合集",
+      "zhHans": "56 分钟完整史诗合集"
+    },
+    "sectionEpisodesLabel": {
+      "en": "CHAPTER ARCHIVE",
+      "zhHant": "分集典藏",
+      "zhHans": "分集典藏"
+    },
+    "sectionEpisodesHeading": {
+      "en": "Chronicle Episodes",
+      "zhHant": "商周神話分集",
+      "zhHans": "商周神话分集"
+    },
+    "sectionEpisodesAll": {
+      "en": "View All Episodes",
+      "zhHant": "查看全部劇集",
+      "zhHans": "查看全部剧集"
+    },
+    "sectionPantheonLabel": {
+      "en": "DIVINE COMPENDIUM",
+      "zhHant": "封神人物誌",
+      "zhHans": "封神人物志"
+    },
+    "sectionPantheonHeading": {
+      "en": "Deities & Mortal Lords",
+      "zhHant": "核心神將與諸侯圖鑑",
+      "zhHans": "核心神将与诸侯图鉴"
+    },
+    "sectionPantheonAll": {
+      "en": "Full Pantheon Directory",
+      "zhHant": "瀏覽全部神將",
+      "zhHans": "浏览全部神将"
+    },
+    "worldviewEyebrow": {
+      "en": "THE BRONZE MANDATE · CIRCA 1046 BCE",
+      "zhHant": "青銅天命 · 約公元前 1046 年",
+      "zhHans": "青铜天命 · 约公元前 1046 年"
+    },
+    "worldviewHeading": {
+      "en": "Between Oracle Bones and Immortal Tribulation",
+      "zhHant": "甲骨占卜與神仙殺劫之間",
+      "zhHans": "甲骨占卜与神仙杀劫之间"
+    },
+    "worldviewBody": {
+      "en": "At the twilight of the Shang Dynasty, King Zhou’s hubris shatters the covenant between Heaven and Earth. From the sacrificial altars of Zhaoge to the thunder-wracked passes of West Qi, immortals of Kunlun and mortal generals alike are drawn into the Great Tribulation—each fated either to forge a new dynasty or have their spirit sealed upon the Investiture Roll.",
+      "zhHant": "商末殷壽失德，人神之盟崩裂。自朝歌祭壇至西岐雷澤，崑崙闡教門人與人間諸侯俱捲入封神殺劫——或開創大周八百年基業，或真靈入榜，位列天庭諸神。",
+      "zhHans": "商末殷寿失德，人神之盟崩裂。自朝歌祭坛至西岐雷泽，昆仑阐教门人与人间诸侯俱卷入封神杀劫——或开创大周八百年基业，或真灵入榜，位列天庭诸神。"
+    },
+    "watchEpisode": {
+      "en": "Watch Chapter",
+      "zhHant": "進入觀看頁",
+      "zhHans": "进入观看页"
+    },
+    "watchOnYoutube": {
+      "en": "Watch on YouTube",
+      "zhHant": "前往 YouTube 觀看",
+      "zhHans": "前往 YouTube 观看"
+    },
+    "playVideo": {
+      "en": "Load & Play Video",
+      "zhHant": "點擊載入影片播放",
+      "zhHans": "点击载入视频播放"
+    },
+    "lazyHint": {
+      "en": "Privacy-enhanced YouTube player loads on click",
+      "zhHant": "採用延遲載入技術，點擊後方載入 YouTube 播放器",
+      "zhHans": "采用延迟加载技术，点击后方加载 YouTube 播放器"
+    },
+    "chaptersHeading": {
+      "en": "Key Moments & Chapters",
+      "zhHant": "影片章節時間軸",
+      "zhHans": "视频章节时间轴"
+    },
+    "chaptersHint": {
+      "en": "Select a timestamp to jump directly in the player.",
+      "zhHant": "點擊章節時間戳即可直接跳轉至對應片段。",
+      "zhHans": "点击章节时间戳即可直接跳转至对应片段。"
+    },
+    "synopsisHeading": {
+      "en": "Episode Synopsis",
+      "zhHant": "劇情梗概",
+      "zhHans": "剧情梗概"
+    },
+    "loreHeading": {
+      "en": "Mythic & Historical Context",
+      "zhHant": "商周神話與典故考據",
+      "zhHans": "商周神话与典故考据"
+    },
+    "featuredCharactersHeading": {
+      "en": "Featured Deities & Figures",
+      "zhHant": "本集登場神將與人物",
+      "zhHans": "本集登场神将与人物"
+    },
+    "backToEpisodes": {
+      "en": "← All Episodes",
+      "zhHant": "← 返回劇集列表",
+      "zhHans": "← 返回剧集列表"
+    },
+    "backToCharacters": {
+      "en": "← Full Pantheon",
+      "zhHant": "← 返回神將圖鑑",
+      "zhHans": "← 返回神将图鉴"
+    },
+    "viewDossier": {
+      "en": "Read Dossier",
+      "zhHant": "查閱神將檔案",
+      "zhHans": "查阅神将档案"
+    },
+    "factionLabel": {
+      "en": "Allegiance",
+      "zhHant": "所屬陣營",
+      "zhHans": "所属阵营"
+    },
+    "eraLabel": {
+      "en": "Domain / Era",
+      "zhHant": "時期 / 司職",
+      "zhHans": "时期 / 司职"
+    },
+    "artifactsHeading": {
+      "en": "Sacred Weapons & Relics",
+      "zhHant": "法寶與神兵",
+      "zhHans": "法宝与神兵"
+    },
+    "biographyHeading": {
+      "en": "Chronicle Biography",
+      "zhHant": "生平與神話事蹟",
+      "zhHans": "生平与神话事迹"
+    },
+    "mythicNoteHeading": {
+      "en": "Bronze-Age Lore Note",
+      "zhHant": "商周考據與設定註記",
+      "zhHans": "商周考据与设定注记"
+    },
+    "appearancesHeading": {
+      "en": "Episodes Featuring This Figure",
+      "zhHant": "登場劇集關聯",
+      "zhHans": "登场剧集关联"
+    },
+    "filterAll": {
+      "en": "All",
+      "zhHant": "全部",
+      "zhHans": "全部"
+    },
+    "filterCompilation": {
+      "en": "Compilation",
+      "zhHant": "史詩合集",
+      "zhHans": "史诗合集"
+    },
+    "filterEpisodes": {
+      "en": "Episodes",
+      "zhHant": "單集劇集",
+      "zhHans": "单集剧集"
+    },
+    "filterChanjiao": {
+      "en": "Kunlun / Chanjiao",
+      "zhHant": "崑崙闡教",
+      "zhHans": "昆仑阐教"
+    },
+    "filterZhou": {
+      "en": "House of Zhou",
+      "zhHant": "西岐大周",
+      "zhHans": "西岐大周"
+    },
+    "episodesPageHeading": {
+      "en": "Episode & Feature Archive",
+      "zhHant": "劇集與史詩合集總覽",
+      "zhHans": "剧集与史诗合集总览"
+    },
+    "episodesPageLead": {
+      "en": "Every installment of The Investiture, structured with key-moment chapters, mythological annotations, and character cross-references.",
+      "zhHant": "完整收錄《新封神》史詩合集與各分集影片，附章節導覽、神話註解與神將關聯索引。",
+      "zhHans": "完整收录《新封神》史诗合集与各分集视频，附章节导览、神话注解与神将关联索引。"
+    },
+    "charactersPageHeading": {
+      "en": "The Pantheon Compendium",
+      "zhHant": "封神神將與人物圖鑑",
+      "zhHans": "封神神将与人物图鉴"
+    },
+    "charactersPageLead": {
+      "en": "Explore the immortal vanguards, thunder-born champions, and sage rulers shaping the fall of Shang and the dawn of Zhou.",
+      "zhHant": "檢索商周鼎革中的闡教先鋒、雷霆戰將與西岐聖主，直達其專屬出場劇集。",
+      "zhHans": "检索商周鼎革中的阐教先锋、雷霆战将与西岐圣主，直达其专属出场剧集。"
+    },
+    "footerTagline": {
+      "en": "Official Archive & Shang-Zhou Mythology Encyclopedia for YouTube @TheInvestiture8.",
+      "zhHant": "YouTube 頻道 @TheInvestiture8《新封神》官方網站與商周神話百科。",
+      "zhHans": "YouTube 频道 @TheInvestiture8《新封神》官方网站与商周神话百科。"
+    },
+    "footerCopyright": {
+      "en": "© 2026 The Investiture (新封神). All rights reserved.",
+      "zhHant": "© 2026 《新封神 The Investiture》版權所有。",
+      "zhHans": "© 2026 《新封神 The Investiture》版权所有。"
+    },
+    "durationLabel": {
+      "en": "Runtime",
+      "zhHant": "片長",
+      "zhHans": "片长"
+    },
+    "publishedLabel": {
+      "en": "Released",
+      "zhHant": "發布日期",
+      "zhHans": "发布日期"
+    },
+    "chaptersCountLabel": {
+      "en": "Chapters",
+      "zhHant": "章節數",
+      "zhHans": "章节数"
+    }
+  }
+}
