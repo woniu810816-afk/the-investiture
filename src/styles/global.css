@@ -698,7 +698,7 @@ main {
 /* Characters Pantheon Grid */
 .characters-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.35rem;
 }
 
@@ -718,7 +718,7 @@ main {
 
 .character-portrait-wrap {
   position: relative;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--bg-void);
 }
@@ -1117,7 +1117,7 @@ main {
 
 .dossier-portrait-frame img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center top;
 }

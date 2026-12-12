@@ -13,7 +13,20 @@
     "uploadDate": "2026-03-01T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/nryn04btklE/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/nryn04btklE/hqdefault.jpg",
-    "characterIds": ["nezha", "jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
+    "characterIds": [
+      "nezha",
+      "jiang-ziya",
+      "ji-chang",
+      "lady-yin",
+      "taiyi-zhenren",
+      "yuanshi-tianzun",
+      "king-zhou",
+      "daji",
+      "jade-pipa-demon",
+      "bi-gan",
+      "wu-ji",
+      "song-yiren"
+    ],
     "title": {
       "en": "THE INVESTITURE Season 1 | Complete Chinese Mythology Epic Movie (EP01-EP12)",
       "zhHant": "《新封神》第一季完整電影合集（EP01–EP12）：商周神話史詩",
@@ -96,7 +109,11 @@
     "uploadDate": "2026-02-10T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/Jqq2IRPAZ6w/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/Jqq2IRPAZ6w/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin",
+      "taiyi-zhenren"
+    ],
     "title": {
       "en": "THE INVESTITURE | NEZHA'S AWAKENING Complete Arc (EP01-EP06)",
       "zhHant": "《新封神》哪吒覺醒篇完整合集（EP01–EP06）",
@@ -159,7 +176,17 @@
     "uploadDate": "2026-02-26T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/kTD1pDHviU8/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/kTD1pDHviU8/hqdefault.jpg",
-    "characterIds": ["jiang-ziya", "ji-chang"],
+    "characterIds": [
+      "jiang-ziya",
+      "ji-chang",
+      "yuanshi-tianzun",
+      "king-zhou",
+      "daji",
+      "jade-pipa-demon",
+      "bi-gan",
+      "wu-ji",
+      "song-yiren"
+    ],
     "title": {
       "en": "JIANG ZIYA COMPLETE ARC | Defying the Demon Queen & Commanding 800 Years of Fate | The Investiture",
       "zhHant": "《新封神》姜子牙完整篇合集（EP07–EP12）：抗衡妖后與定鼎大周八百年",
@@ -222,7 +249,10 @@
     "uploadDate": "2026-01-10T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/Y_4dhEHovOU/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/Y_4dhEHovOU/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin"
+    ],
     "title": {
       "en": "THE INVESTITURE EP01: The Fall of Chen Tang Pass",
       "zhHant": "《新封神》EP01：陳塘關傾覆（The Fall of Chen Tang Pass）",
@@ -285,7 +315,10 @@
     "uploadDate": "2026-01-14T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/iZVEcHUx48Y/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/iZVEcHUx48Y/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin"
+    ],
     "title": {
       "en": "Heaven Commands a Father to Break His Son | The Investiture EP02",
       "zhHant": "《新封神》EP02：天命逼父折子（Heaven Commands a Father to Break His Son）",
@@ -348,7 +381,10 @@
     "uploadDate": "2026-01-18T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/4kFMe2aZJA0/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/4kFMe2aZJA0/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin"
+    ],
     "title": {
       "en": "The Ultimate Sacrifice: A Son Tears His Flesh to Repay Heaven | The Investiture EP03",
       "zhHant": "《新封神》EP03：削肉還母、剔骨還父（The Ultimate Sacrifice）",
@@ -411,7 +447,11 @@
     "uploadDate": "2026-01-22T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/zGgfKqy8r-Q/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/zGgfKqy8r-Q/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin",
+      "taiyi-zhenren"
+    ],
     "title": {
       "en": "THE INVESTITURE - EP04: THE LOTUS RETURNS",
       "zhHant": "《新封神》EP04：蓮影歸來（THE LOTUS RETURNS）",
@@ -474,7 +514,10 @@
     "uploadDate": "2026-01-26T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/_XjCo2vJAx4/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/_XjCo2vJAx4/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "taiyi-zhenren"
+    ],
     "title": {
       "en": "THE INVESTITURE | EP05: THE LOTUS BODY",
       "zhHant": "《新封神》EP05：蓮花化身（THE LOTUS BODY）",
@@ -537,7 +580,11 @@
     "uploadDate": "2026-01-30T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/DQCB0-k00T8/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/DQCB0-k00T8/hqdefault.jpg",
-    "characterIds": ["nezha"],
+    "characterIds": [
+      "nezha",
+      "lady-yin",
+      "taiyi-zhenren"
+    ],
     "title": {
       "en": "THE INCENSE | A Father's Rejection",
       "zhHant": "《新封神》EP06：香火焚滅與父愛決裂（THE INCENSE | A Father's Rejection）",
@@ -600,7 +647,11 @@
     "uploadDate": "2026-02-03T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/NhJAUDKMHqg/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/NhJAUDKMHqg/hqdefault.jpg",
-    "characterIds": ["jiang-ziya", "yang-jian"],
+    "characterIds": [
+      "jiang-ziya",
+      "yuanshi-tianzun",
+      "song-yiren"
+    ],
     "title": {
       "en": "The Investiture EP07: THE DESCENT | Forty Years on Kunlun",
       "zhHant": "《新封神》EP07：崑崙下山 — 修道四十載（THE DESCENT | Forty Years on Kunlun）",
@@ -663,7 +714,13 @@
     "uploadDate": "2026-02-07T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/eZ9ycbeHTsg/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/eZ9ycbeHTsg/hqdefault.jpg",
-    "characterIds": ["jiang-ziya"],
+    "characterIds": [
+      "jiang-ziya",
+      "jade-pipa-demon",
+      "song-yiren",
+      "king-zhou",
+      "daji"
+    ],
     "title": {
       "en": "UNTOUCHED BY FIRE | A Demon Infiltrates the Royal Palace | 封神演义:妖现朝歌 EP08",
       "zhHant": "《新封神》EP08：妖現朝歌 — 浴火不侵（UNTOUCHED BY FIRE）",
@@ -726,7 +783,13 @@
     "uploadDate": "2026-02-12T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/gHEanmm_tEU/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/gHEanmm_tEU/hqdefault.jpg",
-    "characterIds": ["jiang-ziya"],
+    "characterIds": [
+      "jiang-ziya",
+      "jade-pipa-demon",
+      "king-zhou",
+      "daji",
+      "bi-gan"
+    ],
     "title": {
       "en": "The Investiture EP09: THE TRUE FORM | Daoist True Fire | 封神演义:真火现形",
       "zhHant": "《新封神》EP09：真火現形 — 道門三昧真火（THE TRUE FORM | Daoist True Fire）",
@@ -789,7 +852,14 @@
     "uploadDate": "2026-02-16T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/h1ymyE_cWCc/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/h1ymyE_cWCc/hqdefault.jpg",
-    "characterIds": ["jiang-ziya", "ji-chang", "leizhenzi"],
+    "characterIds": [
+      "jiang-ziya",
+      "king-zhou",
+      "daji",
+      "bi-gan",
+      "ji-chang",
+      "leizhenzi"
+    ],
     "title": {
       "en": "ESCAPE FROM CHAOGE | The Deer Terrace Trap | 封神演义:水遁西岐 EP10",
       "zhHant": "《新封神》EP10：水遁西岐 — 鹿臺殺局（ESCAPE FROM CHAOGE | The Deer Terrace Trap）",
@@ -852,7 +922,11 @@
     "uploadDate": "2026-02-20T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/qZlilppAbDA/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/qZlilppAbDA/hqdefault.jpg",
-    "characterIds": ["jiang-ziya", "ji-chang"],
+    "characterIds": [
+      "jiang-ziya",
+      "wu-ji",
+      "ji-chang"
+    ],
     "title": {
       "en": "The Investiture EP11: THE STRAIGHT HOOK | Veiling the Stars 封神演义:磻溪垂钓",
       "zhHant": "《新封神》EP11：磻溪垂釣 — 直鉤隱星（THE STRAIGHT HOOK | Veiling the Stars）",
@@ -915,7 +989,11 @@
     "uploadDate": "2026-02-24T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/vJYFfdH8rgg/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/vJYFfdH8rgg/hqdefault.jpg",
-    "characterIds": ["ji-chang", "jiang-ziya"],
+    "characterIds": [
+      "ji-chang",
+      "jiang-ziya",
+      "wu-ji"
+    ],
     "title": {
       "en": "WHY A KING PULLED A BEGGAR'S CART FOR 808 STEPS | The Flying Bear Prophecy | The Investiture (EP12)",
       "zhHant": "《新封神》EP12：飛熊入夢 — 西伯侯親拉座車八百零八步（The Flying Bear Prophecy）",
@@ -978,7 +1056,15 @@
     "uploadDate": "2026-03-08T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/XWa5Ga0Q0p0/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/XWa5Ga0Q0p0/hqdefault.jpg",
-    "characterIds": ["jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
+    "characterIds": [
+      "jiang-ziya",
+      "ji-chang",
+      "daji",
+      "jade-pipa-demon",
+      "shen-gongbao",
+      "yang-jian",
+      "leizhenzi"
+    ],
     "title": {
       "en": "UNLEASHING THE EIGHT TRIGRAMS | Jiang Ziya Commands Heaven's Array as the Reborn Demon Strikes",
       "zhHant": "《新封神》EP13：八卦天陣 — 妖孽捲土重來，姜子牙執陣破敵（UNLEASHING THE EIGHT TRIGRAMS）",
@@ -1041,7 +1127,17 @@
     "uploadDate": "2026-03-15T12:00:00+00:00",
     "thumbnail": "https://i.ytimg.com/vi/ZMNbZthgdLs/maxresdefault.jpg",
     "thumbnailFallback": "https://i.ytimg.com/vi/ZMNbZthgdLs/hqdefault.jpg",
-    "characterIds": ["nezha", "jiang-ziya", "ji-chang", "yang-jian", "leizhenzi"],
+    "characterIds": [
+      "nezha",
+      "jiang-ziya",
+      "shen-gongbao",
+      "daji",
+      "king-zhou",
+      "ji-chang",
+      "yang-jian",
+      "leizhenzi",
+      "wang-mo"
+    ],
     "title": {
       "en": "UNLEASHING THE LOTUS VANGUARD | Nezha Descends as Shen Gongbao Joins Daji | The Investiture (EP14)",
       "zhHant": "《新封神》EP14：蓮花先鋒降世 — 哪吒下山，申公豹聯手妲己（UNLEASHING THE LOTUS VANGUARD）",
