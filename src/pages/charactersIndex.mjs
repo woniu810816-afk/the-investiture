@@ -26,6 +26,7 @@ export function renderCharactersIndexPage({ site, characters }) {
       <button class="filter-btn is-active" type="button" data-filter-value="all">${t.span(site.ui.filterAll)}</button>
       <button class="filter-btn" type="button" data-filter-value="chanjiao">${t.span(site.ui.filterChanjiao)}</button>
       <button class="filter-btn" type="button" data-filter-value="zhou">${t.span(site.ui.filterZhou)}</button>
+      <button class="filter-btn" type="button" data-filter-value="shang">${t.span(site.ui.filterShang)}</button>
     </div>
 
     <div id="characters-archive-grid" class="characters-grid">

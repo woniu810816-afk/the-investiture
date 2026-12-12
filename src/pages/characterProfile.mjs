@@ -39,8 +39,8 @@ export function renderCharacterProfilePage({ character, site, episodes }) {
         <img
           src="${withBase(character.portrait)}"
           alt="${escapeHtml(character.name.en)} — ${escapeHtml(character.epithet.en)}"
-          width="840"
-          height="1120"
+          width="640"
+          height="800"
         />
         <span class="seal-stamp" aria-hidden="true">${escapeHtml(character.sealChar)}</span>
       </figure>

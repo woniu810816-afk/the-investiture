@@ -42,9 +42,9 @@
       "zhHans": "神将图鉴与人物百科 — 《新封神 The Investiture》"
     },
     "charactersDescription": {
-      "en": "Discover the gods, strategists, and sacred relics of The Investiture: Nezha, Jiang Ziya, Ji Chang (Count of the West), Yang Jian, and Leizhenzi.",
-      "zhHant": "查閱《新封神》神將與商周人物檔案：哪吒、姜子牙、西伯侯姬昌、楊戩、雷震子之法寶、神話考據與出場劇集。",
-      "zhHans": "查阅《新封神》神将与商周人物档案：哪吒、姜子牙、西伯侯姬昌、杨戬、雷震子之法宝、神话考据与出场剧集。"
+      "en": "Explore all 16 official character dossiers of The Investiture: Nezha, Jiang Ziya, Ji Chang, Yang Jian, Yuanshi Tianzun, Taiyi Zhenren, King Zhou, Queen Daji, Shen Gongbao, Jade Pipa Demoness, Bi Gan, Lady Yin, Wu Ji, Song Yiren, Wang Mo, and Leizhenzi.",
+      "zhHant": "查閱《新封神》全部 16 位原創神將與商周人物定妝檔案：哪吒、姜子牙、西伯侯姬昌、楊戩、元始天尊、太乙真人、殷商紂王、蘇妲己、申公豹、玉石琵琶精、比干、殷夫人、武吉、宋異人、王魔與雷震子。",
+      "zhHans": "查阅《新封神》全部 16 位原创神将与商周人物定妆档案：哪吒、姜子牙、西伯侯姬昌、杨戬、元始天尊、太乙真人、殷商纣王、苏妲己、申公豹、玉石琵琶精、比干、殷夫人、武吉、宋异人、王魔与雷震子。"
     }
   },
   "ui": {
@@ -267,6 +267,11 @@
       "en": "House of Zhou",
       "zhHant": "西岐大周",
       "zhHans": "西岐大周"
+    },
+    "filterShang": {
+      "en": "Shang & Adversaries",
+      "zhHant": "殷商與反派勢力",
+      "zhHans": "殷商与反派势力"
     },
     "episodesPageHeading": {
       "en": "Episode & Feature Archive",

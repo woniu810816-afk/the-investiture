@@ -25,16 +25,16 @@
       "zhHant": "陳塘關 / 伐紂先鋒",
       "zhHans": "陈塘关 / 伐纣先锋"
     },
-    "portrait": "/images/char-nezha.jpg",
+    "portrait": "/images/characters/nezha.webp",
     "summary": {
       "en": "Reborn from sacred lotus petals after tearing flesh and bone to spare Chentang Pass, Nezha descends as the fearless lotus vanguard of Zhou.",
       "zhHant": "於陳塘關削骨還父後得蓮花重塑金身，褪去凡胎執念，化身大周伐紂最銳不可當的少年先鋒。",
       "zhHans": "于陈塘关削骨还父后得莲花重塑金身，褪去凡胎执念，化身大周伐纣最锐不可当的少年先锋。"
     },
     "biography": {
-      "en": "Born to Commander Li Jing of Chentang Pass as the mortal vessel of the celestial Spirit Pearl, Nezha enters the world already bound to the coming Shang-Zhou war. His defiant clash with the Dragon Court of the Eastern Sea triggers a brutal ultimatum—forcing father against son until Nezha tears his own flesh and bone to repay Heaven and spare the city.\n\nReforged by his master Taiyi Zhenren from sacred lotus blossoms and jade stalks—after his own father destroys his incense shrine—Nezha transcends mortal bloodlines. Immune to soul-binding sorcery and armed with blazing bronze relics, he descends to West Qi just as Shen Gongbao joins Daji.",
-      "zhHant": "陳塘關總兵李靖三子，乃崑崙靈珠子奉玉虛法旨下凡轉世。年少氣盛於東海與龍宮決裂，四海龍王水淹陳塘關之際，面對父命與天條相逼，決然削肉還母、剔骨還父。\n\n縱使翠屏山行宮香火遭父焚毀，太乙真人仍以蓮花荷葉重塑其不滅法軀。從此無魂無魄、不受妖法所制，於申公豹入朝助妲己之際奉命下山，成為西岐先鋒。",
-      "zhHans": "陈塘关总兵李靖三子，乃昆仑灵珠子奉玉虚法旨下凡转世。年少气盛于东海与龙宫决裂，四海龙王水淹陈塘关之际，面对父命与天条相逼，决然削肉还母、剔骨还父。\n\n纵使翠屏山行宫香火遭父焚毁，太乙真人仍以莲花荷叶重塑其不灭法躯。从此无魂无魄、不受妖法所制，于申公豹入朝助妲己之际奉命下山，成为西岐先锋。"
+      "en": "Born to Commander Li Jing and Lady Yin of Chentang Pass as the mortal vessel of the celestial Spirit Pearl, Nezha enters the world already bound to the coming Shang-Zhou war. His defiant clash with the Dragon Court of the Eastern Sea triggers a brutal ultimatum—forcing father against son until Nezha tears his own flesh and bone to repay Heaven and spare the city.\n\nReforged by his master Taiyi Zhenren from sacred lotus blossoms and jade stalks—after his own father destroys his incense shrine—Nezha transcends mortal bloodlines. Immune to soul-binding sorcery and armed with blazing bronze relics, he descends to West Qi just as Shen Gongbao joins Daji.",
+      "zhHant": "陳塘關總兵李靖與殷夫人三子，乃崑崙靈珠子奉玉虛法旨下凡轉世。年少氣盛於東海與龍宮決裂，四海龍王水淹陳塘關之際，面對父命與天條相逼，決然削肉還母、剔骨還父。\n\n縱使翠屏山行宮香火遭父焚毀，太乙真人仍以蓮花荷葉重塑其不滅法軀。從此無魂無魄、不受妖法所制，於申公豹入朝助妲己之際奉命下山，成為西岐先鋒。",
+      "zhHans": "陈塘关总兵李靖与殷夫人三子，乃昆仑灵珠子奉玉虚法旨下凡转世。年少气盛于东海与龙宫决裂，四海龙王水淹陈塘关之际，面对父命与天条相逼，决然削肉还母、剔骨还父。\n\n纵使翠屏山行宫香火遭父焚毁，太乙真人仍以莲花荷叶重塑其不灭法躯。从此无魂无魄、不受妖法所制，于申公豹入朝助妲己之际奉命下山，成为西岐先锋。"
     },
     "mythicNote": {
       "en": "Across Episodes 01–06 and Episode 14, Nezha’s arc anchors the emotional tragedy of filial duty versus heavenly destiny before erupting into the military campaign against Shang.",
@@ -107,20 +107,20 @@
       "zhHans": "执掌封神榜 · 磻溪直钩圣相"
     },
     "era": {
-      "en": "Kunlun / Zhaoge / Panxi / West Qi",
+      "en": "Kunlun / Chaoge / Panxi / West Qi",
       "zhHant": "崑崙山 / 朝歌 / 磻溪 / 西岐",
       "zhHans": "昆仑山 / 朝歌 / 磻溪 / 西岐"
     },
-    "portrait": "/images/char-jiang-ziya.jpg",
+    "portrait": "/images/characters/jiang-ziya.webp",
     "summary": {
-      "en": "Descending from Kunlun after forty years of cultivation, Jiang Ziya exposes demons in Zhaoge with Daoist True Fire, fishes with a straight hook at Panxi, and commands 800 years of Zhou destiny.",
+      "en": "Descending from Kunlun after forty years of cultivation, Jiang Ziya exposes demons in Chaoge with Daoist True Fire, fishes with a straight hook at Panxi, and commands 800 years of Zhou destiny.",
       "zhHant": "於崑崙修道四十載奉旨下山，朝歌真火照妖、水遁避鹿臺之劫、磻溪直鉤待明主，終執掌封神榜開啟大周八百年基業。",
       "zhHans": "于昆仑修道四十载奉旨下山，朝歌真火照妖、水遁避鹿台之劫、磻溪直钩待明主，终执掌封神榜开启大周八百年基业。"
     },
     "biography": {
-      "en": "After forty silent years cultivating on Mount Kunlun, seventy-two-year-old Jiang Ziya is sent down into the mortal realm by Yuanshi Tianzun with the supreme charge of executing the Investiture of the Gods. Entering Zhaoge as a humble diviner, he unveils a palace demon with Daoist True Fire and escapes Daji’s lethal Deer Terrace trap through water-arts.\n\nRetreating to the Panxi stream in West Qi, he casts a barbless straight hook three inches above the water—fishing not for carp, but for a righteous sovereign. When Ji Chang pulls his cart for 808 steps to fulfill the Flying Bear Prophecy, Jiang Ziya unleashes the Eight Trigrams array and assumes supreme command of Heaven’s campaign.",
-      "zhHant": "年逾古稀的姜子牙在崑崙山玉虛宮修道四十載，奉元始天尊法旨攜《封神榜》與打神鞭下山輔周伐紂。初入朝歌便以三昧真火燒現琵琶精原形，旋即識破妲己鹿臺死局、施水遁之術脫離殷商。\n\n隱居西岐磻溪之畔，離水三寸以直鉤垂釣天命。直至西伯侯姬昌應「飛熊入夢」之兆親輓座車八百零八步，姜子牙遂出山掛帥，布八卦天陣迎擊妖邪，定鼎大周八百年江山。",
-      "zhHans": "年逾古稀的姜子牙在昆仑山玉虚宫修道四十载，奉元始天尊法旨携《封神榜》与打神鞭下山辅周伐纣。初入朝歌便以三昧真火烧现琵琶精原形，旋即识破妲己鹿台死局、施水遁之术脱离殷商。\n\n隐居西岐磻溪之畔，离水三寸以直钩垂钓天命。直至西伯侯姬昌应「飞熊入梦」之兆亲挽座车八百零八步，姜子牙遂出山挂帅，布八卦天阵迎击妖邪，定鼎大周八百年江山。"
+      "en": "After forty silent years cultivating on Mount Kunlun, seventy-two-year-old Jiang Ziya is sent down into the mortal realm by Yuanshi Tianzun with the supreme charge of executing the Investiture of the Gods. Entering Chaoge with the help of his sworn brother Song Yiren, he unveils the Jade Pipa Demoness with Daoist True Fire and escapes Daji’s lethal Deer Terrace trap through water-arts.\n\nRetreating to the Panxi stream in West Qi, he casts a barbless straight hook three inches above the water—fishing not for carp, but for a righteous sovereign. When Ji Chang pulls his cart for 808 steps to fulfill the Flying Bear Prophecy, Jiang Ziya unleashes the Eight Trigrams array and assumes supreme command of Heaven’s campaign.",
+      "zhHant": "年逾古稀的姜子牙在崑崙山玉虛宮修道四十載，奉元始天尊法旨攜《封神榜》與打神鞭下山輔周伐紂。初入朝歌寄居義兄宋異人府中，於南門以三昧真火燒現玉石琵琶精原形，旋即識破妲己鹿臺死局、施水遁之術脫離殷商。\n\n隱居西岐磻溪之畔，離水三寸以直鉤垂釣天命。直至西伯侯姬昌應「飛熊入夢」之兆親輓座車八百零八步，姜子牙遂出山掛帥，布八卦天陣迎擊妖邪，定鼎大周八百年江山。",
+      "zhHans": "年逾古稀的姜子牙在昆仑山玉虚宫修道四十载，奉元始天尊法旨携《封神榜》与打神鞭下山辅周伐纣。初入朝歌寄居义兄宋异人府中，于南门以三昧真火烧现玉石琵琶精原形，旋即识破妲己鹿台死局、施水遁之术脱离殷商。\n\n隐居西岐磻溪之畔，离水三寸以直钩垂钓天命。直至西伯侯姬昌应「飞熊入梦」之兆亲挽座车八百零八步，姜子牙遂出山挂帅，布八卦天阵迎击妖邪，定鼎大周八百年江山。"
     },
     "mythicNote": {
       "en": "Historically known as Jiang Shang (Taigong Wang), he is revered as China’s foundational grand strategist. In The Investiture, Episodes 07–13 trace his complete arc from Kunlun’s snowbound peaks to the Eight Trigrams battlefield.",
@@ -197,14 +197,14 @@
       "zhHant": "西岐 / 磻溪訪賢 / 羑里演易",
       "zhHans": "西岐 / 磻溪访贤 / 羑里演易"
     },
-    "portrait": "/images/char-ji-chang.jpg",
+    "portrait": "/images/characters/ji-chang.webp",
     "summary": {
       "en": "Ruler of West Qi and master of the I Ching, Ji Chang heeds the Flying Bear Prophecy and pulls Jiang Ziya’s cart for 808 steps, sealing eight centuries of Zhou sovereignty.",
       "zhHant": "仁德治岐、精通易數，應「飛熊入夢」之兆親赴磻溪為姜子牙拉車八百零八步，奠定大周八百年天命。",
       "zhHans": "仁德治岐、精通易数，应「飞熊入梦」之兆亲赴磻溪为姜子牙拉车八百零八步，奠定大周八百年天命。"
     },
     "biography": {
-      "en": "As Count of the West (Xibo), Ji Chang governs the western frontier of Qi with restraint, justice, and ritual harmony—drawing displaced scholars and noble houses away from the decadence of Zhaoge. Guided by the sixty-four hexagrams of the I Ching, he reads the shifting tides of Heaven.\n\nFollowing the prophetic dream of the Flying Bear, Ji Chang journeys to Panxi Stream in humble reverence. Pulling Jiang Ziya’s wooden cart with his own hands for 808 exhausting steps, he wins not only his supreme strategist, but Heaven’s covenant for eight hundred years of Zhou rule.",
+      "en": "As Count of the West (Xibo), Ji Chang governs the western frontier of Qi with restraint, justice, and ritual harmony—drawing displaced scholars and noble houses away from the decadence of Chaoge. Guided by the sixty-four hexagrams of the I Ching, he reads the shifting tides of Heaven.\n\nFollowing the prophetic dream of the Flying Bear, Ji Chang journeys to Panxi Stream in humble reverence. Pulling Jiang Ziya’s wooden cart with his own hands for 808 exhausting steps, he wins not only his supreme strategist, but Heaven’s covenant for eight hundred years of Zhou rule.",
       "zhHant": "身為大商四大諸侯之一的西伯侯，姬昌於西岐施行仁政、深得天下民心。憑藉《周易》六十四卦洞悉天道消長，於商室傾頹之際守護人文禮制火種。\n\n夜夢「飛熊生翼」後，姬昌親赴磻溪禮聘垂釣老翁姜子牙，不惜以諸侯之尊親手拉車八百零八步，終得開國聖相，換取大周八百年國運。",
       "zhHans": "身为大商四大诸侯之一的西伯侯，姬昌于西岐施行仁政、深得天下民心。凭借《周易》六十四卦洞悉天道消长，于商室倾颓之际守护人文礼制火种。\n\n夜梦「飞熊生翼」后，姬昌亲赴磻溪礼聘垂钓老翁姜子牙，不惜以诸侯之尊亲手拉车八百零八步，终得开国圣相，换取大周八百年国运。"
     },
@@ -271,16 +271,16 @@
       "zhHant": "玉泉山 / 西岐主戰大將",
       "zhHans": "玉泉山 / 西岐主战大将"
     },
-    "portrait": "/images/char-yang-jian.jpg",
+    "portrait": "/images/characters/yang-jian.webp",
     "summary": {
-      "en": "Disciple of Yuding Zhenren, Yang Jian combines cold strategic composure with seventy-two transformations and a truth-piercing third eye.",
-      "zhHant": "玉鼎真人門下首席弟子，身懷八九玄功與破妄天眼，沉著冷峻，屢於絕境逆轉戰局。",
-      "zhHans": "玉鼎真人门下首席弟子，身怀八九玄功与破妄天眼，沉着冷峻，屡于绝境逆转战局。"
+      "en": "Disciple of Yuding Zhenren, Yang Jian combines cold strategic composure with seventy-two transformations and silver-bronze martial mastery.",
+      "zhHant": "玉鼎真人門下首席弟子，身披銀霜古甲、懷八九玄功與破妄天眼，沉著冷峻，屢於絕境逆轉戰局。",
+      "zhHans": "玉鼎真人门下首席弟子，身披银霜古甲、怀八九玄功与破妄天眼，沉着冷峻，屡于绝境逆转战局。"
     },
     "biography": {
-      "en": "Trained in austere solitude at Golden Cloud Cavern on Jade Spring Mountain, Yang Jian is the sharpest mind and most resilient warrior among the third-generation disciples of Kunlun. Where other champions rely on overwhelming force, Yang Jian observes, adapts, and dismantles every trap laid by the Shang court.\n\nProtected by the Eighty-Nine Arcane Art—rendering his body impervious to blade, poison, and plague—he stands ready beside Nezha and Jiang Ziya as the war between West Qi and Zhaoge escalates into an immortal conflict.",
-      "zhHant": "師承玉泉山金霞洞玉鼎真人，乃闡教三代弟子中智勇雙全之翹楚。相較於血氣衝鋒，楊戩更善於冷靜洞察敵情，以智計破除瘟毒、幻陣與奇門法寶。\n\n其所修《八九玄功》賦予七十二變與金剛不壞之軀，隨著闡截兩教全面捲入商周戰火，他與哪吒、姜子牙並肩成為西岐最堅不可摧的中流砥柱。",
-      "zhHans": "师承玉泉山金霞洞玉鼎真人，乃阐教三代弟子中智勇双全之翘楚。相较于血气冲锋，杨戬更善于冷静洞察敌情，以智计破除瘟毒、幻阵与奇门法宝。\n\n其所修《八九玄功》赋予七十二变与金刚不坏之躯，随着阐截两教全面卷入商周战火，他与哪吒、姜子牙并肩成为西岐最坚不可摧的中流砥柱。"
+      "en": "Trained in austere solitude at Golden Cloud Cavern on Jade Spring Mountain, Yang Jian is the sharpest mind and most resilient warrior among the third-generation disciples of Kunlun. Clad in pale silver-bronze armor and a windswept cloak, he observes, adapts, and dismantles every trap laid by the Shang court.\n\nProtected by the Eighty-Nine Arcane Art—rendering his body impervious to blade, poison, and plague—he stands beside Nezha and Jiang Ziya as the war between West Qi and Chaoge erupts into an immortal conflict.",
+      "zhHant": "師承玉泉山金霞洞玉鼎真人，乃闡教三代弟子中智勇雙全之翹楚。白袍銀甲、冷峻寡言，相較於血氣衝鋒，楊戩更善於冷靜洞察敵情，以智計破除瘟毒、幻陣與奇門法寶。\n\n其所修《八九玄功》賦予七十二變與金剛不壞之軀，隨著闡截兩教全面捲入商周戰火，他與哪吒、姜子牙並肩成為西岐最堅不可摧的中流砥柱。",
+      "zhHans": "师承玉泉山金霞洞玉鼎真人，乃阐教三代弟子中智勇双全之翘楚。白袍银甲、冷峻寡言，相较于血气冲锋，杨戬更善于冷静洞察敌情，以智计破除瘟毒、幻阵与奇门法宝。\n\n其所修《八九玄功》赋予七十二变与金刚不坏之躯，随着阐截两教全面卷入商周战火，他与哪吒、姜子牙并肩成为西岐最坚不可摧的中流砥柱。"
     },
     "mythicNote": {
       "en": "Unlike many fallen heroes whose spirits are bound to the Investiture Roll, Yang Jian achieves ‘ascension in the flesh’ (Roushen Chengsheng), retaining his autonomy beyond the war.",
@@ -300,7 +300,7 @@
           "zhHans": "三尖两刃刀"
         },
         "desc": {
-          "en": "A monumental taotie-engraved bronze polearm built for sweeping duels against titans and deities.",
+          "en": "A monumental bronze-forged polearm built for sweeping duels against titans and immortal marshals.",
           "zhHant": "刻有饕餮青銅紋的長柄重兵，兼具刺擊與劈斬威勢。",
           "zhHans": "刻有饕餮青铜纹的长柄重兵，兼具刺击与劈斩威势。"
         }
@@ -332,9 +332,763 @@
     ]
   },
   {
+    "id": "yuanshi-tianzun",
+    "slug": "yuanshi-tianzun",
+    "order": 5,
+    "sealChar": "元",
+    "factionKey": "chanjiao",
+    "faction": {
+      "en": "Kunlun Chanjiao · Jade Void Palace",
+      "zhHant": "崑崙闡教 · 玉虛宮掌教",
+      "zhHans": "昆仑阐教 · 玉虚宫掌教"
+    },
+    "name": {
+      "en": "Yuanshi Tianzun",
+      "zhHant": "元始天尊",
+      "zhHans": "元始天尊"
+    },
+    "epithet": {
+      "en": "The Primeval Lord of Heaven · Architect of the Investiture",
+      "zhHant": "三清之首 · 玉虛闡教聖人",
+      "zhHans": "三清之首 · 玉虚阐教圣人"
+    },
+    "era": {
+      "en": "Mount Kunlun / Jade Void Palace",
+      "zhHant": "崑崙山玉虛宮",
+      "zhHans": "昆仑山玉虚宫"
+    },
+    "portrait": "/images/characters/yuanshi-tianzun.webp",
+    "summary": {
+      "en": "Supreme patriarch of Kunlun's Jade Void Palace who signs the Investiture Roll and dispatches Jiang Ziya after forty years of cultivation to shepherd the Shang-Zhou transition.",
+      "zhHant": "崑崙玉虛宮至高聖人，共議《封神榜》天命大局，親遣修道四十載的姜子牙下山執掌封神。",
+      "zhHans": "昆仑玉虚宫至高圣人，共议《封神榜》天命大局，亲遣修道四十载的姜子牙下山执掌封神。"
+    },
+    "biography": {
+      "en": "Throned above the clouds of Mount Kunlun inside Jade Void Palace, Yuanshi Tianzun is the primordial Daoist sage who oversees cosmic order and the Chanjiao (Elucidation Sect). When the Celestial Court requires 365 divine stewards and the twelve Golden Immortals face an unavoidable karmic tribulation, he co-signs the Investiture Roll.\n\nDiscerning that aged Jiang Ziya possesses mortal stewardship rather than detached immortality, Yuanshi Tianzun bestows upon him the Investiture Roll and the God-Beating Whip—setting the entire dynastic war into motion.",
+      "zhHant": "居於崑崙萬仞雲海之上的玉虛宮，元始天尊乃道門三清之首、闡教掌教大聖人。當十二金仙紅塵殺劫將至、天庭三百六十五路正神缺位之時，他於碧遊、八景二宮共簽《封神榜》。\n\n洞察七十二歲門人姜子牙雖仙道難成、卻具人間王佐之才，遂親授封神榜與打神鞭，命其下山輔佐西岐明主，代天行道。",
+      "zhHans": "居于昆仑万仞云海之上的玉虚宫，元始天尊乃道门三清之首、阐教掌教大圣人。当十二金仙红尘杀劫将至、天庭三百六十五路正神缺位之时，他于碧游、八景二宫共签《封神榜》。\n\n洞察七十二岁门人姜子牙虽仙道难成、却具人间王佐之才，遂亲授封神榜与打神鞭，命其下山辅佐西岐明主，代天行道。"
+    },
+    "mythicNote": {
+      "en": "In Daoist cosmology, Yuanshi Tianzun embodies primordial celestial order (Tianming)—remaining serene and immovable while mortals and immortals enact fate below.",
+      "zhHant": "元始天尊象徵高懸於凡塵之上的天道秩序與法統權威，其手中的三寶玉如意是闡教至高聖物。",
+      "zhHans": "元始天尊象征高悬于凡尘之上的天道秩序与法统权威，其手中的三宝玉如意是阐教至高圣物。"
+    },
+    "quote": {
+      "en": "“The dynasty of Shang has exhausted its mandate. Descend, Ziya—and let Heaven’s ledger be fulfilled.”",
+      "zhHant": "「成湯氣數已盡，大周將興；子牙下山，代天封神。」",
+      "zhHans": "「成汤气数已尽，大周将兴；子牙下山，代天封神。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Three-Treasures Jade Ruyi (Sanbao Yuruyi)",
+          "zhHant": "三寶玉如意",
+          "zhHans": "三宝玉如意"
+        },
+        "desc": {
+          "en": "A luminous carved jade scepter symbolizing supreme authority over heaven, earth, and the Daoist canon.",
+          "zhHant": "玉虛宮至高聖器，一擊可定乾坤、震懾萬邪。",
+          "zhHans": "玉虚宫至高圣器，一击可定乾坤、震慑万邪。"
+        }
+      },
+      {
+        "name": {
+          "en": "Pangu Banner & Jade Void Mandate",
+          "zhHant": "盤古幡與玉虛法旨",
+          "zhHans": "盘古幡与玉虚法旨"
+        },
+        "desc": {
+          "en": "Primordial relics capable of cleaving chaos and commanding the Twelve Golden Immortals of Kunlun.",
+          "zhHant": "開天至寶，統領崑崙十二金仙與闡教門人。",
+          "zhHans": "开天至宝，统领昆仑十二金仙与阐教门人。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "taiyi-zhenren",
+    "slug": "taiyi-zhenren",
+    "order": 6,
+    "sealChar": "乙",
+    "factionKey": "chanjiao",
+    "faction": {
+      "en": "Kunlun Chanjiao · Twelve Golden Immortals",
+      "zhHant": "崑崙闡教 · 十二金仙",
+      "zhHans": "昆仑阐教 · 十二金仙"
+    },
+    "name": {
+      "en": "Taiyi Zhenren",
+      "zhHant": "太乙真人",
+      "zhHans": "太乙真人"
+    },
+    "epithet": {
+      "en": "Master of Golden Light Cavern · Forger of the Lotus Body",
+      "zhHant": "乾元山金光洞仙師 · 蓮花造身之主",
+      "zhHans": "乾元山金光洞仙师 · 莲花造身之主"
+    },
+    "era": {
+      "en": "Mount Qianyuan / Golden Light Cavern",
+      "zhHant": "乾元山金光洞",
+      "zhHans": "乾元山金光洞"
+    },
+    "portrait": "/images/characters/taiyi-zhenren.webp",
+    "summary": {
+      "en": "One of Kunlun’s Twelve Golden Immortals and mentor to Nezha, Taiyi Zhenren guides the Spirit Pearl’s incarnation and reforges his fallen disciple from sacred lotus petals.",
+      "zhHant": "崑崙十二金仙之一、哪吒恩師；奉玉虛法旨遣靈珠子降世，並於陳塘關劫後以五蓮池蓮花為哪吒重塑金身。",
+      "zhHans": "昆仑十二金仙之一、哪吒恩师；奉玉虚法旨遣灵珠子降世，并于陈塘关劫后以五莲池莲花为哪吒重塑金身。"
+    },
+    "biography": {
+      "en": "Dwelling within Golden Light Cavern atop Mount Qianyuan, Taiyi Zhenren is among the most resourceful and fiercely protective of Yuanshi Tianzun’s Twelve Golden Immortals. Knowing the Spirit Pearl is destined to lead Zhou’s vanguard, he sends it into Chentang Pass and equips young Nezha with the Universe Ring and Red Armillary Sash.\n\nWhen Nezha sacrifices his mortal flesh and Li Jing destroys his incense shrine, Taiyi Zhenren performs the miracle of the Five-Lotus Pond—forging an immortal Lotus Body and gifting the Fire-Tipped Spear and Wind-Fire Wheels.",
+      "zhHant": "道場設於乾元山金光洞的太乙真人，是元始天尊座下最護短、法寶最豐的十二金仙之一。奉法旨命靈珠子投胎陳塘關李府，並於哪吒初生即賜下乾坤圈與混天綾。\n\n在哪吒削骨還父、翠屏山行宮又遭李靖焚毀後，太乙真人取五蓮池仙蓮與金丹為愛徒重塑蓮花化身，更傳授火尖槍與風火輪，助其脫離凡胎宿命。",
+      "zhHans": "道场设于乾元山金光洞的太乙真人，是元始天尊座下最护短、法宝最丰的十二金仙之一。奉法旨命灵珠子投胎陈塘关李府，并于哪吒初生即赐下乾坤圈与混天绫。\n\n在哪吒削骨还父、翠屏山行宫又遭李靖焚毁后，太乙真人取五莲池仙莲与金丹为爱徒重塑莲花化身，更传授火尖枪与风火轮，助其脱离凡胎宿命。"
+    },
+    "mythicNote": {
+      "en": "In The Investiture, Taiyi Zhenren is rendered with austere jade-and-ivory Daoist elegance—balancing serene immortal gravity with unwavering devotion to his defiant disciple.",
+      "zhHant": "《新封神》中太乙真人以素白青玉道袍呈現清貴仙風，既代表玉虛仙師的沉穩氣度，亦是哪吒命運中最溫暖的庇護者。",
+      "zhHans": "《新封神》中太乙真人以素白青玉道袍呈现清贵仙风，既代表玉虚仙师的沉稳气度，亦是哪吒命运中最温暖的庇护者。"
+    },
+    "quote": {
+      "en": "“Mortal bones have repaid their debt. Rise from the lotus, my disciple—unbound by earth or sea.”",
+      "zhHant": "「凡骨既還，前塵已了；徒兒且入蓮心，自此不受凡俗所縛。」",
+      "zhHans": "「凡骨既还，前尘已了；徒儿且入莲心，自此不受凡俗所缚。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Nine-Dragon Divine Fire Hood (Jiulong Shenhuo Zhao)",
+          "zhHant": "九龍神火罩",
+          "zhHans": "九龙神火罩"
+        },
+        "desc": {
+          "en": "A bronze-inscribed celestial cage that summons nine blazing fire-dragons to incinerate enemy immortals.",
+          "zhHant": "金光洞鎮山法寶，罩內現九條火龍與三昧真火，威力驚人。",
+          "zhHans": "金光洞镇山法宝，罩内现九条火龙与三昧真火，威力惊人。"
+        }
+      },
+      {
+        "name": {
+          "en": "Horsehair Whisk & Five-Lotus Alchemy",
+          "zhHant": "玉虛拂塵與五蓮造身秘法",
+          "zhHans": "玉虚拂尘与五莲造身秘法"
+        },
+        "desc": {
+          "en": "Instruments of Daoist transformation capable of weaving an immortal vessel from pure lotus essence.",
+          "zhHant": "集仙蓮荷葉與金丹真火為一體的無上重塑神通。",
+          "zhHans": "集仙莲荷叶与金丹真火为一体的无上重塑神通。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "king-zhou",
+    "slug": "king-zhou",
+    "order": 7,
+    "sealChar": "紂",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Shang Dynasty · Monarch of Chaoge",
+      "zhHant": "殷商王室 · 朝歌天子",
+      "zhHans": "殷商王室 · 朝歌天子"
+    },
+    "name": {
+      "en": "King Zhou of Shang",
+      "zhHant": "殷商紂王",
+      "zhHans": "殷商纣王"
+    },
+    "epithet": {
+      "en": "Emperor Di Xin · The Last Sovereign of Bronze-Age Shang",
+      "zhHant": "商末帝辛 · 傾覆六百年天命之君",
+      "zhHans": "商末帝辛 · 倾覆六百年天命之君"
+    },
+    "era": {
+      "en": "Chaoge / Royal Palace & Deer Terrace",
+      "zhHant": "朝歌王宮 / 鹿臺",
+      "zhHans": "朝歌王宫 / 鹿台"
+    },
+    "portrait": "/images/characters/king-zhou.webp",
+    "summary": {
+      "en": "The towering, pride-blinded last monarch of the Shang Empire whose hubris breaks the covenant with Heaven, plunging Chaoge into Queen Daji's demonic shadow.",
+      "zhHant": "雄才自負卻迷失於權欲的殷商末代天子，寵信妲己、興建鹿臺、疏遠忠良，親手加速大商六百年江山崩毀。",
+      "zhHans": "雄才自负却迷失于权欲的殷商末代天子，宠信妲己、兴建鹿台、疏远忠良，亲手加速大商六百年江山崩毁。"
+    },
+    "biography": {
+      "en": "Born Di Xin, the final king of the six-century Shang Dynasty possesses formidable physical presence and imperial pride—yet his unchecked hubris shatters the sacred Mandate of Heaven. Enthralled by Queen Daji inside the gilded gloom of Chaoge, he turns deaf to seasoned ministers like Bi Gan.\n\nEven after witnessing Jiang Ziya expose the Jade Pipa Demoness with Daoist True Fire, King Zhou yields to Daji's whisperings and commands the construction of the extravagant Deer Terrace—driving righteous strategists and western lords alike toward inevitable rebellion.",
+      "zhHant": "殷商末代君王帝辛，本具威嚴雄姿與王霸氣度，卻因剛愎自用褻瀆神明，致使大商天命動搖。深陷妖后妲己的溫柔鄉後，沉溺酒池肉林，對亞相比干等股肱老臣的血淚直諫置若罔聞。\n\n即便親眼目睹姜子牙以三昧真火燒現玉石琵琶精原形，仍受妲己蠱惑下旨興建勞民傷財的鹿臺，終令天下人心盡歸西岐。",
+      "zhHans": "殷商末代君王帝辛，本具威严雄姿与王霸气度，却因刚愎自用亵渎神明，致使大商天命动摇。深陷妖后妲己的温柔乡后，沉溺酒池肉林，对亚相比干等股肱老臣的血泪直谏置若罔闻。\n\n即便亲眼目睹姜子牙以三昧真火烧现玉石琵琶精原形，仍受妲己蛊惑下旨兴建劳民伤财的鹿台，终令天下人心尽归西岐。"
+    },
+    "mythicNote": {
+      "en": "Clad in heavy cinnabar-and-obsidian imperial silk weighed down by ceremonial jade pendants, King Zhou represents the decaying grandeur of late Bronze-Age kingship.",
+      "zhHant": "玄黑暗紅王袍配以沉重玉組佩，勾勒出晚商王權既威嚴輝煌又步向腐朽滅亡的歷史悲劇感。",
+      "zhHans": "玄黑暗红王袍配以沉重玉组佩，勾勒出晚商王权既威严辉煌又步向腐朽灭亡的历史悲剧感。"
+    },
+    "quote": {
+      "en": "“I am the Son of Heaven in Chaoge. Neither gods nor omens shall dictate the limits of my throne.”",
+      "zhHant": "「朕乃大商天子，江山祭器皆在吾手，豈容卜卦老道妄議興亡？」",
+      "zhHans": "「朕乃大商天子，江山祭器皆在吾手，岂容卜卦老道妄议兴亡？」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Imperial Bronze Regalia & Jade Pendants",
+          "zhHant": "商王玄圭與宗廟禮玉",
+          "zhHans": "商王玄圭与宗庙礼玉"
+        },
+        "desc": {
+          "en": "Symbols of six centuries of Shang dynastic authority, slowly losing Heaven's favor.",
+          "zhHant": "象徵大商六百年王統的禮玉權杖，隨失德而漸失天命。",
+          "zhHans": "象征大商六百年王统的礼玉权杖，随失德而渐失天命。"
+        }
+      },
+      {
+        "name": {
+          "en": "The Deer Terrace (Lutai)",
+          "zhHant": "摘星鹿臺",
+          "zhHans": "摘星鹿台"
+        },
+        "desc": {
+          "en": "A monumental palace-treasury commissioned under Daji's sway that bleeds the empire dry.",
+          "zhHant": "耗盡天下民力所築之高臺，既是陷害姜子牙的殺局，亦是殷商終局的墓碑。",
+          "zhHans": "耗尽天下民力所筑之高台，既是陷害姜子牙的杀局，亦是殷商终局的墓碑。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "daji",
+    "slug": "daji",
+    "order": 8,
+    "sealChar": "妲",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Shang Court · Xuanyuan Tomb Demoness",
+      "zhHant": "殷商後宮 · 軒轅墳九尾狐妖",
+      "zhHans": "殷商后宫 · 轩辕坟九尾狐妖"
+    },
+    "name": {
+      "en": "Queen Daji",
+      "zhHant": "蘇妲己",
+      "zhHans": "苏妲己"
+    },
+    "epithet": {
+      "en": "The Demon Queen of Chaoge · Nine-Tailed Fox Spirit",
+      "zhHant": "朝歌妖后 · 千年狐妖附身",
+      "zhHans": "朝歌妖后 · 千年狐妖附身"
+    },
+    "era": {
+      "en": "Chaoge Royal Palace / Star-Plucking Tower",
+      "zhHant": "朝歌王宮 / 摘星樓",
+      "zhHans": "朝歌王宫 / 摘星楼"
+    },
+    "portrait": "/images/characters/daji.webp",
+    "summary": {
+      "en": "Possessed by the millennium-old fox spirit of Xuanyuan Tomb, Queen Daji manipulates King Zhou from within the palace, springs the Deer Terrace trap on Jiang Ziya, and seals a dark pact with Shen Gongbao.",
+      "zhHant": "軒轅墳千年狐妖入宮惑主，在朝歌深宮運籌陰謀，因琵琶精遭燒毀而設鹿臺殺局追殺姜子牙，後與申公豹結盟反攻西岐。",
+      "zhHans": "轩辕坟千年狐妖入宫惑主，在朝歌深宫运筹阴谋，因琵琶精遭烧毁而设鹿台杀局追杀姜子牙，后与申公豹结盟反攻西岐。"
+    },
+    "biography": {
+      "en": "Outwardly the poised, crimson-robed consort of King Zhou, Daji is the mortal vessel of the ancient Nine-Tailed Fox Spirit summoned to accelerate the collapse of the Shang Empire. Inside the candlelit halls of Chaoge, she bends imperial decrees to her will—silencing loyal ministers and ushering her fellow Xuanyuan Tomb demons into the palace.\n\nEnraged when Jiang Ziya incinerates her sworn sister the Jade Pipa Demoness with Daoist True Fire, Daji orchestrates the Deer Terrace trap—and later welcomes rogue immortal Shen Gongbao into Chaoge to unleash a full supernatural war upon West Qi.",
+      "zhHant": "表面端莊雍容、身著玄紅商宮禮服的蘇妲己，實為奉招妖幡入宮的軒轅墳千年狐妖。於朝歌深宮步步掌控紂王心智，排除忠良、引同族妖魅入宮享樂。\n\n親眼見證義妹玉石琵琶精被姜子牙三昧真火燒現原形後，妲己恨意滔天，既設鹿臺死局迫害姜子牙，更於 EP14 與背離崑崙的申公豹結成暗盟，掀起席捲西岐的妖仙大戰。",
+      "zhHans": "表面端庄雍容、身着玄红商宫礼服的苏妲己，实为奉招妖幡入宫的轩辕坟千年狐妖。于朝歌深宫步步掌控纣王心智，排除忠良、引同族妖魅入宫享乐。\n\n亲眼见证义妹玉石琵琶精被姜子牙三昧真火烧现原形后，妲己恨意滔天，既设鹿台死局迫害姜子牙，更于 EP14 与背离昆仑的申公豹结成暗盟，掀起席卷西岐的妖仙大战。"
+    },
+    "mythicNote": {
+      "en": "Rather than flashy fantasy cliches, The Investiture portrays Daji with chilling late-Shang aristocratic poise—making her palace schemes all the more unsettling.",
+      "zhHant": "《新封神》摒棄浮誇妖媚造型，以冷豔沉靜的晚商貴妃禮裝與克制神態，營造深不可測的致命壓迫感。",
+      "zhHans": "《新封神》摒弃浮夸妖媚造型，以冷艳沉静的晚商贵妃礼装与克制神态，营造深不可测的致命压迫感。"
+    },
+    "quote": {
+      "en": "“True fire may burn one sister to stone—but I will burn the entire House of Zhou in return.”",
+      "zhHant": "「三昧真火能焚我義妹原形，本宮便要整個西岐為她陪葬。」",
+      "zhHans": "「三昧真火能焚我义妹原形，本宫便要整个西岐为她陪葬。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Xuanyuan Bewitchment & Palace Shadow Network",
+          "zhHant": "軒轅魅術與深宮權謀",
+          "zhHans": "轩辕魅术与深宫权谋"
+        },
+        "desc": {
+          "en": "Subtle supernatural enchantment combined with ruthless court intrigue that commands the Shang throne.",
+          "zhHant": "操控帝王意志與後宮妖族的無形羅網，令朝歌上下聞風喪膽。",
+          "zhHans": "操控帝王意志与后宫妖族的无形罗网，令朝歌上下闻风丧胆。"
+        }
+      },
+      {
+        "name": {
+          "en": "Dark Pact of Chaoge",
+          "zhHant": "朝歌妖仙暗盟",
+          "zhHans": "朝歌妖仙暗盟"
+        },
+        "desc": {
+          "en": "Her alliance with Shen Gongbao linking the Shang court to rogue immortals across the Four Seas.",
+          "zhHant": "聯合申公豹廣邀截教與四海強敵進犯西岐的黑暗同盟。",
+          "zhHans": "联合申公豹广邀截教与四海强敌进犯西岐的黑暗同盟。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shen-gongbao",
+    "slug": "shen-gongbao",
+    "order": 9,
+    "sealChar": "豹",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Renegade Kunlun Immortal · Ally of Shang",
+      "zhHant": "背離崑崙 · 殷商國師暗盟",
+      "zhHans": "背离昆仑 · 殷商国师暗盟"
+    },
+    "name": {
+      "en": "Shen Gongbao",
+      "zhHant": "申公豹",
+      "zhHans": "申公豹"
+    },
+    "epithet": {
+      "en": "The Envious Whisperer · Architect of the Immortal Escalation",
+      "zhHant": "崑崙叛徒 · 廣邀諸仙伐周之策士",
+      "zhHans": "昆仑叛徒 · 广邀诸仙伐周之策士"
+    },
+    "era": {
+      "en": "Kunlun / Chaoge / Four Seas",
+      "zhHant": "崑崙山 / 朝歌 / 四海名山",
+      "zhHans": "昆仑山 / 朝歌 / 四海名山"
+    },
+    "portrait": "/images/characters/shen-gongbao.webp",
+    "summary": {
+      "en": "Consumed by resentment when Yuanshi Tianzun entrusts the Investiture Roll to Jiang Ziya, Shen Gongbao defects to Chaoge, allies with Daji, and recruits formidable immortals against West Qi.",
+      "zhHant": "因不甘元始天尊將《封神榜》交予姜子牙而心生怨恨，背離崑崙投身朝歌聯手妲己，遍訪名山截教強敵阻擊西岐。",
+      "zhHans": "因不甘元始天尊将《封神榜》交予姜子牙而心生怨恨，背离昆仑投身朝歌联手妲己，遍访名山截教强敌阻击西岐。"
+    },
+    "biography": {
+      "en": "Once a fellow disciple beside Jiang Ziya in Jade Void Palace, Shen Gongbao possesses keen arcane talent and boundless ambition—yet his heart curdles with envy when Yuanshi Tianzun passes him over to hand the Investiture Roll to his elder brother.\n\nVowing to turn West Qi into a graveyard of rivers and blood, Shen Gongbao descends in dark obsidian robes to strike a pact with Queen Daji in EP14. Leveraging his vast web of ties across the Jie Sect and distant island sages—such as Wang Mo of Nine-Dragon Island—he transforms a dynastic revolt into a cataclysmic war of immortals.",
+      "zhHant": "曾與姜子牙同在崑崙玉虛宮修行，才智機變卻心胸狹隘。得知元始天尊竟將《封神榜》交予年邁木訥的師兄姜子牙，申公豹妒火中燒，誓要令西岐化為血海。\n\n一襲深墨玄袍步入朝歌，他於 EP14 與妲己結盟，憑藉三寸不爛之舌廣邀截教與海外強者（如九龍島四聖王魔等）出山助紂，令封神大劫全面升級。",
+      "zhHans": "曾与姜子牙同在昆仑玉虚宫修行，才智机变却心胸狭隘。得知元始天尊竟将《封神榜》交予年迈木讷的师兄姜子牙，申公豹妒火中烧，誓要令西岐化为血海。\n\n一袭深墨玄袍步入朝歌，他于 EP14 与妲己结盟，凭借三寸不烂之舌广邀截教与海外强者（如九龙岛四圣王魔等）出山助纣，令封神大劫全面升级。"
+    },
+    "mythicNote": {
+      "en": "Shen Gongbao’s famous catchphrase—“Fellow Daoist, please stay!” (Daoyou qing liubu)—is the ominous turning point that draws countless neutral immortals onto the Investiture Roll.",
+      "zhHant": "一句「道友請留步」，是封神宇宙中最具宿命感的催命符——申公豹既是姜子牙一生的宿敵，也是推動封神殺劫的關鍵棋手。",
+      "zhHans": "一句「道友请留步」，是封神宇宙中最具宿命感的催命符——申公豹既是姜子牙一生的宿敌，也是推动封神杀劫的关键棋手。"
+    },
+    "quote": {
+      "en": "“Fellow Daoist, please stay a moment—Heaven’s decree is not written in stone while I still breathe.”",
+      "zhHant": "「道友請留步——姜子牙執榜又如何？這盤天下大棋，方才開局。」",
+      "zhHans": "「道友请留步——姜子牙执榜又如何？这盘天下大棋，方才开局。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Thunder-Opening Pearl (Kaishan / Leigong Zhu)",
+          "zhHant": "開天雷珠與左道異術",
+          "zhHans": "开天雷珠与左道异术"
+        },
+        "desc": {
+          "en": "Unorthodox Kunlun arcane arts and silver-tongued persuasion capable of swaying immortal sects.",
+          "zhHant": "詭譎多變的旁門神通，輔以縱橫四海的遊說之術。",
+          "zhHans": "诡谲多变的旁门神通，辅以纵横四海的游说之术。"
+        }
+      },
+      {
+        "name": {
+          "en": "Network of the Four Seas & Nine-Dragon Island",
+          "zhHant": "截教與海外仙盟人脈",
+          "zhHans": "截教与海外仙盟人脉"
+        },
+        "desc": {
+          "en": "Summons formidable external champions like Wang Mo to shatter Zhou's defenses.",
+          "zhHant": "能調動九龍島四聖等上古巨將親赴西岐的龐大暗網。",
+          "zhHans": "能调动九龙岛四圣等上古巨将亲赴西岐的庞大暗网。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jade-pipa-demon",
+    "slug": "jade-pipa-demon",
+    "order": 10,
+    "sealChar": "琵",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Xuanyuan Tomb · Shang Palace Infiltrator",
+      "zhHant": "軒轅墳三妖 · 朝歌玉石琵琶精",
+      "zhHans": "轩辕坟三妖 · 朝歌玉石琵琶精"
+    },
+    "name": {
+      "en": "Jade Pipa Demoness",
+      "zhHant": "玉石琵琶精",
+      "zhHans": "玉石琵琶精"
+    },
+    "epithet": {
+      "en": "The Palace Infiltrator · Untouched by Mortal Fire",
+      "zhHant": "妖現朝歌 · 凡火不侵之千年古器精魅",
+      "zhHans": "妖现朝歌 · 凡火不侵之千年古器精魅"
+    },
+    "era": {
+      "en": "Chaoge Southern Gate / Royal Court",
+      "zhHant": "朝歌南門 / 午門試妖",
+      "zhHans": "朝歌南门 / 午门试妖"
+    },
+    "portrait": "/images/characters/jade-pipa-demon.webp",
+    "summary": {
+      "en": "One of the Three Demons of Xuanyuan Tomb who enters Chaoge disguised as a noblewoman, exposed in EP08–EP09 when Jiang Ziya's Samadhi True Fire strips away her human illusion.",
+      "zhHant": "軒轅墳三妖之一、妲己義妹；化作端莊婦女潛入朝歌，於 EP08–EP09 遭姜子牙識破脈象並以三昧真火燒出玉石琵琶原形。",
+      "zhHans": "轩辕坟三妖之一、妲己义妹；化作端庄妇女潜入朝歌，于 EP08–EP09 遭姜子牙识破脉象并以三昧真火烧出玉石琵琶原形。"
+    },
+    "biography": {
+      "en": "Born from an ancient jade lute that absorbed a millennium of lunar essence inside Xuanyuan Tomb, the Jade Pipa Demoness slips into Chaoge disguised as a poised noblewoman to join her sworn sister Queen Daji inside the royal palace.\n\nStopping at Jiang Ziya's humble divination stall in EP08, her icy non-human pulse gives her away. Mortal wood fires cannot scar her enchanted form—until Jiang Ziya ignites Kunlun's Samadhi True Fire before King Zhou in EP09, shattering her disguise into a cracked jade pipa and igniting Daji's blood feud against West Qi.",
+      "zhHant": "原為軒轅墳中採天地靈氣修煉千年的玉石古琵琶，與九尾狐妲己義結金蘭。奉喚進宮途中偽裝成端莊貴婦途經朝歌南門，意欲戲弄算命老道姜子牙。\n\n不料反被姜子牙把脈識破陰寒妖氣（EP08）。午門試火之際凡火難傷其分毫，直至姜子牙施展玉虛三昧真火方燒出玉石琵琶本體（EP09），後被妲己收於摘星樓吸收月華圖謀復生（EP13）。",
+      "zhHans": "原为轩辕坟中采天地灵气修炼千年的玉石古琵琶，与九尾狐妲己义结金兰。奉唤进宫途中伪装成端庄贵妇途经朝歌南门，意欲戏弄算命老道姜子牙。\n\n不料反被姜子牙把脉识破阴寒妖气（EP08）。午门试火之际凡火难伤其分毫，直至姜子牙施展玉虚三昧真火方烧出玉石琵琶本体（EP09），后被妲己收于摘星楼吸收月华图谋复生（EP13）。"
+    },
+    "mythicNote": {
+      "en": "Her burning in EP09 is the catalytic spark of the Chaoge political crisis—directly prompting Daji's Deer Terrace trap (EP10) and her eventual reborn demonic return in EP13.",
+      "zhHant": "「火燒玉石琵琶精」是姜子牙與妲己徹底撕破臉的轉折點，直接引發鹿臺死局（EP10）與後續妖邪復生夜襲西岐（EP13）。",
+      "zhHans": "「火烧玉石琵琶精」是姜子牙与妲己彻底撕破脸的转折点，直接引发鹿台死局（EP10）与后续妖邪复生夜袭西岐（EP13）。"
+    },
+    "quote": {
+      "en": "“Mortal embers cannot touch millennium jade—yet Kunlun’s flame remembers what I truly am.”",
+      "zhHant": "「凡俗柴火豈能傷我千年玉魄？唯那玉虛真火，照盡虛妄。」",
+      "zhHans": "「凡俗柴火岂能伤我千年玉魄？唯那玉虚真火，照尽虚妄。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Millennium Jade Pipa True Form",
+          "zhHant": "千年玉石琵琶本體",
+          "zhHans": "千年玉石琵琶本体"
+        },
+        "desc": {
+          "en": "An ancient spirit-infused stone-jade instrument impervious to mortal fire and capable of drawing lunar essence.",
+          "zhHant": "刀槍不入、凡火不侵之妖器真身，於月華下可重聚妖靈。",
+          "zhHans": "刀枪不入、凡火不侵之妖器真身，于月华下可重聚妖灵。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bi-gan",
+    "slug": "bi-gan",
+    "order": 11,
+    "sealChar": "干",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Shang Dynasty · Loyal Royal Uncle & Chancellor",
+      "zhHant": "殷商宗室 · 亞相忠臣",
+      "zhHans": "殷商宗室 · 亚相忠臣"
+    },
+    "name": {
+      "en": "Bi Gan",
+      "zhHant": "比干",
+      "zhHans": "比干"
+    },
+    "epithet": {
+      "en": "The Seven-Aperture Heart · Last Pillar of Shang Conscience",
+      "zhHant": "七竅玲瓏心 · 大商最後忠骨",
+      "zhHans": "七窍玲珑心 · 大商最后忠骨"
+    },
+    "era": {
+      "en": "Chaoge Imperial Court",
+      "zhHant": "朝歌王庭",
+      "zhHans": "朝歌王庭"
+    },
+    "portrait": "/images/characters/bi-gan.webp",
+    "summary": {
+      "en": "Royal uncle and incorruptible Chancellor of the Shang Empire who witnesses Jiang Ziya’s True Fire in Chaoge and stands against Daji’s cruelty at the cost of his own life.",
+      "zhHant": "殷商王叔、官居亞相的孤直忠臣，於朝歌見證姜子牙真火照妖與鹿臺弊政，明知大廈將傾仍以死直諫。",
+      "zhHans": "殷商王叔、官居亚相的孤直忠臣，于朝歌见证姜子牙真火照妖与鹿台弊政，明知大厦将倾仍以死直谏。"
+    },
+    "biography": {
+      "en": "Uncle to King Zhou and Chancellor (Yaxiang) of the Shang court, Bi Gan embodies the last incorruptible conscience inside Chaoge. Clad in dark bronze-trimmed court robes, he watches in quiet grief as ancestral rituals decay under Queen Daji's influence.\n\nWhen Jiang Ziya unveils the palace demon in EP09 and warns against the ruinous Deer Terrace in EP10, Bi Gan recognizes the sage's righteousness—yet chooses to stay beside the failing Shang throne to speak truth to tyranny, sealing his tragic place in history.",
+      "zhHant": "身為紂王皇叔與朝歌亞相，比干是大商王庭內最後一根尚未折斷的忠義脊梁。眼見商王沉淪妖惑、忠良接連遭戮，他仍恪守宗廟古訓，於朝堂之上屢屢犯顏直諫。\n\n在朝歌親歷姜子牙火燒琵琶精（EP09）與棄官水遁（EP10）後，比干深知成湯氣數危如累卵，卻寧折不彎，終以「七竅玲瓏心」成就千古忠魂。",
+      "zhHans": "身为纣王皇叔与朝歌亚相，比干是大商王庭内最后一根尚未折断的忠义脊梁。眼见商王沉沦妖惑、忠良接连遭戮，他仍恪守宗庙古训，于朝堂之上屡屡犯颜直谏。\n\n在朝歌亲历姜子牙火烧琵琶精（EP09）与弃官水遁（EP10）后，比干深知成汤气数危如累卵，却宁折不弯，终以「七窍玲珑心」成就千古忠魂。"
+    },
+    "mythicNote": {
+      "en": "Bi Gan is a genuine historical figure of the late Shang Dynasty recorded in the Shangshu and Shiji, revered for three millennia as the archetype of fearless ministerial integrity.",
+      "zhHant": "比干為信史記載之晚商忠臣，在《尚書》《史記》與《封神演義》中皆象徵明知不可為而為之的孤忠氣節。",
+      "zhHans": "比干为信史记载之晚商忠臣，在《尚书》《史记》与《封神演义》中皆象征明知不可为而为之的孤忠气节。"
+    },
+    "quote": {
+      "en": "“A minister may lose his head before the throne, yet never surrender the truth of the ancestral temple.”",
+      "zhHant": "「人臣進諫，寧碎首於玉階之前，豈可坐視大商宗廟傾覆？」",
+      "zhHans": "「人臣进谏，宁碎首于玉阶之前，岂可坐视大商宗庙倾覆？」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Chancellor's Bronze Tablet & Seven-Aperture Heart",
+          "zhHant": "亞相笏板與七竅玲瓏心",
+          "zhHans": "亚相笏板与七窍玲珑心"
+        },
+        "desc": {
+          "en": "Emblems of unyielding loyalty and spiritual purity that haunt the conscience of Chaoge.",
+          "zhHant": "象徵不屈忠魂與清明聖心，後世奉為文曲星君。",
+          "zhHans": "象征不屈忠魂与清明圣心，后世奉为文曲星君。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lady-yin",
+    "slug": "lady-yin",
+    "order": 12,
+    "sealChar": "殷",
+    "factionKey": "zhou",
+    "faction": {
+      "en": "Chentang Pass · Mother of Nezha",
+      "zhHant": "陳塘關李府 · 哪吒之母",
+      "zhHans": "陈塘关李府 · 哪吒之母"
+    },
+    "name": {
+      "en": "Lady Yin",
+      "zhHant": "殷夫人",
+      "zhHans": "殷夫人"
+    },
+    "epithet": {
+      "en": "Keeper of the Secret Incense · Maternal Heart of Chentang Pass",
+      "zhHant": "翠屏山立祠慈母 · 陳塘關溫潤之光",
+      "zhHans": "翠屏山立祠慈母 · 陈塘关温润之光"
+    },
+    "era": {
+      "en": "Chentang Pass / Mount Cuiping",
+      "zhHant": "陳塘關 / 翠屏山",
+      "zhHans": "陈塘关 / 翠屏山"
+    },
+    "portrait": "/images/characters/lady-yin.webp",
+    "summary": {
+      "en": "Devoted mother of Nezha at Chentang Pass who stands between rigid patriarchal duty and her son's survival, secretly building the Mount Cuiping incense shrine to bring him home.",
+      "zhHant": "陳塘關總兵李靖夫人、哪吒生母；在天條與父權夾縫中始終守護愛子，更冒險瞞夫於翠屏山建祠奉香，期盼哪吒魂歸人間。",
+      "zhHans": "陈塘关总兵李靖夫人、哪吒生母；在天条与父权夹缝中始终守护爱子，更冒险瞒夫于翠屏山建祠奉香，期盼哪吒魂归人间。"
+    },
+    "biography": {
+      "en": "Wife of Commander Li Jing and mother of Nezha, Lady Yin bears the heaviest emotional weight of the Chentang Pass tragedy across Episodes 01 through 06. After carrying the Spirit Pearl for three years, she defends her fiery son with fierce tenderness even as dragon storms gather above the walls.\n\nShattered when Nezha tears his own flesh and bone to spare the city, she answers his midnight plea in Episode 04 by secretly constructing a quiet incense shrine atop Mount Cuiping—only to watch in heartbreak when Li Jing reduces that final sanctuary to ashes.",
+      "zhHant": "陳塘關總兵李靖之妻、哪吒生母，是 EP01–EP06「哪吒覺醒篇」中最動人的情感支點。懷胎三年六月誕下異象靈珠，縱遭四海逼宮，她仍竭力在嚴父與叛逆愛子間奔走護持。\n\n目睹哪吒削骨還父後悲痛欲絕；EP04 感應愛子託夢，毅然違背夫命暗中於翠屏山建行宮供奉香火，直至 EP06 李靖怒焚金身，母子凡緣化作無盡滄桑。",
+      "zhHans": "陈塘关总兵李靖之妻、哪吒生母，是 EP01–EP06「哪吒觉醒篇」中最动人的情感支点。怀胎三年六月诞下异象灵珠，纵遭四海逼宫，她仍竭力在严父与叛逆爱子间奔走护持。\n\n目睹哪吒削骨还父后悲痛欲绝；EP04 感应爱子托梦，毅然违背夫命暗中于翠屏山建行宫供奉香火，直至 EP06 李靖怒焚金身，母子凡缘化作无尽沧桑。"
+    },
+    "mythicNote": {
+      "en": "Dressed in warm cinnabar-ochre late-Shang silk robes, Lady Yin provides the human warmth that grounds the brutal bronze-age tragedy of Nezha's Awakening.",
+      "zhHant": "一襲暗朱砂暖色商代襦裙，使殷夫人成為玄黑冷峻的陳塘關風雲中唯一的人性暖色與母愛象徵。",
+      "zhHans": "一袭暗朱砂暖色商代襦裙，使殷夫人成为玄黑冷峻的陈塘关风云中唯一的人性暖色与母爱象征。"
+    },
+    "quote": {
+      "en": "“Even if Heaven and your father cast you out, a mother will light incense in the dark until you return.”",
+      "zhHant": "「縱使天條不容、你父絕情，娘也在翠屏山暗處為你守這三年香火。」",
+      "zhHans": "「纵使天条不容、你父绝情，娘也在翠屏山暗处为你守这三年香火。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "The Cuiping Incense Offering",
+          "zhHant": "翠屏山香火供奉",
+          "zhHans": "翠屏山香火供奉"
+        },
+        "desc": {
+          "en": "A mother's secret devotion that sustains Nezha's wandering spirit before his lotus rebirth.",
+          "zhHant": "支撐哪吒孤魂度過幽冥寒夜的慈母願力與香火之光。",
+          "zhHans": "支撑哪吒孤魂度过幽冥寒夜的慈母愿力与香火之光。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wu-ji",
+    "slug": "wu-ji",
+    "order": 13,
+    "sealChar": "吉",
+    "factionKey": "zhou",
+    "faction": {
+      "en": "House of Zhou · Disciple of Jiang Ziya",
+      "zhHant": "西岐大周 · 姜子牙門下首徒",
+      "zhHans": "西岐大周 · 姜子牙门下首徒"
+    },
+    "name": {
+      "en": "Wu Ji",
+      "zhHant": "武吉",
+      "zhHans": "武吉"
+    },
+    "epithet": {
+      "en": "The Woodcutter of West Qi · Herald of the Flying Bear",
+      "zhHant": "西岐樵夫 · 磻溪引路先鋒",
+      "zhHans": "西岐樵夫 · 磻溪引路先锋"
+    },
+    "era": {
+      "en": "West Qi / Panxi Stream",
+      "zhHant": "西岐 / 磻溪",
+      "zhHans": "西岐 / 磻溪"
+    },
+    "portrait": "/images/characters/wu-ji.webp",
+    "summary": {
+      "en": "An honest woodcutter of West Qi whose fated doom is averted by Jiang Ziya’s star-veiling ritual at Panxi—becoming his loyal disciple and guiding Ji Chang to the straight hook.",
+      "zhHant": "西岐憨厚孝順的樵夫，因誤傷人命逢死劫，得姜子牙於磻溪施掩星之法搭救並拜為師尊，成為引領姬昌訪賢的關鍵人物。",
+      "zhHans": "西岐憨厚孝顺的樵夫，因误伤人命逢死劫，得姜子牙于磻溪施掩星之法搭救并拜为师尊，成为引领姬昌访贤的关键人物。"
+    },
+    "biography": {
+      "en": "A humble, filial woodcutter supporting his aged mother outside West Qi, Wu Ji first mocks the gray-haired stranger dangling a straight iron needle above Panxi Stream in Episode 11. When Jiang Ziya's ominous prophecy of an accidental manslaughter comes true, Wu Ji seeks his mercy in desperation.\n\nSaved by Jiang Ziya's arcane star-veiling rite, Wu Ji becomes his devoted first disciple—and it is his carefree fisherman's ballad along the road that leads Ji Chang straight to Panxi in Episode 12, launching the rise of Zhou.",
+      "zhHant": "原為西岐城外砍柴養母的布衣樵夫，EP11 初見磻溪直鉤垂釣的姜子牙時曾笑其癡愚，卻因誤觸人命官司應驗卦象而走投無路。\n\n蒙姜子牙施展先天掩星術化解死劫後，武吉感念大恩拜入師門，並於 EP12 唱漁歌引西伯侯姬昌親赴磻溪，日後更隨軍征戰成為大周開國名將。",
+      "zhHans": "原为西岐城外砍柴养母的布衣樵夫，EP11 初见磻溪直钩垂钓的姜子牙时曾笑其痴愚，却因误触人命官司应验卦象而走投无路。\n\n蒙姜子牙施展先天掩星术化解死劫后，武吉感念大恩拜入师门，并于 EP12 唱渔歌引西伯侯姬昌亲赴磻溪，日后更随军征战成为大周开国名将。"
+    },
+    "mythicNote": {
+      "en": "Wu Ji represents the ordinary commoner of West Qi—showing how Ji Chang's humane rule and Jiang Ziya's Daoist mercy elevate humble folk into heroes of a new age.",
+      "zhHant": "粗布短打的武吉是商周底層蒼生的縮影，見證了西岐仁政與姜子牙濟世之道如何讓凡人化為開國良將。",
+      "zhHans": "粗布短打的武吉是商周底层苍生的缩影，见证了西岐仁政与姜子牙济世之道如何让凡人化为开国良将。"
+    },
+    "quote": {
+      "en": "“I mocked a hook without a barb—until that fisherman veiled the stars and gave me a second life.”",
+      "zhHant": "「昔日笑師父直鉤無餌，方知一念掩星，能改凡人死生。」",
+      "zhHans": "「昔日笑师父直钩无饵，方知一念掩星，能改凡人死生。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Woodcutter's Axe & Zhou Military Spear",
+          "zhHant": "樵夫柴斧與西岐軍戈",
+          "zhHans": "樵夫柴斧与西岐军戈"
+        },
+        "desc": {
+          "en": "From humble mountain tools to battlefield command under Prime Minister Jiang Ziya.",
+          "zhHant": "自山野柴斧蛻變為追隨姜子牙伐紂的武將兵刃。",
+          "zhHans": "自山野柴斧蜕变为追随姜子牙伐纣的武将兵刃。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "song-yiren",
+    "slug": "song-yiren",
+    "order": 14,
+    "sealChar": "宋",
+    "factionKey": "zhou",
+    "faction": {
+      "en": "Mortal Realm · Sworn Brother of Jiang Ziya",
+      "zhHant": "朝歌豪紳 · 姜子牙義兄",
+      "zhHans": "朝歌豪绅 · 姜子牙义兄"
+    },
+    "name": {
+      "en": "Song Yiren",
+      "zhHant": "宋異人",
+      "zhHans": "宋异人"
+    },
+    "epithet": {
+      "en": "The Steadfast Patron of Song Estate · Friend Across Forty Years",
+      "zhHant": "宋家莊義主 · 四十載不改故交情",
+      "zhHans": "宋家庄义主 · 四十载不改故交情"
+    },
+    "era": {
+      "en": "Song Estate / Chaoge Outskirts",
+      "zhHant": "朝歌城外宋家莊",
+      "zhHans": "朝歌城外宋家庄"
+    },
+    "portrait": "/images/characters/song-yiren.webp",
+    "summary": {
+      "en": "A generous landowner outside Chaoge who welcomes seventy-two-year-old Jiang Ziya upon his descent from Kunlun, sheltering him and opening the door to his fateful divination stall.",
+      "zhHant": "朝歌城外重情重義的富戶長者，在姜子牙修道四十載下山舉目無親之際傾力收留，為其開啟入世命運的第一扇門。",
+      "zhHans": "朝歌城外重情重义的富户长者，在姜子牙修道四十载下山举目无亲之际倾力收留，为其开启入世命运的第一扇门。"
+    },
+    "biography": {
+      "en": "When seventy-two-year-old Jiang Ziya descends from Mount Kunlun after forty years away from the mortal world, he arrives in Chaoge penniless and forgotten—except by one man. Song Yiren, his sworn brother from youth, opens the gates of Song Estate without hesitation.\n\nOffering shelter, friendship, and unwavering faith even when Jiang Ziya fails at humble trades, Song Yiren helps him establish the Southern Gate divination stall in Episode 08—inadvertently setting the stage for the confrontation with the Jade Pipa Demoness.",
+      "zhHant": "當七十二歲的姜子牙辭別崑崙玉虛宮重返紅塵、身無長物之時，唯有少年結義的故交宋異人張開雙臂迎接，將其迎入朝歌城外宋家莊安頓。\n\n無論姜子牙賣麵失利抑或設攤占卜，宋異人始終傾囊相助、敬重如初，正是他的慷慨扶持，促成了 EP08 朝歌南門識破琵琶精的歷史轉折。",
+      "zhHans": "当七十二岁的姜子牙辞别昆仑玉虚宫重返红尘、身无长物之时，唯有少年结义的故交宋异人张开双臂迎接，将其迎入朝歌城外宋家庄安顿。\n\n无论姜子牙卖面失利抑或设摊占卜，宋异人始终倾囊相助、敬重如初，正是他的慷慨扶持，促成了 EP08 朝歌南门识破琵琶精的历史转折。"
+    },
+    "mythicNote": {
+      "en": "Song Yiren embodies quiet mortal loyalty—the earthly anchor that connects Jiang Ziya's forty years on Kunlun to the lived realities of ordinary Shang subjects.",
+      "zhHant": "宋異人代表亂世中最樸實深厚的民間義氣，是姜子牙從「山中道士」走向「人間丞相」的第一位引路貴人。",
+      "zhHans": "宋异人代表乱世中最朴实深厚的民间义气，是姜子牙从「山中道士」走向「人间丞相」的第一位引路贵人。"
+    },
+    "quote": {
+      "en": "“Forty years on a mountain cannot erase a sworn bond—so long as Song Estate stands, you have a hearth.”",
+      "zhHant": "「崑崙一別四十載，結義之情未嘗稍減；宋家莊一日尚存，便是賢弟安身之處。」",
+      "zhHans": "「昆仑一别四十载，结义之情未尝稍减；宋家庄一日尚存，便是贤弟安身之处。」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Hospitality of Song Estate",
+          "zhHant": "宋家莊義舉與南門卜肆",
+          "zhHans": "宋家庄义举与南门卜肆"
+        },
+        "desc": {
+          "en": "The worldly refuge that enables Jiang Ziya's entry into Chaoge's fate.",
+          "zhHant": "庇護姜子牙初入朝歌、開啟算命照妖之局的溫暖後盾。",
+          "zhHans": "庇护姜子牙初入朝歌、开启算命照妖之局的温暖后盾。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wang-mo",
+    "slug": "wang-mo",
+    "order": 15,
+    "sealChar": "魔",
+    "factionKey": "shang",
+    "faction": {
+      "en": "Jie Sect · Chief of the Four Sages of Nine-Dragon Island",
+      "zhHant": "九龍島四聖首領 · 截教巨將",
+      "zhHans": "九龙岛四圣首领 · 截教巨将"
+    },
+    "name": {
+      "en": "Wang Mo",
+      "zhHant": "王魔",
+      "zhHans": "王魔"
+    },
+    "epithet": {
+      "en": "Iron-Armored Lord of Nine-Dragon Island · Wielder of the Sky-Splitting Orb",
+      "zhHant": "九龍島四聖之首 · 開天珠威壓西岐",
+      "zhHans": "九龙岛四圣之首 · 开天珠威压西岐"
+    },
+    "era": {
+      "en": "Nine-Dragon Island / Siege of West Qi",
+      "zhHant": "九龍島 / 西岐岐山會戰",
+      "zhHans": "九龙岛 / 西岐岐山会战"
+    },
+    "portrait": "/images/characters/wang-mo.webp",
+    "summary": {
+      "en": "Towering bronze-armored leader of the Four Sages of Nine-Dragon Island summoned by Shen Gongbao and Chaoge, riding the mythic beast Bi'an and wielding the devastating Sky-Splitting Orb against West Qi.",
+      "zhHant": "應朝歌與申公豹之邀出山的九龍島四聖首領，身披暗墨青銅重甲、騎上古異獸狴犴，手持開天珠硬撼姜子牙與楊戩。",
+      "zhHans": "应朝歌与申公豹之邀出山的九龙岛四圣首领，身披暗墨青铜重甲、骑上古异兽狴犴，手持开天珠硬撼姜子牙与杨戬。"
+    },
+    "biography": {
+      "en": "Hailing from the storm-swept reaches of Nine-Dragon Island, Wang Mo is the towering, bearded chief of the Four Island Sages—a formidable Jie Sect martial cultivator forged in dark obsidian-bronze lamellar armor. Recruited to crush the rising House of Zhou after Shen Gongbao joins Chaoge's dark alliance, Wang Mo descends upon West Qi astride the colossal tiger-dragon beast Bi'an.\n\nRefusing ornate illusions in favor of crushing physical dominance, he hurls the meteorite-bronze Sky-Splitting Orb against the walls of Qi—forcing Jiang Ziya, Yang Jian, and Nezha into their fiercest supernatural siege yet.",
+      "zhHant": "出自東海深處九龍島的截教巨將，為「九龍島四聖」（王魔、楊森、高友乾、李興霸）之首。濃髯虎目、身著厚重玄墨青銅鱗甲，應殷商與申公豹之邀踏雲馳援，騎乘上古凶獸狴犴壓境西岐。\n\n其作戰風格剛猛暴烈、純以實體神力碾壓，手中至寶「開天珠」雷火四濺，逼得姜子牙祭出打神鞭、楊戩揮三尖兩刃刀與哪吒混天綾聯手迎敵，正式揭開西岐血戰新篇章。",
+      "zhHans": "出自东海深处九龙岛的截教巨将，为「九龙岛四圣」（王魔、杨森、高友乾、李兴霸）之首。浓髯虎目、身着厚重玄墨青铜鳞甲，应殷商与申公豹之邀踏云驰援，骑乘上古凶兽狴犴压境西岐。\n\n其作战风格刚猛暴烈、纯以实体神力碾压，手中至宝「开天珠」雷火四溅，逼得姜子牙祭出打神鞭、杨戬挥三尖两刃刀与哪吒混天绫联手迎敌，正式揭开西岐血战新篇章。"
+    },
+    "mythicNote": {
+      "en": "Wang Mo spearheads the upcoming Four Sages of Nine-Dragon Island arc following Shen Gongbao's alliance in EP14, escalating the series into monumental bronze-age monster-and-deity warfare.",
+      "zhHant": "王魔是繼 EP14 申公豹聯手妲己後率先登場的重量級反派首領，以極致實體壓迫感領銜「四聖會子牙、冰凍岐山」高燃篇章。",
+      "zhHans": "王魔是继 EP14 申公豹联手妲己后率先登场的重量级反派首领，以极致实体压迫感领衔「四圣会子牙、冰冻岐山」高燃篇章。"
+    },
+    "quote": {
+      "en": "“West Qi dares challenge the Shang throne? Let the Sky-Splitting Orb measure the strength of your walls.”",
+      "zhHant": "「區區西岐也敢逆商稱兵？且看九龍島開天珠碎你岐山城石！」",
+      "zhHans": "「区区西岐也敢逆商称兵？且看九龙岛开天珠碎你岐山城石！」"
+    },
+    "artifacts": [
+      {
+        "name": {
+          "en": "Sky-Splitting Orb (Kaitian Zhu)",
+          "zhHant": "開天珠",
+          "zhHans": "开天珠"
+        },
+        "desc": {
+          "en": "A heavy meteorite-bronze celestial sphere engraved with Shang thunder grooves, capable of shattering fortifications and staggering immortals.",
+          "zhHant": "古銅隕鐵所鑄上古至寶，雷紋熾熱，砸落時山崩地裂。",
+          "zhHans": "古铜陨铁所铸上古至宝，雷纹炽热，砸落时山崩地裂。"
+        }
+      },
+      {
+        "name": {
+          "en": "Ancient Beast Bi'an (狴犴)",
+          "zhHant": "上古異獸狴犴",
+          "zhHans": "上古异兽狴犴"
+        },
+        "desc": {
+          "en": "A colossal tiger-dragon mount whose landing shatters stone terraces and scatters mortal cavalry.",
+          "zhHant": "龍生九子之一，虎首龍軀，踏雲落地石板盡碎，威懾周軍戰馬。",
+          "zhHans": "龙生九子之一，虎首龙躯，踏云落地石板尽碎，威慑周军战马。"
+        }
+      }
+    ]
+  },
+  {
     "id": "leizhenzi",
     "slug": "leizhenzi",
-    "order": 5,
+    "order": 16,
     "sealChar": "雷",
     "factionKey": "zhou",
     "faction": {
@@ -357,7 +1111,7 @@
       "zhHant": "燕山雷澤 / 西岐護主",
       "zhHans": "燕山雷泽 / 西岐护主"
     },
-    "portrait": "/images/char-leizhenzi.jpg",
+    "portrait": "/images/characters/leizhenzi.webp",
     "summary": {
       "en": "Discovered amid a violent thunderstorm at Swallow Mountain and adopted by Ji Chang, Leizhenzi awakens bronze wind-and-thunder wings to guard the House of Zhou.",
       "zhHant": "誕生於燕山驚雷之下、為姬昌收作百子，食終南山仙杏化生風雷雙翼，誓死護衛西岐大周。",

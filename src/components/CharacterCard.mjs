@@ -8,7 +8,7 @@ export function renderCharacterCard({ character, site, t, filterAttr = false }) 
   return `
 <article class="character-card"${filterMarkup}>
   <a class="character-portrait-wrap" href="${href}" aria-label="${escapeHtml(character.name.en)}">
-    <img src="${portrait}" alt="${escapeHtml(character.name.en)} — ${escapeHtml(character.epithet.en)}" loading="lazy" width="420" height="560" />
+    <img src="${portrait}" alt="${escapeHtml(character.name.en)} — ${escapeHtml(character.epithet.en)}" loading="lazy" width="640" height="800" />
     <span class="seal-stamp" aria-hidden="true">${escapeHtml(character.sealChar)}</span>
   </a>
   <div class="character-card-body">
