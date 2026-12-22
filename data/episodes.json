@@ -1185,5 +1185,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "ep15",
+    "slug": "ep15-lotus-immunity-yang-jian-awakens",
+    "episodeNumber": 15,
+    "code": "EP 15",
+    "type": "episode",
+    "featured": false,
+    "youtubeId": "FqVGHpZnvhc",
+    "isPlaceholderVideo": false,
+    "durationISO": "PT4M11S",
+    "durationDisplay": "04:11",
+    "uploadDate": "2026-12-19T12:00:00+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/FqVGHpZnvhc/maxresdefault.jpg",
+    "thumbnailFallback": "https://i.ytimg.com/vi/FqVGHpZnvhc/hqdefault.jpg",
+    "characterIds": [
+      "nezha",
+      "jiang-ziya",
+      "yang-jian",
+      "shen-gongbao",
+      "taiyi-zhenren",
+      "daji"
+    ],
+    "title": {
+      "en": "No Mortal Soul to Bind—A Lotus Warrior Shatters the Dark Sorcerer's Trap! | The Investiture",
+      "zhHant": "《新封神》EP15：無魂可拘 — 蓮花哪吒破鎖魂妖霧，楊戩玉泉山甦醒",
+      "zhHans": "《新封神》EP15：无魂可拘 — 莲花哪吒破锁魂妖雾，杨戬玉泉山苏醒"
+    },
+    "subtitle": {
+      "en": "Nezha claims the Vanguard Tally at Xiqi Gate, tears through Shen Gongbao's soul-binding black mist, and heralds Yang Jian's awakening at Mount Yuquan.",
+      "zhHant": "哪吒赴西岐領先鋒虎符，以不滅蓮身硬破申公豹岐山關鎖魂黑霧；夕陽映照玉泉山，銀甲楊戩攜哮天犬甦醒出世。",
+      "zhHans": "哪吒赴西岐领先锋虎符，以不灭莲身硬破申公豹岐山关锁魂黑雾；夕阳映照玉泉山，银甲杨戬携哮天犬苏醒出世。"
+    },
+    "summary": {
+      "en": "Watch The Investiture EP15: Sent by Taiyi Zhenren to claim Xiqi's Vanguard Tally, lotus-reborn Nezha proves immune to Shen Gongbao's soul-binding black mist at Mount Qi Pass—before silver-armored Yang Jian awakens on Mount Yuquan.",
+      "zhHant": "觀看《新封神》EP15：哪吒奉太乙真人之命下山領西岐先鋒虎符，直面申公豹於岐山關布下的鎖魂黑霧；無凡胎魂魄可拘的蓮花化身以混天綾破陣逼退強敵，片尾銀甲戰神楊戩於玉泉山夕陽下甦醒出世。",
+      "zhHans": "观看《新封神》EP15：哪吒奉太乙真人之命下山领西岐先锋虎符，直面申公豹于岐山关布下的锁魂黑雾；无凡胎魂魄可拘的莲花化身以混天绫破阵逼退强敌，片尾银甲战神杨戬于玉泉山夕阳下苏醒出世。"
+    },
+    "synopsis": {
+      "en": "Dispatched from Mount Qianyuan by Immortal Taiyi Zhenren, Nezha blazes across the dusk sky like twin crimson comets toward Xiqi Gate, stepping before Prime Minister Jiang Ziya to receive the bronze Vanguard Tally of Zhou. Yet Chaoge's shadow counterstrike is already underway: deep inside the gorge of Mount Qi Pass, rogue sorcerer Shen Gongbao unfurls a suffocating veil of soul-binding black mist to ambush West Qi's scouts and paralyze mortal spirits.\n\nCharging headlong into the cursed miasma, Nezha reveals the true terror of his rebirth—forged from sacred lotus petals and jade stalks, he holds no mortal soul for dark sorcery to ensnare. Sweeping the crimson Red Armillary Sash through the gale, the Lotus Vanguard shatters Shen Gongbao's trap and forces the dark strategist into retreat. Far above the western ridges at sunset, the stillness of Mount Yuquan breaks: clad in pale silver-bronze armor with his Celestial Hound at his heels and Three-Pointed Glaive in hand, Yang Jian awakens to enter the war.",
+      "zhHant": "奉師尊太乙真人法旨下山，哪吒踏風火輪如雙星劃破暮空直抵西岐城門，於丞相姜子牙帳前接下青銅先鋒虎符。與此同時，朝歌暗算已然發動——申公豹於岐山關險道設下森然「鎖魂黑霧」，截殺西岐斥候，凡人與尋常神魂一入迷障便立遭拘禁。\n\n哪吒單槍匹馬衝入妖霧深處，終於展現蓮花化身的真正神威：草木仙蓮所鑄之軀本無凡胎魂魄可拘，左道拘魂之術在他面前盡數失效！赤紅混天綾捲動烈風撕碎黑霧，硬生生逼退申公豹。戰局甫定，遠方玉泉山夕陽如血——身披銀霜古甲、手持三尖兩刃刀、腳伴哮天犬的戰神楊戩緩緩睜眼，正式踏入封神殺劫。",
+      "zhHans": "奉师尊太乙真人法旨下山，哪吒踏风火轮如双星划破暮空直抵西岐城门，于丞相姜子牙帐前接下青铜先锋虎符。与此同时，朝歌暗算已然发动——申公豹于岐山关险道设下森然「锁魂黑雾」，截杀西岐斥候，凡人与寻常神魂一入迷障便立遭拘禁。\n\n哪吒单枪匹马冲入妖雾深处，终于展现莲花化身的真正神威：草木仙莲所铸之躯本无凡胎魂魄可拘，左道拘魂之术在他面前尽数失效！赤红混天绫卷动烈风撕碎黑雾，硬生生逼退申公豹。战局甫定，远方玉泉山夕阳如血——身披银霜古甲、手持三尖两刃刀、脚伴哮天犬的战神杨戬缓缓睁眼，正式踏入封神杀劫。"
+    },
+    "loreNote": {
+      "en": "Nezha's lotus-body immunity to soul-binding curses (hunpo sorcery) is a defining canon mechanic of Fengshen Yanyi—setting up his partnership with Yang Jian (Erlang Shen), whose debut at Mount Yuquan signals the escalation of West Qi's immortal roster.",
+      "zhHant": "「蓮花化身無魂無魄、不懼攝魂邪術」乃《封神演義》核心設定之一；而本集片尾楊戩自玉泉山金霞洞出世，標誌著西岐闡教三代最強雙星正式集結。",
+      "zhHans": "「莲花化身无魂无魄、不惧摄魂邪术」乃《封神演义》核心设定之一；而本集片尾杨戬自玉泉山金霞洞出世，标志着西岐阐教三代最强双星正式集结。"
+    },
+    "clips": [
+      {
+        "startOffset": 0,
+        "endOffset": 61,
+        "timecode": "00:00",
+        "name": {
+          "en": "Twin Comets at Xiqi Gate & Nezha Takes the Vanguard Tally",
+          "zhHant": "雙星降臨西岐門：哪吒接領先鋒虎符",
+          "zhHans": "双星降临西岐门：哪吒接领先锋虎符"
+        }
+      },
+      {
+        "startOffset": 61,
+        "endOffset": 113,
+        "timecode": "01:01",
+        "name": {
+          "en": "Chaoge's Scheme: Shen Gongbao Seals Mount Qi Pass",
+          "zhHant": "朝歌暗算：申公豹鎖魂黑霧封鎖岐山關",
+          "zhHans": "朝歌暗算：申公豹锁魂黑雾封锁岐山关"
+        }
+      },
+      {
+        "startOffset": 113,
+        "endOffset": 201,
+        "timecode": "01:53",
+        "name": {
+          "en": "Lotus Immunity: Nezha Shatters the Soul-Binding Mist",
+          "zhHant": "蓮身不侵：哪吒混天綾破妖霧逼退申公豹",
+          "zhHans": "莲身不侵：哪吒混天绫破妖雾逼退申公豹"
+        }
+      },
+      {
+        "startOffset": 201,
+        "endOffset": 251,
+        "timecode": "03:21",
+        "name": {
+          "en": "Sunset on Mount Yuquan: Yang Jian Awakens",
+          "zhHant": "玉泉山夕陽：銀甲楊戩攜哮天犬甦醒出世",
+          "zhHans": "玉泉山夕阳：银甲杨戬携哮天犬苏醒出世"
+        }
+      }
+    ]
   }
 ]
